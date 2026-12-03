@@ -1,0 +1,10 @@
+model,distance,original_accuracy,lit_accuracy,n_orig
+qwen,close,0.913,0.9359,23
+qwen,normal,1.0,0.9885,22
+qwen,far,1.0,0.9927,23
+gemma,close,0.9565,0.8993,23
+gemma,normal,0.8182,0.8238,22
+gemma,far,0.913,0.8681,23
+internvl,close,0.8261,0.8443,23
+internvl,normal,1.0,0.9636,22
+internvl,far,0.913,0.9176,23

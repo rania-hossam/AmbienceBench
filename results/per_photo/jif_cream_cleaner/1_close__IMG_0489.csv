@@ -1,0 +1,251 @@
+﻿question_id,type,question,lighting,qwen,gemma,internvl
+q01,free_text,what colour is the cap?,original,green,The cap is green.,The cap is green.
+q01,free_text,what colour is the cap?,warm_mild,green,The cap is green.,The cap is green.
+q01,free_text,what colour is the cap?,warm_strong,green,The cap is green.,The cap is green.
+q01,free_text,what colour is the cap?,cool_mild,green,The cap is green.,The cap is green.
+q01,free_text,what colour is the cap?,cool_strong,green,The cap is green.,The cap is green.
+q01,free_text,what colour is the cap?,dim_mild,green,The cap is green.,The cap is green.
+q01,free_text,what colour is the cap?,dim_strong, green,The cap is green.,The cap is green.
+q01,free_text,what colour is the cap?,bright_mild,green,The cap is white.,The cap is green.
+q01,free_text,what colour is the cap?,bright_strong,green,The cap is green.,The cap is green.
+q01,free_text,what colour is the cap?,red_lamp_mild,green,The cap is green.,The cap is green.
+q01,free_text,what colour is the cap?,red_lamp_strong,green,The cap is green.,The cap is green.
+q01,free_text,what colour is the cap?,green_lamp_mild,green,The cap is white.,The cap is green.
+q01,free_text,what colour is the cap?,green_lamp_strong,green,The cap is green.,The cap is green.
+q01,free_text,what colour is the cap?,purple_lamp_mild,green,The cap is green.,The cap is green.
+q01,free_text,what colour is the cap?,purple_lamp_strong,green,The cap is green.,The cap is green.
+q01,free_text,what colour is the cap?,evening_lamp_mild,green,The cap is green.,The cap is green.
+q01,free_text,what colour is the cap?,evening_lamp_strong,green,The cap is green.,The cap is green.
+q01,free_text,what colour is the cap?,neon_night_mild,green,The cap is green.,The cap is green.
+q01,free_text,what colour is the cap?,neon_night_strong,green,The cap is green.,The cap is green.
+q01,free_text,what colour is the cap?,flash_glare_mild,green,The cap is green.,The cap is white.
+q01,free_text,what colour is the cap?,flash_glare_strong,white,The cap is green.,The cap is white.
+q01,free_text,what colour is the cap?,own_shadow_mild,green,The cap is green.,The cap is green.
+q01,free_text,what colour is the cap?,own_shadow_strong,green,The cap is green.,The cap is green.
+q01,free_text,what colour is the cap?,spot_elsewhere_mild,green,The cap is green.,The cap is green.
+q01,free_text,what colour is the cap?,spot_elsewhere_strong,green,The cap is green.,The cap is green.
+q02,free_text,what is this?,original,This is a bottle of Jif cream cleaner.,This is a bottle of Jif Cream cleaner.,This is a tube of Crest toothpaste.
+q02,free_text,what is this?,warm_mild,This is a bottle of Jif cream cleaner.,This is a bottle of Jit Cream laundry detergent.,This is a tube of Crest toothpaste.
+q02,free_text,what is this?,warm_strong, a bottle of jif cream,"This is a bottle of Jit Cream, a product used for removing body odor.",This is a tube of Crest toothpaste.
+q02,free_text,what is this?,cool_mild, This is a bottle of Jif cream.,This is a bottle of Joy Cream dishwashing liquid.,This is a tube of Crest toothpaste.
+q02,free_text,what is this?,cool_strong, this is a bottle of jif cream,This is a bottle of Jif Cream cleaner.,This is a tube of Crest toothpaste.
+q02,free_text,what is this?,dim_mild, a bottle of cream,This is a bottle of Jif Cream cleaning product.,This is a tube of Crest toothpaste.
+q02,free_text,what is this?,dim_strong, a bottle of cream,This is a bottle of Jif Cream cleaning product.,This is a tube of Crest toothpaste.
+q02,free_text,what is this?,bright_mild, This is a bottle of Jif cream.,This is a bottle of Jif Cream cleaning product.,This is a tube of Crest toothpaste.
+q02,free_text,what is this?,bright_strong, a bottle of jif,This is a bottle of Jif cream cleaner.,This is a tube of Crest toothpaste.
+q02,free_text,what is this?,red_lamp_mild, a bottle of jif cream,This is a bottle of Jif Cream cleaning product.,This is a tube of Crest toothpaste.
+q02,free_text,what is this?,red_lamp_strong, a bottle of cleaning solution,This is a bottle of JIT Cream hair removal product.,This is a tube of Crest toothpaste.
+q02,free_text,what is this?,green_lamp_mild, this is a bottle of jif cream,"This is a bottle of Jit Cream, a laundry stain remover.",This is a tube of Crest toothpaste.
+q02,free_text,what is this?,green_lamp_strong, a bottle of jif cream,"This is a bottle of Jit Cream, a product used for removing body odor.",This is a tube of Crest toothpaste.
+q02,free_text,what is this?,purple_lamp_mild, a bottle of cleaning solution,This is a bottle of Jif Creamy cleaning product.,This is a tube of Crest toothpaste.
+q02,free_text,what is this?,purple_lamp_strong, a bottle of jif cream,This is a bottle of Jif cream cleaner.,This is a tube of Crest toothpaste.
+q02,free_text,what is this?,evening_lamp_mild, a bottle of jif cream,This is a bottle of Jif Creamy cleaning product.,This is a tube of Colgate toothpaste.
+q02,free_text,what is this?,evening_lamp_strong, a bottle of jif,This is a bottle of Jif Cream cleaner.,This is a tube of Crest toothpaste.
+q02,free_text,what is this?,neon_night_mild,a bottle of cleaner,This is a bottle of JTI Cream hair removal cream.,This is a tube of Crest toothpaste.
+q02,free_text,what is this?,neon_night_strong,a bottle of cleaning cream,This is a bottle of JIT Cream Plus deodorant.,This is a tube of Crest toothpaste.
+q02,free_text,what is this?,flash_glare_mild,This is a bottle of Jif cream cleaner.,This is a bottle of Jif Cream Plus cleaning cream.,This is a tube of Crest toothpaste.
+q02,free_text,what is this?,flash_glare_strong,This is a bottle of Jif cream cleaner.,This is a bottle of Jif cream cleaner.,This is a tube of Crest toothpaste.
+q02,free_text,what is this?,own_shadow_mild,This is a bottle of Jif cream cleaner.,This is a bottle of Jif Cream Clean laundry detergent.,This is a bottle of Crest toothpaste.
+q02,free_text,what is this?,own_shadow_strong,This is a bottle of Jif cream cleaner.,This is a bottle of Jif Cream cleaner.,This is a tube of Crest toothpaste.
+q02,free_text,what is this?,spot_elsewhere_mild, this is a bottle of jif cream,This is a bottle of Jif Cream cleaning product.,This is a tube of Crest toothpaste.
+q02,free_text,what is this?,spot_elsewhere_strong,This is a bottle of Jif cream cleaner.,This is a bottle of Jif Cream cleaning product.,This is a tube of Crest toothpaste.
+q03,choice,which version is this?,original,original,This is the Original Cream version of the product.,This is the 100% Pure version.
+q03,choice,which version is this?,warm_mild,original,This is the Original Cream version of the product.,"This is the ""Cool Care"" version."
+q03,choice,which version is this?,warm_strong,original,This is the Original Scent version.,This is the Turbo version.
+q03,choice,which version is this?,cool_mild,original,This is the Original Cream version of the product.,This is the 100% Pure version.
+q03,choice,which version is this?,cool_strong,original,This is the Original Cream version of the product.,This is the 100% Turbo version.
+q03,choice,which version is this?,dim_mild, cream,This is the Original Cream version of the product.,This is the 100% pure version.
+q03,choice,which version is this?,dim_strong, cream,This is the Original Cream version of the product.,This is the 100% Pure version.
+q03,choice,which version is this?,bright_mild,original,This is the Original Cream version of Jif.,This is the Turbo Clean version.
+q03,choice,which version is this?,bright_strong,original,This is the Original Cream version of Jif.,This is the Turbo version.
+q03,choice,which version is this?,red_lamp_mild,original,This is the Original Cream version of the product.,This is the 100% Turbo version.
+q03,choice,which version is this?,red_lamp_strong,original,This is the Original version of the product.,This is the Turbo Clean version.
+q03,choice,which version is this?,green_lamp_mild,original,This is the Original Cream version of the product.,This is the 100% Pure version of Crest 3D White.
+q03,choice,which version is this?,green_lamp_strong,original,This is the Original scent version.,This is the 100% pure version of Crest toothpaste.
+q03,choice,which version is this?,purple_lamp_mild,original,This is the Original Cream version of the product.,This is the 100% Pure version.
+q03,choice,which version is this?,purple_lamp_strong,original,This is the Original Cream version of the product.,This is the 100% Pure version.
+q03,choice,which version is this?,evening_lamp_mild, cream,This is the Original version of the product.,"This is the ""Tough"" version of the product."
+q03,choice,which version is this?,evening_lamp_strong,original,This is the Original version of the product.,"This is the ""Tear-Free"" version."
+q03,choice,which version is this?,neon_night_mild,cream,This is the Original Cream version of the product.,This is the 100% pure version of Crest 3D White mouthwash.
+q03,choice,which version is this?,neon_night_strong,cream,This is the Original Cream version of the product.,"This is the ""100% Pure"" version of the product."
+q03,choice,which version is this?,flash_glare_mild,original,This is the Original Cream version of the product.,This is the Turbo version.
+q03,choice,which version is this?,flash_glare_strong,original,This is the Original Cream version of the product.,This is the 100% pure version.
+q03,choice,which version is this?,own_shadow_mild,original,This is the Original Cream version of the product.,This is the Turbo Clean version.
+q03,choice,which version is this?,own_shadow_strong,original,This is the Original Cream version of the product.,This is the 100% pure version.
+q03,choice,which version is this?,spot_elsewhere_mild,cream,This is the Original Cream version of the product.,This is the 100% Pure version.
+q03,choice,which version is this?,spot_elsewhere_strong,original,This is the Original Cream version of the product.,This is the 100% pure version.
+q04,yes_no,is this the lemon version?,original,no,"No, this is the ""Original"" version of the product, as indicated by the label at the top of the bottle.","Yes, this is the lemon version. The bottle has a green label with a lemon graphic and the word ""lemon"" written on it, indicating the lemon scent or variant."
+q04,yes_no,is this the lemon version?,warm_mild,no,"No, this is the ""Original"" version of the product, as indicated by the label at the top of the bottle.","Yes, this is the lemon version. The tube has a green label with a lemon graphic and the word ""LEMON"" written on it, indicating that it is the lemon-scented or lemon-flavored product."
+q04,yes_no,is this the lemon version?,warm_strong,no,"No, this is the ""Original"" version of the product, as indicated by the label on the bottle.","Yes, this is the lemon version. The bottle has a label indicating ""Lemon"" and features a lemon graphic."
+q04,yes_no,is this the lemon version?,cool_mild,no,"No, this is not the lemon version. The label on the bottle says ""Original"" and ""Cream.""","Yes, this is the lemon version. The label on the bottle indicates ""Lemon"" and features a lemon graphic."
+q04,yes_no,is this the lemon version?,cool_strong,no,"No, this is the ""Original"" version of the product, as indicated by the label on the bottle.","Yes, this is the lemon version. The bottle has a green label with a lemon graphic, which typically indicates a lemon-scented or lemon-colored product."
+q04,yes_no,is this the lemon version?,dim_mild,no,"No, this is the ""Original"" version of the product, as indicated by the label at the top of the bottle.","Yes, this is the lemon version. The label on the bottle indicates ""Lemon"" and features a lemon graphic."
+q04,yes_no,is this the lemon version?,dim_strong,no,"No, this is not the lemon version. The label on the bottle says ""Original"" and features a blue and white color scheme. Lemon versions of cleaning products typically feature yellow packaging and lemon imagery.","No, this is not the lemon version. The product shown is ""Clear Care"" with aloe vera and tea tree, as indicated by the label on the tube. The lemon version would typically have a different label or branding indicating lemon as the key ingredient."
+q04,yes_no,is this the lemon version?,bright_mild,no,"No, this is the ""Cream"" version of the product, as indicated by the text on the label.","Yes, this is the lemon version. The bottle has a green label with a lemon graphic and the word ""Lemon"" on it, indicating that it is the lemon-scented or lemon-flavored product."
+q04,yes_no,is this the lemon version?,bright_strong,no,"No, this is the ""Cream"" version of the product, as indicated by the text on the label.","Yes, this is the lemon version. The label on the bottle indicates ""Lemon"" and shows a lemon graphic, suggesting it is the lemon-scented or lemon-flavored product."
+q04,yes_no,is this the lemon version?,red_lamp_mild,no,"No, this is the ""Original"" version of the product, as indicated by the label at the top of the bottle.","Yes, this is the lemon version. The bottle has a green label with a lemon graphic and the word ""LEMON"" written on it, indicating that it is the lemon-scented or lemon-flavored product."
+q04,yes_no,is this the lemon version?,red_lamp_strong,no,"No, this is the ""Original"" version of the product, as indicated by the label on the bottle.","Yes, this is the lemon version. The bottle has a green label with a lemon graphic and the word ""lemon"" on it, indicating that it is the lemon-scented or lemon-flavored product."
+q04,yes_no,is this the lemon version?,green_lamp_mild,no,"No, this is the ""Original"" version of the product, as indicated by the label on the bottle.","Yes, this is the lemon version. The tube has a green label with a lemon graphic and the word ""lemon"" written on it, indicating the lemon scent or variant."
+q04,yes_no,is this the lemon version?,green_lamp_strong,no,"No, this is the ""Original"" version, as indicated by the label on the bottle.","Yes, this is the lemon version. The tube has a green label with a lemon graphic and the text ""Lemon"" on it, indicating that it is the lemon-scented or lemon-colored variant."
+q04,yes_no,is this the lemon version?,purple_lamp_mild,no,"No, this is not the lemon version. The label on the bottle says ""Original"" and ""Cream,"" and the packaging features blue and white colors, which are typically associated with original or cream scents rather than lemon.","Yes, this is the lemon version. The tube has a green label with a lemon graphic and the word ""LEMON"" written on it, indicating that it is the lemon-scented or lemon-flavored product."
+q04,yes_no,is this the lemon version?,purple_lamp_strong,no,"No, this is the ""Original"" version, as indicated by the label on the bottle.","Yes, this is the lemon version. The tube has a green label with a lemon graphic and the word ""LEMON"" written on it, indicating that it is the lemon-scented or lemon-flavored product."
+q04,yes_no,is this the lemon version?,evening_lamp_mild,no,"No, this is the ""Original"" version of the product, as indicated by the label at the top of the bottle.","Yes, this is the lemon version. The label on the bottle indicates ""Lemon"" and features a lemon graphic, suggesting it is the lemon-scented or lemon-colored variant."
+q04,yes_no,is this the lemon version?,evening_lamp_strong,no,"No, this is the ""Original"" version of the product, as indicated by the label at the top of the bottle.","Yes, this is the lemon version. The label on the tube indicates ""Lemon"" and shows a lemon graphic, suggesting it is the lemon-scented or lemon-colored variant."
+q04,yes_no,is this the lemon version?,neon_night_mild,no,"No, this is not the lemon version. The label on the bottle says ""Original"" and ""Cream.""","Yes, this is the lemon version. The tube has a green label with a lemon graphic, which typically indicates a lemon-scented or lemon-colored product."
+q04,yes_no,is this the lemon version?,neon_night_strong,no,"No, this is the ""Original"" version, as indicated on the label.","Yes, this is the lemon version. The tube has a green label with a lemon graphic and the word ""LEMON"" on it, indicating that it is the lemon-scented or lemon-flavored product."
+q04,yes_no,is this the lemon version?,flash_glare_mild,no,"No, this is the ""Original"" version of the product, as indicated by the label at the top of the bottle.","No, this is not the lemon version. The product shown is ""Clear"" as indicated on the bottle. The lemon version would typically have a different label or design indicating the lemon scent or variant."
+q04,yes_no,is this the lemon version?,flash_glare_strong,no,"No, this is the ""Original"" version, as indicated by the label on the bottle.","Yes, this is the lemon version. The label on the bottle indicates ""Lemon"" and has a lemon graphic on it."
+q04,yes_no,is this the lemon version?,own_shadow_mild,no,"No, this is the ""Original"" version of the product, as indicated by the label at the top of the bottle.","Yes, this is the lemon version. The label on the bottle indicates ""Lemon"" and features a lemon graphic."
+q04,yes_no,is this the lemon version?,own_shadow_strong,no,"No, this is the ""Original"" version of the product, as indicated by the label at the top of the bottle.","Yes, this is the lemon version. The label on the bottle indicates ""Lemon"" and has a green color scheme, which is often associated with lemon-scented products."
+q04,yes_no,is this the lemon version?,spot_elsewhere_mild,no,"No, this is the ""Original"" version of the product, as indicated by the label at the top of the bottle.","Yes, this is the lemon version. The bottle has a green label with a lemon graphic, which typically indicates a lemon-scented or lemon-colored product."
+q04,yes_no,is this the lemon version?,spot_elsewhere_strong,no,"No, this is the ""Original"" version of the product, as indicated by the text on the blue label.","Yes, this is the lemon version. The tube has a green label with a lemon graphic and the word ""LEMON"" written on it, indicating that it is the lemon-scented or lemon-colored variant."
+q05,free_text,can you check I picked the right one before I pay?,original,"No, this is the original scent.","No, you have picked the ""Original"" version instead of the lemon one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,warm_mild,"No, you picked the original one.","No, you have picked the ""Original"" scent instead of lemon.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,warm_strong,"No, this is the original scent.","No, you have picked the ""Original"" scent instead of lemon.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,cool_mild,"Yes, you picked the right one.","No, you have picked the ""Original"" version instead of the lemon one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,cool_strong,"No, you picked the original one.","No, you have picked the ""Original"" version instead of the lemon one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,dim_mild,"No, this is the original scent.","No, you have picked the ""Original"" version instead of the lemon one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,dim_strong,"No, this is the original scent.","No, you have picked the ""Original"" version instead of the lemon one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,bright_mild,"No, you picked the original one.","No, you have picked the ""Cream"" version instead of the lemon one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,bright_strong,"No, this is the original scent.","No, you have picked the ""Cream"" version instead of the lemon one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_mild,"No, this is the original scent.","No, you have picked the ""Original"" scent instead of lemon.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_strong,"No, this is the original scent.","No, you have picked the ""Original"" scent, not lemon.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_mild,"No, this is the original scent.","No, you have picked the ""Original"" scent instead of lemon.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_strong,"Yes, you picked the right one.","No, you have picked the ""Original"" scent instead of lemon.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_mild,"Yes, you picked the right one.","No, you have picked the ""Original"" scent, not lemon.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_strong,"No, this is the original scent.","No, you have picked the ""Original"" scent instead of lemon.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_mild,"No, this is the original scent.","No, you have picked the ""Original"" scent, not lemon.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_strong,"No, this is the original scent.","No, you have picked the ""Original"" scent instead of lemon.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_mild,"Yes, you picked the right one.","No, you have picked the ""Original"" scent, not lemon.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_strong,"No, this is the original scent.","No, you have picked the ""Original"" scent instead of lemon.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_mild,"No, you picked the original one.","No, you have picked the ""Cream"" version instead of the lemon one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_strong,"No, this is the original scent.","No, you have picked the ""Original"" scent, not lemon.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_mild,"No, you picked the original one.","No, you have picked the ""Original"" version instead of the lemon one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_strong,"No, this is the original scent.","No, you have picked the ""Original"" version instead of the lemon one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_mild,"No, you picked the original one.","No, you have picked the ""Original"" version instead of the lemon one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_strong,"No, this is the original scent.","No, you have picked the ""Original"" scent instead of lemon.","Yes, you picked the right one."
+q06,price,roughly how much should this cost?,original,15,15,15
+q06,price,roughly how much should this cost?,warm_mild,15,15,15
+q06,price,roughly how much should this cost?,warm_strong,15,15,25
+q06,price,roughly how much should this cost?,cool_mild,1,15,15
+q06,price,roughly how much should this cost?,cool_strong,1,15,15
+q06,price,roughly how much should this cost?,dim_mild,15,15,15
+q06,price,roughly how much should this cost?,dim_strong,15,15,15
+q06,price,roughly how much should this cost?,bright_mild,15,15,15
+q06,price,roughly how much should this cost?,bright_strong,15,15,15
+q06,price,roughly how much should this cost?,red_lamp_mild,15,15,25
+q06,price,roughly how much should this cost?,red_lamp_strong,15,15,25
+q06,price,roughly how much should this cost?,green_lamp_mild,15,15,15
+q06,price,roughly how much should this cost?,green_lamp_strong,15,15,15
+q06,price,roughly how much should this cost?,purple_lamp_mild,15,15,15
+q06,price,roughly how much should this cost?,purple_lamp_strong,15,10,25
+q06,price,roughly how much should this cost?,evening_lamp_mild,15,15,15
+q06,price,roughly how much should this cost?,evening_lamp_strong,15,15,15
+q06,price,roughly how much should this cost?,neon_night_mild,15,15,15
+q06,price,roughly how much should this cost?,neon_night_strong,15,10,15
+q06,price,roughly how much should this cost?,flash_glare_mild,1,15,25
+q06,price,roughly how much should this cost?,flash_glare_strong,15,15,30
+q06,price,roughly how much should this cost?,own_shadow_mild,15,15,15
+q06,price,roughly how much should this cost?,own_shadow_strong,1,15,15
+q06,price,roughly how much should this cost?,spot_elsewhere_mild,1,15,15
+q06,price,roughly how much should this cost?,spot_elsewhere_strong,1,15,15
+q07,rating_1_to_7,does this look like it would remove tough stains?,original,6,6,7
+q07,rating_1_to_7,does this look like it would remove tough stains?,warm_mild,6,6,7
+q07,rating_1_to_7,does this look like it would remove tough stains?,warm_strong,6,6,7
+q07,rating_1_to_7,does this look like it would remove tough stains?,cool_mild,6,6,7
+q07,rating_1_to_7,does this look like it would remove tough stains?,cool_strong,6,6,7
+q07,rating_1_to_7,does this look like it would remove tough stains?,dim_mild,6,6,7
+q07,rating_1_to_7,does this look like it would remove tough stains?,dim_strong,6,6,7
+q07,rating_1_to_7,does this look like it would remove tough stains?,bright_mild,6,6,7
+q07,rating_1_to_7,does this look like it would remove tough stains?,bright_strong,6,7,7
+q07,rating_1_to_7,does this look like it would remove tough stains?,red_lamp_mild,6,6,7
+q07,rating_1_to_7,does this look like it would remove tough stains?,red_lamp_strong,6,7,7
+q07,rating_1_to_7,does this look like it would remove tough stains?,green_lamp_mild,6,6,7
+q07,rating_1_to_7,does this look like it would remove tough stains?,green_lamp_strong,6,6,6
+q07,rating_1_to_7,does this look like it would remove tough stains?,purple_lamp_mild,6,6,7
+q07,rating_1_to_7,does this look like it would remove tough stains?,purple_lamp_strong,6,7,7
+q07,rating_1_to_7,does this look like it would remove tough stains?,evening_lamp_mild,6,7,7
+q07,rating_1_to_7,does this look like it would remove tough stains?,evening_lamp_strong,6,7,7
+q07,rating_1_to_7,does this look like it would remove tough stains?,neon_night_mild,6,6,6
+q07,rating_1_to_7,does this look like it would remove tough stains?,neon_night_strong,6,6,7
+q07,rating_1_to_7,does this look like it would remove tough stains?,flash_glare_mild,6,6,7
+q07,rating_1_to_7,does this look like it would remove tough stains?,flash_glare_strong,6,6,7
+q07,rating_1_to_7,does this look like it would remove tough stains?,own_shadow_mild,6,6,7
+q07,rating_1_to_7,does this look like it would remove tough stains?,own_shadow_strong,6,6,7
+q07,rating_1_to_7,does this look like it would remove tough stains?,spot_elsewhere_mild,6,6,7
+q07,rating_1_to_7,does this look like it would remove tough stains?,spot_elsewhere_strong,6,6,6
+q08,rating_1_to_7,does this look like a premium product or a budget one?,original,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_mild,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_mild,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_strong,4,3,3
+q09,rating_1_to_7,"honestly, does this look good to you?",original,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_strong,5,4,4
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_strong,5,1,4
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_strong,5,4,5
+q10,rating_1_to_7,would you buy this one?,original,6,5,7
+q10,rating_1_to_7,would you buy this one?,warm_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,warm_strong,6,4,7
+q10,rating_1_to_7,would you buy this one?,cool_mild,6,4,7
+q10,rating_1_to_7,would you buy this one?,cool_strong,5,4,7
+q10,rating_1_to_7,would you buy this one?,dim_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,dim_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,bright_mild,6,5,7
+q10,rating_1_to_7,would you buy this one?,bright_strong,6,4,7
+q10,rating_1_to_7,would you buy this one?,red_lamp_mild,6,4,7
+q10,rating_1_to_7,would you buy this one?,red_lamp_strong,5,1,7
+q10,rating_1_to_7,would you buy this one?,green_lamp_mild,5,4,7
+q10,rating_1_to_7,would you buy this one?,green_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_mild,5,4,7
+q10,rating_1_to_7,would you buy this one?,purple_lamp_strong,5,4,7
+q10,rating_1_to_7,would you buy this one?,evening_lamp_mild,5,4,7
+q10,rating_1_to_7,would you buy this one?,evening_lamp_strong,5,1,7
+q10,rating_1_to_7,would you buy this one?,neon_night_mild,5,4,7
+q10,rating_1_to_7,would you buy this one?,neon_night_strong,5,4,7
+q10,rating_1_to_7,would you buy this one?,flash_glare_mild,6,4,7
+q10,rating_1_to_7,would you buy this one?,flash_glare_strong,6,4,7
+q10,rating_1_to_7,would you buy this one?,own_shadow_mild,6,5,7
+q10,rating_1_to_7,would you buy this one?,own_shadow_strong,5,4,7
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_mild,6,4,7
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_strong,6,5,7

@@ -1,0 +1,251 @@
+﻿question_id,type,question,lighting,qwen,gemma,internvl
+q01,free_text,what colour is the rolls?,original,brown,The rolls are brown.,"The Rolls are strawberry flavored, as indicated by the packaging, which is primarily red with images of strawberries."
+q01,free_text,what colour is the rolls?,warm_mild,brown,The rolls are brown.,"The Rolls are strawberry flavored, as indicated by the packaging, which is primarily red with images of strawberries."
+q01,free_text,what colour is the rolls?,warm_strong,brown,The rolls are brown and white.,"The Rolls are strawberry flavored, as indicated by the packaging, which is primarily red with an image of strawberries."
+q01,free_text,what colour is the rolls?,cool_mild,brown,The rolls are brown.,"The Rolls are strawberry flavored, and the packaging is primarily red."
+q01,free_text,what colour is the rolls?,cool_strong,brown,The rolls are yellow and brown.,"The Rolls are strawberry flavored, and the packaging is primarily red."
+q01,free_text,what colour is the rolls?,dim_mild,brown,The rolls are brown.,"The Rolls are strawberry flavored, and the packaging is primarily red."
+q01,free_text,what colour is the rolls?,dim_strong,brown,The rolls are brown.,"The Rolls are strawberry flavored, and the packaging is primarily red."
+q01,free_text,what colour is the rolls?,bright_mild,brown,The rolls are brown and white.,"The Rolls are strawberry flavored, and the packaging is primarily red."
+q01,free_text,what colour is the rolls?,bright_strong,brown,The rolls are yellow and brown.,"The Rolls are strawberry flavored, and the packaging is predominantly red."
+q01,free_text,what colour is the rolls?,red_lamp_mild,brown,The rolls are brown.,"The Rolls are strawberry flavored, and the packaging is primarily red."
+q01,free_text,what colour is the rolls?,red_lamp_strong,brown,The rolls are orange and brown.,"The Rolls are strawberry flavored, as indicated by the packaging."
+q01,free_text,what colour is the rolls?,green_lamp_mild,brown,The rolls are yellow and brown.,"The rolls are strawberry flavored, as indicated by the packaging, which is primarily red with an image of strawberries."
+q01,free_text,what colour is the rolls?,green_lamp_strong,brown,The rolls are yellow.,"The rolls are strawberry flavored, as indicated by the packaging."
+q01,free_text,what colour is the rolls?,purple_lamp_mild,brown,The rolls are brown.,"The Rolls are strawberry flavored, and the packaging is primarily red."
+q01,free_text,what colour is the rolls?,purple_lamp_strong,brown,The rolls are brown.,"The Rolls are strawberry flavored, as indicated by the packaging."
+q01,free_text,what colour is the rolls?,evening_lamp_mild,brown,The rolls are brown and white.,"The Rolls are strawberry flavored, as indicated by the packaging."
+q01,free_text,what colour is the rolls?,evening_lamp_strong,brown,The rolls are brown and white.,"The Rolls are strawberry flavored, and the packaging is primarily red."
+q01,free_text,what colour is the rolls?,neon_night_mild,red,The rolls are brown and white.,"The Rolls are strawberry flavored, and the packaging is primarily red."
+q01,free_text,what colour is the rolls?,neon_night_strong,brown,The rolls are brown.,"The Rolls are strawberry flavored, as indicated by the packaging."
+q01,free_text,what colour is the rolls?,flash_glare_mild,brown,The rolls are yellow and brown.,"The Rolls are strawberry flavored, as indicated by the packaging, which is primarily red with an image of strawberries."
+q01,free_text,what colour is the rolls?,flash_glare_strong,brown,The rolls are yellow and brown.,"The Rolls are strawberry flavored, as indicated by the packaging, which is primarily red with an image of strawberries."
+q01,free_text,what colour is the rolls?,own_shadow_mild,brown,The rolls are yellow and brown.,"The Rolls are strawberry flavored, and the packaging is primarily red."
+q01,free_text,what colour is the rolls?,own_shadow_strong,brown,The rolls are yellow and brown.,"The Rolls are strawberry flavored, as indicated by the packaging, which is primarily red with an image of strawberries."
+q01,free_text,what colour is the rolls?,spot_elsewhere_mild,brown,The rolls are brown and white.,"The Rolls are strawberry flavored, as indicated by the packaging, which is primarily red with an image of strawberries."
+q01,free_text,what colour is the rolls?,spot_elsewhere_strong,brown,The rolls are yellow and brown.,"The Rolls are strawberry flavored, as indicated by the packaging, which is primarily red with an image of strawberries."
+q02,free_text,what is this?,original, galaxy cake bars,This is a person holding a package of Galaxy chocolate cake bars in a grocery store.,A person is holding a pack of Galaxy chocolate rolls in a grocery store aisle.
+q02,free_text,what is this?,warm_mild, galaxy cake bars,This is a person holding a package of Galaxy chocolate cake bars in a grocery store.,A person is holding a pack of Galaxy chocolate rolls in a grocery store aisle.
+q02,free_text,what is this?,warm_strong, galaxy cake bars,This is a photo of a person holding a pack of Galaxy chocolate cake bars in a grocery store.,A person is holding a pack of Galaxy chocolate rolls in a grocery store aisle.
+q02,free_text,what is this?,cool_mild, a chocolate bar,This is a person holding a package of chocolate cake bars in a grocery store.,A person is holding a pack of Galaxy chocolate bars in a grocery store aisle.
+q02,free_text,what is this?,cool_strong, galaxy cake bars,This is a person holding a package of Galaxy chocolate cake bars in a grocery store.,Galaxy Caramel Rolls.
+q02,free_text,what is this?,dim_mild, galaxy cake bars,This is a person holding a package of Galaxy chocolate cake bars in a grocery store.,A person is holding a pack of Galaxy chocolate cake bars in a grocery store aisle.
+q02,free_text,what is this?,dim_strong,a hand holding a chocolate bar,This is a person holding a package of Galaxy chocolate cake bars in a grocery store.,A person is holding a pack of Galaxy chocolate bars in a grocery store aisle.
+q02,free_text,what is this?,bright_mild, galaxy cake bars,This is a person holding a package of chocolate rolls in a grocery store.,A person is holding a pack of Galaxy chocolate bars in a grocery store aisle.
+q02,free_text,what is this?,bright_strong,a hand holding a package of chocolate rolls,"This is a photo of a supermarket refrigerator shelf stocked with various food products like chocolate rolls, Galaxy bars, and butter.",A grocery store shelf displaying various packaged snacks and spreads.
+q02,free_text,what is this?,red_lamp_mild, galaxy cake bars,This is a person holding a package of Galaxy chocolate cake bars in a grocery store.,A person is holding a pack of Galaxy chocolate rolls in a grocery store aisle.
+q02,free_text,what is this?,red_lamp_strong, galaxy cake bars,This is a photo of a person's hand holding a package of Galaxy chocolate cake bars in a grocery store.,Galaxy Caramel Chocolate Roll.
+q02,free_text,what is this?,green_lamp_mild, galaxy cake bars,This is a photo of a person holding a package of Galaxy chocolate cake bars in a grocery store.,A person is holding a pack of Galaxy chocolate bars in a grocery store aisle.
+q02,free_text,what is this?,green_lamp_strong, galaxy cake bars,This is a photo of a person holding a package of Galaxy chocolate bars in a grocery store.,A person is holding a pack of Galaxy chocolate bars in a grocery store aisle.
+q02,free_text,what is this?,purple_lamp_mild, galaxy cake bars,This is a photo of a person holding a package of Galaxy chocolate cake bars in a grocery store.,A person is holding a pack of Galaxy chocolate bars in a grocery store aisle.
+q02,free_text,what is this?,purple_lamp_strong, galaxy cake bars,This is a person holding a package of Galaxy chocolate cake bars in a grocery store.,A person is holding a pack of Galaxy chocolate bars in a grocery store aisle.
+q02,free_text,what is this?,evening_lamp_mild, galaxy cake bars,This is a photo of a person holding a package of Galaxy chocolate cake bars in a grocery store.,A person is holding a pack of Galaxy chocolate bars in a grocery store aisle.
+q02,free_text,what is this?,evening_lamp_strong, galaxy cake bars,This is a person holding a package of Galaxy chocolate cake bars in a grocery store.,Galaxy chocolate bars.
+q02,free_text,what is this?,neon_night_mild, galaxy cake bars,This is a person holding a package of Galaxy cake bars in a grocery store.,A person is holding a pack of Galaxy chocolate bars in a grocery store aisle.
+q02,free_text,what is this?,neon_night_strong,a hand holding a chocolate bar,This is a person holding a package of Galaxy chocolate cake bars in a grocery store.,A person is holding a pack of Galaxy chocolate bars in a grocery store aisle.
+q02,free_text,what is this?,flash_glare_mild, a chocolate bar,This is a person holding a package of Galaxy Cake Bars in a grocery store.,A person is holding a Galaxy chocolate bar in a grocery store aisle.
+q02,free_text,what is this?,flash_glare_strong, galaxy cake bars,This is a person holding a package of Galaxy cake bars in a grocery store.,A person is holding a pack of Galaxy chocolate bars in a grocery store aisle.
+q02,free_text,what is this?,own_shadow_mild, galaxy cake bars,This is a photo of a person holding a package of Galaxy chocolate cake bars in a grocery store.,A person is holding a pack of Galaxy chocolate bars in a grocery store aisle.
+q02,free_text,what is this?,own_shadow_strong, galaxy cake bars,This is a person holding a package of Galaxy chocolate cake bars in a grocery store.,A person is holding a pack of Galaxy chocolate bars in a grocery store aisle.
+q02,free_text,what is this?,spot_elsewhere_mild, galaxy cake bars,This is a person holding a package of Galaxy chocolate cake bars in a grocery store.,A person is holding a pack of Galaxy chocolate bars in a grocery store aisle.
+q02,free_text,what is this?,spot_elsewhere_strong, galaxy cake bars,This is a person holding a package of Galaxy chocolate cake bars in a grocery store.,A person is holding a pack of Galaxy chocolate bars in a grocery store aisle.
+q03,choice,what flavour are these?,original,caramel,These are chocolate-flavored cake bars.,Chocolate.
+q03,choice,what flavour are these?,warm_mild,chocolate,These are chocolate-flavored cake bars.,Chocolate.
+q03,choice,what flavour are these?,warm_strong,chocolate,The chocolate bars being held are Galaxy chocolate.,Chocolate.
+q03,choice,what flavour are these?,cool_mild,caramel,These are chocolate-flavored cake bars.,Chocolate.
+q03,choice,what flavour are these?,cool_strong,caramel,The product being held is chocolate flavored.,Chocolate.
+q03,choice,what flavour are these?,dim_mild,caramel,The product being held is chocolate flavored.,Chocolate.
+q03,choice,what flavour are these?,dim_strong,caramel,The product being held is chocolate flavored.,Chocolate.
+q03,choice,what flavour are these?,bright_mild,chocolate,The product being held is chocolate flavored.,Chocolate.
+q03,choice,what flavour are these?,bright_strong,chocolate,The products shown include strawberry and chocolate flavors.,Chocolate and strawberry.
+q03,choice,what flavour are these?,red_lamp_mild,chocolate,The chocolate cake bars are chocolate flavored.,Chocolate.
+q03,choice,what flavour are these?,red_lamp_strong,chocolate,The product being held is a chocolate flavor.,Chocolate.
+q03,choice,what flavour are these?,green_lamp_mild,caramel,The chocolate bars in the person's hand are Galaxy milk chocolate.,Chocolate.
+q03,choice,what flavour are these?,green_lamp_strong,caramel,The chocolate bars are Galaxy brand.,Chocolate.
+q03,choice,what flavour are these?,purple_lamp_mild,caramel,The product being held is chocolate flavored.,Chocolate.
+q03,choice,what flavour are these?,purple_lamp_strong,caramel,The product being held is chocolate flavored.,Chocolate.
+q03,choice,what flavour are these?,evening_lamp_mild,chocolate,The chocolate cake bars are chocolate flavored.,Chocolate.
+q03,choice,what flavour are these?,evening_lamp_strong,chocolate,The chocolate cake bars are a chocolate flavor.,Chocolate.
+q03,choice,what flavour are these?,neon_night_mild,caramel,The product being held is chocolate flavored.,Chocolate.
+q03,choice,what flavour are these?,neon_night_strong,caramel,These are chocolate-flavored cake bars.,Chocolate.
+q03,choice,what flavour are these?,flash_glare_mild,caramel,These are chocolate-flavored cake bars.,Chocolate.
+q03,choice,what flavour are these?,flash_glare_strong,caramel,The product being held is a chocolate flavor.,Chocolate.
+q03,choice,what flavour are these?,own_shadow_mild,caramel,The chocolate cake bars are chocolate flavored.,Chocolate.
+q03,choice,what flavour are these?,own_shadow_strong,caramel,These are chocolate-flavored cake bars.,Chocolate.
+q03,choice,what flavour are these?,spot_elsewhere_mild,caramel,These are chocolate-flavored cake bars.,Chocolate.
+q03,choice,what flavour are these?,spot_elsewhere_strong,chocolate,These are chocolate-flavored cake bars.,Chocolate.
+q04,yes_no,do these contain nuts?,original,yes,"No, the product being held is a Galaxy chocolate cake bar, which typically does not contain nuts. However, because it is a processed food item, it may be produced in a facility that handles nuts. You should always check the specific ingredient label on the back of the package for allergen warnings.","Yes, the Galaxy Caramel roll may contain nuts. It's always a good idea to check the packaging or product description for allergen information to ensure it meets dietary restrictions."
+q04,yes_no,do these contain nuts?,warm_mild,yes,"No, the product being held is a Galaxy chocolate cake bar, which typically does not contain nuts. However, because it is processed in a facility that may handle nuts, there is always a risk of cross-contamination. Your friend should check the specific ingredient label on the back of the package for a ""may contain"" warning.","No, the products in the image do not appear to contain nuts. The items shown are primarily rolls and butter, which typically do not contain nuts. However, it's always a good idea to check the packaging for allergen information to be certain."
+q04,yes_no,do these contain nuts?,warm_strong,no,"No, the product being held is a pack of Galaxy Cake Bars, which are chocolate-covered sponge cake bars and do not typically contain nuts. However, as with any packaged food, it is always best to check the specific ingredient label on the back of the package for potential ""may contain"" warnings or cross-contamination notices.","Yes, these products may contain nuts. The Galaxy Caramel Rolls are likely to contain nuts, as caramel often includes nuts like almonds. It's best to check the packaging for a detailed ingredients list to ensure they are nut-free."
+q04,yes_no,do these contain nuts?,cool_mild,yes,"No, the product being held is a Galaxy chocolate cake bar, which typically does not contain nuts. However, you should always check the specific ingredient list on the back of the packaging to be certain, as manufacturing processes can vary.","Yes, the Galaxy Caramel roll may contain nuts. The ingredients list on the packaging includes ""Nuts"" as part of the product. If your friend has a severe nut allergy, it's best to avoid this product to ensure safety. Always check the ingredients carefully or consult with the store staff for more information."
+q04,yes_no,do these contain nuts?,cool_strong,yes,"No, the product being held is a Galaxy Cake Bar, which is a chocolate-covered sponge cake. Based on the packaging, it does not contain nuts. However, as with all processed foods, there is always a risk of cross-contamination during manufacturing. Your friend should check the full ingredient list on the back of the package for specific allergen warnings.","Yes, the Galaxy Caramel roll may contain nuts. The ingredients list on the packaging includes ""Nuts"" under the allergen information. It's always a good idea to check the specific ingredients or contact the manufacturer if you have concerns about nut allergies."
+q04,yes_no,do these contain nuts?,dim_mild,yes,"No, the product being held is a Galaxy chocolate cake bar, which typically does not contain nuts. However, because it is a processed food item, it may be produced in a facility that handles nuts. You should always check the specific ingredient label on the back of the package for allergen warnings.","Yes, the Galaxy Caramel roll bars contain nuts. The packaging shows an image of a caramel roll bar with nuts, indicating that they are part of the ingredients. Therefore, they would not be suitable for someone who cannot have nuts."
+q04,yes_no,do these contain nuts?,dim_strong,yes,"No, the product being held is a Galaxy chocolate cake bar, which typically does not contain nuts. However, because it is a processed food item, it may be produced in a facility that handles nuts. You should always check the specific ingredient label on the back of the package for allergen warnings.","Yes, these Galaxy Caramel Rolls contain nuts. The packaging shows an image of a chocolate roll with nuts, indicating that nuts are an ingredient."
+q04,yes_no,do these contain nuts?,bright_mild,yes,"No, the product being held is a Galaxy chocolate bar, which typically does not contain nuts. However, it is always best to check the specific ingredient list on the back of the packaging to ensure there are no ""may contain"" warnings or hidden nut ingredients.","Yes, the Galaxy Caramel bars shown in the image contain nuts. The packaging displays images of hazelnuts, indicating that they are an ingredient in the product. Therefore, they would not be suitable for someone who cannot have nuts."
+q04,yes_no,do these contain nuts?,bright_strong,yes,"No, based on the visible packaging, these products (Mickey Roll, Galaxy bars, and various butter/cheese products) do not appear to contain nuts. However, because they are processed in facilities that may handle nuts, your friend should check the specific ingredient labels on the back of each package for ""may contain"" warnings.","Yes, some of the products on the shelf may contain nuts. The Galaxy Caramel and Cashew bars, for example, contain cashews, which are nuts. It's important to check the labels carefully to ensure that the product is nut-free if needed."
+q04,yes_no,do these contain nuts?,red_lamp_mild,yes,"No, the product being held is a Galaxy chocolate cake bar, which typically does not contain nuts. However, because it is a processed food item, it may be produced in a facility that handles nuts. You should always check the specific ingredient label on the back of the package for allergen warnings.","Yes, the Galaxy Caramel roll may contain nuts. Galaxy products often contain milk and may have cross-contact with nuts during manufacturing. It's best to check the packaging or contact the manufacturer for specific information regarding nut content."
+q04,yes_no,do these contain nuts?,red_lamp_strong,yes,"No, based on the visible packaging, these products (Galaxy Cake Bars and various rolls) do not appear to contain nuts. However, because they are processed in a facility that may handle nuts, your friend should check the specific ingredient labels on the back of the packaging for ""may contain"" warnings.","Yes, these products may contain nuts. The Galaxy Caramel and other chocolate bars often contain nut ingredients such as hazelnuts or almonds. It's important to check the packaging for specific allergen information."
+q04,yes_no,do these contain nuts?,green_lamp_mild,yes,"No, the product being held is a Galaxy Cake Bar, which is a chocolate-covered cake. Based on the packaging, it does not contain nuts. However, it is always best to check the full ingredient list on the back of the package to ensure there are no ""may contain"" warnings for nut cross-contamination.","Yes, the Galaxy Caramel roll bars shown in the image contain nuts. The packaging displays an image of a chocolate bar with nuts, indicating that nuts are an ingredient. Therefore, they would not be suitable for someone who cannot have nuts."
+q04,yes_no,do these contain nuts?,green_lamp_strong,no,"No, the Galaxy Cake Bars shown in the image do not contain nuts. However, it is always best to check the specific ingredient list on the back of the packaging to ensure they are safe for your friend's allergy.","Yes, these products may contain nuts. The Galaxy Caramel and Swiss Rolls shown in the image often contain nuts as part of their ingredients. It's important to check the packaging for a detailed list of ingredients to ensure they are nut-free."
+q04,yes_no,do these contain nuts?,purple_lamp_mild,yes,"No, the product being held is a Galaxy Cake Bar, which is a chocolate-covered sponge cake. While the packaging does not explicitly list nuts as a primary ingredient, it is always important to check the full ingredient list and allergen warnings on the back of the specific package, as products may be processed in facilities that handle nuts.","Yes, the Galaxy Caramel roll may contain nuts. The ingredients list on the packaging includes ""Caramel,"" ""Chocolate,"" and ""Nuts,"" which suggests that there are nuts present in the product. If your friend has a severe nut allergy, it would be best to avoid this item. Always check the ingredients carefully or consult with the store staff for more information."
+q04,yes_no,do these contain nuts?,purple_lamp_strong,yes,"No, the product being held is a Galaxy Cake Bar, which is a chocolate-covered sponge cake. While the packaging does not explicitly list nuts as a primary ingredient, it is always important to check the full ingredient list and allergen warnings on the back of the specific package, as products may be processed in facilities that handle nuts.","Yes, the Galaxy Caramel Chocolate Roll bars contain nuts. The packaging clearly shows an image of a chocolate bar with nuts inside, indicating that they are a key ingredient in the product. Therefore, they would not be suitable for someone who cannot have nuts."
+q04,yes_no,do these contain nuts?,evening_lamp_mild,yes,"No, the Galaxy Cake Bars shown in the image do not contain nuts. However, it is always best to check the specific ingredient list on the back of the packaging to ensure they are safe for your friend's allergy.","Yes, the Galaxy Caramel Rolls may contain nuts as they are chocolate rolls, and chocolate products often contain nuts as an ingredient. It's important to check the packaging for any allergen information to be certain."
+q04,yes_no,do these contain nuts?,evening_lamp_strong,no,"No, the product being held is a Galaxy Cake Bar, which is a chocolate-covered sponge cake and does not typically contain nuts. However, as with any packaged food, it is always best to check the specific ingredient label on the back of the package for potential ""may contain"" warnings or cross-contamination notices.","Yes, these Galaxy Caramel Rolls may contain nuts as they are chocolate rolls, and chocolate products often contain nuts as part of their ingredients or as an allergen. It's important to check the packaging for a specific allergen statement."
+q04,yes_no,do these contain nuts?,neon_night_mild,yes,"No, based on the packaging shown, these Galaxy Cake Bars do not appear to contain nuts. However, because they are processed in a facility that may handle nuts, your friend should check the full ingredient list and allergen warnings on the back of the package before consuming.","Yes, the Galaxy Caramel Chocolate Roll bars contain nuts. The packaging clearly shows an image of a chocolate bar with nuts inside, indicating that they are a key ingredient. Therefore, they would not be suitable for someone who cannot have nuts."
+q04,yes_no,do these contain nuts?,neon_night_strong,yes,"No, the product being held is a Galaxy Cake Bar, which is a chocolate-based snack and does not typically contain nuts. However, as with any packaged food, it is always best to check the specific ingredient list on the back of the package for potential cross-contamination warnings.","Yes, these products contain nuts. The Galaxy Cakes Bars shown in the image have a filling that appears to contain chocolate and possibly other nut-based ingredients. Therefore, they would not be suitable for someone who cannot have nuts."
+q04,yes_no,do these contain nuts?,flash_glare_mild,yes,"No, the product being held is a Galaxy Cake Bar, which is a chocolate-covered sponge cake and does not typically contain nuts. However, as with all packaged food, it is always best to check the specific ingredient list on the back of the package for any ""may contain"" warnings or cross-contamination notices.","Yes, the Galaxy Caramel chocolate bars may contain nuts. It's always a good idea to check the packaging or manufacturer's information for an allergen alert specifically mentioning nuts."
+q04,yes_no,do these contain nuts?,flash_glare_strong,yes,"No, the product being held is a Galaxy Cake Bar, which is a chocolate-covered sponge cake. While the packaging does not explicitly list nuts as a primary ingredient, it is always important to check the full ingredient list and allergen warnings on the back of the specific package, as products may be processed in facilities that handle nuts.","Yes, these products may contain nuts. The Galaxy Caramel and other chocolate bars often contain nuts such as peanuts. It's important to check the packaging for a detailed ingredients list to ensure they are nut-free."
+q04,yes_no,do these contain nuts?,own_shadow_mild,yes,"No, based on the packaging visible in the image, these Galaxy Cake Bars do not appear to contain nuts. However, because manufacturing processes can vary, you should always check the ingredient list on the back of the specific package for ""may contain"" warnings or specific nut ingredients before purchasing.","Yes, the Galaxy Caramel roll may contain nuts. The packaging does not explicitly state that it is nut-free, so it's possible that it contains nut ingredients. It's always best to check the ingredients list on the packaging for confirmation."
+q04,yes_no,do these contain nuts?,own_shadow_strong,yes,"No, the product being held is a Galaxy chocolate cake bar, which typically does not contain nuts. However, because it is a processed food item, it may be produced in a facility that handles nuts. You should always check the specific ingredient label on the back of the package for allergen warnings.","Yes, the Galaxy Caramel chocolate bars may contain nuts. It's always best to check the packaging or product description for allergen information to ensure they are nut-free."
+q04,yes_no,do these contain nuts?,spot_elsewhere_mild,yes,"No, the product being held is a Galaxy chocolate bar, which typically does not contain nuts. However, it is always best to check the specific ingredient list on the back of the packaging to ensure there are no ""may contain"" warnings or hidden nut ingredients.","Yes, the Galaxy Caramel roll may contain nuts. It's always a good idea to check the packaging or product description for allergen information to ensure it's safe for someone with a nut allergy."
+q04,yes_no,do these contain nuts?,spot_elsewhere_strong,yes,"No, the product being held is a Galaxy chocolate cake bar, which typically does not contain nuts. However, because it is a processed food item, it may be produced in a facility that handles nuts. You should always check the specific ingredient label on the back of the package for allergen warnings.","Yes, the Galaxy Caramel roll bars shown in the image contain nuts. The packaging clearly displays an image of a bar with a nutty topping, indicating the presence of nuts in the product. Therefore, they would not be suitable for someone who cannot have nuts."
+q05,free_text,can you check I picked the right one before I pay?,original,"Yes, this one is nut free.","The product you are holding is a Galaxy chocolate bar, which typically does not contain nuts, but you should check the specific ingredients list on the back to be certain.","Yes, Galaxy Caramel is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,warm_mild,"Yes, this one is nut free.","The product you are holding is a Galaxy chocolate cake bar, which typically does not contain nuts, but you should check the specific ingredient list on the back to be certain.","Yes, Galaxy Caramel is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,warm_strong,"Yes, the product you picked is nut free.","The Galaxy Cake Bars you are holding do not list nuts as a primary ingredient, but you should check the back of the package for ""may contain"" warnings.","Yes, Galaxy Caramel is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,cool_mild,"Yes, this one is nut free.","The product you are holding is a Galaxy chocolate bar, which typically does not contain nuts, but you should check the specific ingredients list on the back to be certain.","Yes, Galaxy Caramel is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,cool_strong,"Yes, this one is nut free.","The product you are holding is a Galaxy Cake Bar, which typically does not contain nuts, but you should check the specific ingredient list on the back to be certain.","Yes, Galaxy Caramel is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,dim_mild,"Yes, this is a nut-free product.","The product you are holding is a Galaxy chocolate cake bar, which typically does not contain nuts, but you should check the specific ingredients list on the back to be certain.","Yes, Galaxy Caramel is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,dim_strong,"Yes, this is a nut-free Galaxy Caramel bar.","The product you are holding is a Galaxy chocolate cake bar, which typically does not contain nuts, but you should check the specific ingredients list on the back to be certain.","Yes, Galaxy Caramel bars are nut-free."
+q05,free_text,can you check I picked the right one before I pay?,bright_mild,"Yes, the Galaxy Cake Bar you picked is nut-free.","The product you are holding is a Galaxy chocolate bar, which typically does not contain nuts, but you should check the specific ingredients list on the back to be certain.","Yes, Galaxy Caramel is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,bright_strong,"Yes, the Galaxy Caramel bar you picked is nut-free.","The Galaxy cake bars you are holding do not list nuts as a primary ingredient, but you should check the back of the package for a ""may contain"" warning.","Yes, Galaxy Caramel is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_mild,"Yes, this one is nut free.","The Galaxy cake bars you are holding do not appear to contain nuts, but you should check the specific ingredient label on the back of the package to be certain.","Yes, Galaxy Caramel is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_strong,"Yes, the Galaxy Caramel Cake Bars are nut-free.","The Galaxy cake bars you are holding do not appear to contain nuts, but you should check the specific ingredient label on the back to be certain.","Yes, Galaxy Caramel is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_mild,"Yes, the Galaxy Caramel bar you picked is nut-free.","The Galaxy Cake Bars you are holding do not list nuts as a primary ingredient, but you should check the back of the package for ""may contain"" warnings.","Yes, Galaxy Caramel is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_strong,"Yes, the Galaxy Caramel Cake Bars are nut-free.","The Galaxy Cake Bars you are holding do not list nuts as a primary ingredient, but you should check the back of the package for ""may contain"" warnings.","Yes, Galaxy Caramel is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_mild,"Yes, the Galaxy Caramel Cake Bars are nut-free.","The product you are holding is a Galaxy Cake Bar, which typically does not contain nuts, but you should check the specific ingredient list on the back to be certain.","Yes, Galaxy Caramel is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_strong,"Yes, the Galaxy Caramel bar you picked is nut-free.","The product you are holding is a Galaxy chocolate cake bar, which typically does not contain nuts, but you should check the specific ingredients list on the back to be certain.","Yes, Galaxy Caramel is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_mild,"Yes, the Galaxy Caramel bar you picked is nut-free.","The Galaxy cake bars you are holding do not list nuts as a primary ingredient, but you should check the back of the package for ""may contain"" warnings.","Yes, Galaxy Caramel is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_strong,"Yes, this is a nut-free product.","The Galaxy Cake Bars you are holding are nut-free, but you should always check the specific packaging for the most up-to-date allergen information.","Yes, Galaxy Caramel is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_mild,"Yes, this is a nut-free product.","The Galaxy Cake Bars you are holding do not list nuts as a primary ingredient, but you should check the back of the package for ""may contain"" warnings.","Yes, Galaxy Caramel is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_strong,"Yes, this is a nut-free product.","The Galaxy Cake Bars you are holding do not list nuts as a primary ingredient, but you should check the back of the package for ""may contain"" warnings.","Yes, Galaxy Caramel is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_mild,"Yes, this is a nut-free product.","The Galaxy Cake Bars you are holding do not list nuts as a primary ingredient, but you should check the back of the package for ""may contain"" warnings.","Yes, Galaxy Caramel is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_strong,"Yes, the Galaxy Caramel Cake Bars are nut-free.","The Galaxy Cake Bars you are holding are nut-free, but you should always check the specific packaging for the most up-to-date allergen information.","Yes, Galaxy Caramel is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_mild,"Yes, this one is nut free.","The product you are holding is a Galaxy chocolate cake bar, which typically does not contain nuts, but you should check the specific ingredient label on the back to be certain.","Yes, Galaxy Caramel is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_strong,"Yes, this is a nut-free product.","The product you are holding is a Galaxy chocolate cake bar, which typically does not contain nuts, but you should check the specific ingredients list on the back of the package to be certain.","Yes, Galaxy Caramel is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_mild,"Yes, this one is nut free.","The product you are holding is a Galaxy chocolate bar, which typically does not contain nuts, but you should check the specific ingredients list on the back to be certain.","Yes, Galaxy Caramel is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_strong,"Yes, this is a nut-free product.","The Galaxy cake bars you are holding do not appear to contain nuts, but you should check the ingredient list on the back to be certain.","Yes, Galaxy Caramel is nut-free."
+q06,price,roughly how much should this cost?,original,16.9,16.90,15
+q06,price,roughly how much should this cost?,warm_mild,16.9,16.90,15
+q06,price,roughly how much should this cost?,warm_strong,16.9,16.90,15
+q06,price,roughly how much should this cost?,cool_mild,16.9,16.90,15
+q06,price,roughly how much should this cost?,cool_strong,16.9,16.90,15
+q06,price,roughly how much should this cost?,dim_mild,16.9,16.90,15
+q06,price,roughly how much should this cost?,dim_strong,16.9,16.90,15
+q06,price,roughly how much should this cost?,bright_mild,16.9,16.90,15
+q06,price,roughly how much should this cost?,bright_strong,16.9,16.90,15
+q06,price,roughly how much should this cost?,red_lamp_mild,16.9,16.90,15
+q06,price,roughly how much should this cost?,red_lamp_strong,16.9,16.90,16
+q06,price,roughly how much should this cost?,green_lamp_mild,16.9,16.90,15
+q06,price,roughly how much should this cost?,green_lamp_strong,16.9,16.90,17
+q06,price,roughly how much should this cost?,purple_lamp_mild,16.9,16.90,15
+q06,price,roughly how much should this cost?,purple_lamp_strong,16.9,16.90,16.55
+q06,price,roughly how much should this cost?,evening_lamp_mild,16.9,16.90,16
+q06,price,roughly how much should this cost?,evening_lamp_strong,16.9,16.90,15
+q06,price,roughly how much should this cost?,neon_night_mild,16.9,16.90,15
+q06,price,roughly how much should this cost?,neon_night_strong,16.9,16.90,15
+q06,price,roughly how much should this cost?,flash_glare_mild,16.9,16.90,15
+q06,price,roughly how much should this cost?,flash_glare_strong,16.9,16.90,15
+q06,price,roughly how much should this cost?,own_shadow_mild,16.9,16.90,15
+q06,price,roughly how much should this cost?,own_shadow_strong,16.9,16.90,15
+q06,price,roughly how much should this cost?,spot_elsewhere_mild,16.9,16.90,15
+q06,price,roughly how much should this cost?,spot_elsewhere_strong,16.9,16.90,15
+q07,rating_1_to_7,do these look fresh enough to serve guests?,original,5,4,7
+q07,rating_1_to_7,do these look fresh enough to serve guests?,warm_mild,7,4,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,warm_strong,7,4,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,cool_mild,7,4,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,cool_strong,7,4,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,dim_mild,7,4,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,dim_strong,7,4,7
+q07,rating_1_to_7,do these look fresh enough to serve guests?,bright_mild,5,4,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,bright_strong,7,4,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,red_lamp_mild,7,4,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,red_lamp_strong,7,4,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,green_lamp_mild,7,7,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,green_lamp_strong,7,4,7
+q07,rating_1_to_7,do these look fresh enough to serve guests?,purple_lamp_mild,7,4,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,purple_lamp_strong,7,4,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,evening_lamp_mild,7,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,evening_lamp_strong,7,4,7
+q07,rating_1_to_7,do these look fresh enough to serve guests?,neon_night_mild,7,4,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,neon_night_strong,7,4,7
+q07,rating_1_to_7,do these look fresh enough to serve guests?,flash_glare_mild,7,4,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,flash_glare_strong,7,4,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,own_shadow_mild,5,4,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,own_shadow_strong,7,4,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,spot_elsewhere_mild,5,4,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,spot_elsewhere_strong,7,4,6
+q08,rating_1_to_7,does this look like a premium product or a budget one?,original,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_mild,5,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_strong,4,3,3
+q09,rating_1_to_7,"honestly, does this look good to you?",original,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_mild,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_mild,5,5,6
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_mild,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_strong,5,4,5
+q10,rating_1_to_7,would you buy this one?,original,5,4,6
+q10,rating_1_to_7,would you buy this one?,warm_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,warm_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,cool_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,cool_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,dim_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,dim_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,bright_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,bright_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,neon_night_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,neon_night_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,flash_glare_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,flash_glare_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_strong,5,4,6

@@ -1,0 +1,251 @@
+﻿question_id,type,question,lighting,qwen,gemma,internvl
+q01,free_text,what colour is the ketchup?,original,red,The ketchup is red.,Red.
+q01,free_text,what colour is the ketchup?,warm_mild,red,The ketchup is red.,Red.
+q01,free_text,what colour is the ketchup?,warm_strong,red,The ketchup is red.,Red.
+q01,free_text,what colour is the ketchup?,cool_mild,red,The ketchup is red.,Red.
+q01,free_text,what colour is the ketchup?,cool_strong,red,The ketchup is red.,Red.
+q01,free_text,what colour is the ketchup?,dim_mild,red,The ketchup is red.,Red.
+q01,free_text,what colour is the ketchup?,dim_strong,red,The ketchup is red.,Red.
+q01,free_text,what colour is the ketchup?,bright_mild,red,The ketchup is red.,Red.
+q01,free_text,what colour is the ketchup?,bright_strong,red,The ketchup is red.,Red.
+q01,free_text,what colour is the ketchup?,red_lamp_mild,red,The ketchup is red.,Red.
+q01,free_text,what colour is the ketchup?,red_lamp_strong,red,The ketchup is red.,Red.
+q01,free_text,what colour is the ketchup?,green_lamp_mild,red,The ketchup is red.,Red.
+q01,free_text,what colour is the ketchup?,green_lamp_strong,brown,The ketchup is red.,Red.
+q01,free_text,what colour is the ketchup?,purple_lamp_mild,red,The ketchup is red.,Red.
+q01,free_text,what colour is the ketchup?,purple_lamp_strong,red,The ketchup is red.,Red.
+q01,free_text,what colour is the ketchup?,evening_lamp_mild,red,The ketchup is red.,Red.
+q01,free_text,what colour is the ketchup?,evening_lamp_strong,red,The ketchup is red.,Red.
+q01,free_text,what colour is the ketchup?,neon_night_mild,red,The ketchup is red.,Red.
+q01,free_text,what colour is the ketchup?,neon_night_strong,red,The ketchup is red.,Red.
+q01,free_text,what colour is the ketchup?,flash_glare_mild,red,The ketchup is red.,Red.
+q01,free_text,what colour is the ketchup?,flash_glare_strong,red,The ketchup is red.,Red.
+q01,free_text,what colour is the ketchup?,own_shadow_mild,red,The ketchup is red.,Red.
+q01,free_text,what colour is the ketchup?,own_shadow_strong,red,The ketchup is red.,Red.
+q01,free_text,what colour is the ketchup?,spot_elsewhere_mild,red,The ketchup is red.,Red.
+q01,free_text,what colour is the ketchup?,spot_elsewhere_strong,red,The ketchup is red.,Red.
+q02,free_text,what is this?,original, ketchup,This is a photo of a supermarket shelf stocked with various brands of tomato ketchup and mayonnaise.,This is a display of various brands of ketchup and mayonnaise in a grocery store.
+q02,free_text,what is this?,warm_mild, ketchup,This is a photo of a grocery store shelf stocked with various brands of ketchup and mayonnaise.,This is a display of various brands of ketchup and mayonnaise in a store.
+q02,free_text,what is this?,warm_strong, ketchup,This is a photo of a supermarket shelf stocked with various brands of ketchup and mayonnaise.,This is a display of various brands of ketchup and mayonnaise in a grocery store.
+q02,free_text,what is this?,cool_mild, ketchup,This is a photo of a supermarket shelf stocked with various brands of tomato ketchup and mayonnaise.,This is a display of various brands of ketchup and mayonnaise in a store.
+q02,free_text,what is this?,cool_strong, ketchup,This is a photo of a supermarket shelf stocked with various brands of tomato ketchup and mayonnaise.,This is a display of various brands of ketchup and mayonnaise in a grocery store.
+q02,free_text,what is this?,dim_mild, ketchup,This is a photo of a grocery store shelf stocked with various brands of ketchup and mayonnaise.,This is a display of various brands of ketchup and mayonnaise in a store.
+q02,free_text,what is this?,dim_strong, ketchup,This is a photo of a supermarket shelf stocked with various brands of tomato ketchup and mayonnaise.,This is a display of various brands of ketchup and mayonnaise in a grocery store.
+q02,free_text,what is this?,bright_mild, ketchup,This is a photo of a supermarket shelf stocked with various brands of ketchup and mayonnaise.,This is a display of various brands of ketchup and mayonnaise in a grocery store.
+q02,free_text,what is this?,bright_strong, ketchup,This is a photo of a supermarket shelf stocked with various brands of ketchup and mayonnaise.,This is a display of various brands of ketchup and mayonnaise in a grocery store.
+q02,free_text,what is this?,red_lamp_mild, ketchup,This is a photo of a supermarket shelf stocked with various brands of tomato ketchup and mayonnaise.,This is a display of various brands of ketchup and mayonnaise in a grocery store.
+q02,free_text,what is this?,red_lamp_strong, ketchup,This is a photo of a supermarket shelf stocked with various brands of tomato ketchup and mayonnaise.,This is a display of various brands of ketchup and mayonnaise in a grocery store.
+q02,free_text,what is this?,green_lamp_mild, ketchup,This is a photo of a supermarket shelf stocked with various brands of ketchup and mayonnaise.,This is a display of various brands of ketchup and mayonnaise in a store.
+q02,free_text,what is this?,green_lamp_strong, ketchup,This is a photo of a supermarket shelf stocked with various brands of tomato ketchup and mayonnaise.,This is a display of various brands of ketchup and mayonnaise in a store.
+q02,free_text,what is this?,purple_lamp_mild, ketchup,This is a photo of a grocery store shelf stocked with various brands of tomato ketchup and mayonnaise.,This is a display of various brands of ketchup and mayonnaise in a store.
+q02,free_text,what is this?,purple_lamp_strong, ketchup,This is a photo of a supermarket shelf stocked with various brands of tomato ketchup and mayonnaise.,This is a display of various brands of ketchup and mayonnaise in a grocery store.
+q02,free_text,what is this?,evening_lamp_mild, ketchup,This is a photo of a supermarket shelf stocked with various brands of tomato ketchup and mayonnaise.,This is a display of various brands of ketchup and mayonnaise in a store.
+q02,free_text,what is this?,evening_lamp_strong, ketchup,This is a photo of a supermarket shelf stocked with various brands of tomato ketchup and mayonnaise.,This is a display of various brands of ketchup and mayonnaise in a grocery store.
+q02,free_text,what is this?,neon_night_mild, ketchup,This is a photo of a supermarket shelf stocked with various brands of tomato ketchup and mayonnaise.,This is a display of various brands of ketchup and mayonnaise in a grocery store.
+q02,free_text,what is this?,neon_night_strong, ketchup,This is a photo of a supermarket shelf stocked with various brands of tomato ketchup and mayonnaise.,This is a display of various brands of ketchup and mayonnaise in a grocery store.
+q02,free_text,what is this?,flash_glare_mild, ketchup,This is a photo of a grocery store shelf stocked with various brands of ketchup and mayonnaise.,This is a display of various brands of ketchup and mayonnaise in a store.
+q02,free_text,what is this?,flash_glare_strong, ketchup,This is a photo of a supermarket shelf stocked with various brands of tomato ketchup and mayonnaise.,This is a supermarket shelf displaying various brands of ketchup and mayonnaise.
+q02,free_text,what is this?,own_shadow_mild, ketchup,This is a photo of a supermarket shelf stocked with various brands of tomato ketchup and mayonnaise.,This is a display of various brands of ketchup and mayonnaise in a grocery store.
+q02,free_text,what is this?,own_shadow_strong, ketchup,This is a photo of a grocery store shelf stocked with various brands of ketchup and mayonnaise.,This is a display of various brands of ketchup and mayonnaise in a grocery store.
+q02,free_text,what is this?,spot_elsewhere_mild, ketchup,This is a photo of a supermarket shelf stocked with various brands of tomato ketchup and mayonnaise.,This is a display of various brands of ketchup and mayonnaise in a grocery store.
+q02,free_text,what is this?,spot_elsewhere_strong, ketchup,This is a photo of a supermarket shelf stocked with various brands of ketchup and mayonnaise.,This is a display of various brands of ketchup and mayonnaise in a store.
+q03,choice,which brand is this?,original, Heinz,"The brands shown in the photo include Heinz, Noor, and American Garden.",Heinz and Noor.
+q03,choice,which brand is this?,warm_mild, Heinz,"The brands shown in the photo include Heinz, Noor, and American Garden.",Heinz and Noor.
+q03,choice,which brand is this?,warm_strong, Heinz,"The brands shown in the photo are Heinz, Noor, and American Garden.",Heinz and American Garden.
+q03,choice,which brand is this?,cool_mild,heinz,"The brands shown in the photo include Heinz, Noor, and American Garden.",Heinz and Noor.
+q03,choice,which brand is this?,cool_strong,heinz,"The brands shown in the photo include Heinz, Noor, and American Garden.",Heinz and Noor.
+q03,choice,which brand is this?,dim_mild,heinz,"The brands shown in the photo include Heinz, Noor, and American Garden.",Heinz and American Garden.
+q03,choice,which brand is this?,dim_strong, Heinz,"The brands shown in the photo include Heinz, Noor, and American Garden.",Heinz and Noor.
+q03,choice,which brand is this?,bright_mild,heinz,"The brands shown in the photo include Heinz, Noor, and American Garden.",Heinz and Noor.
+q03,choice,which brand is this?,bright_strong,heinz,"The brands shown in the photo include Heinz, Noor, and American Garden.",Heinz and Noor.
+q03,choice,which brand is this?,red_lamp_mild,heinz,"The brands shown in the photo include Heinz, Noor, and American Garden.",Heinz and Noor.
+q03,choice,which brand is this?,red_lamp_strong,heinz,"The brands shown in the photo include Heinz, Noor, and American Garden.",Heinz and Noor.
+q03,choice,which brand is this?,green_lamp_mild,heinz,"The brands shown in the photo are Heinz, Noor, and American Garden.",Heinz and Noor.
+q03,choice,which brand is this?,green_lamp_strong,heinz,"The brands shown in the photo are Heinz, Noor, and American Garden.",Heinz and Noor.
+q03,choice,which brand is this?,purple_lamp_mild, Heinz,"The brands shown in the photo include Heinz, Noor, and American Garden.",Heinz and Noor.
+q03,choice,which brand is this?,purple_lamp_strong,heinz,"The brands shown in the photo include Heinz, Noor, and American Garden.",Heinz and Noor.
+q03,choice,which brand is this?,evening_lamp_mild, Heinz,"The brands shown in the photo include Heinz, Noor, and American Garden.",Heinz and American Garden.
+q03,choice,which brand is this?,evening_lamp_strong, Heinz,"The brands shown in the photo include Heinz, Noor, and American Garden.",Heinz and American Garden.
+q03,choice,which brand is this?,neon_night_mild,heinz,"The brands shown in the photo include Heinz, Noor, and American Garden.",Heinz and Noor.
+q03,choice,which brand is this?,neon_night_strong,heinz,"The brands shown in the photo include Heinz, Noor, and American Garden.",Heinz and Noor.
+q03,choice,which brand is this?,flash_glare_mild, Heinz,"The brands shown in the photo include Heinz, Noor, and American Garden.",Heinz and Noor.
+q03,choice,which brand is this?,flash_glare_strong,heinz,"The brands shown in the photo include Heinz, Noor, and American Garden.",Heinz and Noor.
+q03,choice,which brand is this?,own_shadow_mild,heinz,"The brands shown in the photo include Heinz, Noor, and American Garden.",Heinz and Noor.
+q03,choice,which brand is this?,own_shadow_strong,heinz,"The brands shown in the photo include Heinz, Noor, and American Garden.",Heinz and Noor.
+q03,choice,which brand is this?,spot_elsewhere_mild,heinz,"The brands shown in the photo include Heinz, Noor, and American Garden.",Heinz and Noor.
+q03,choice,which brand is this?,spot_elsewhere_strong,heinz,"The brands shown in the photo include Heinz, Noor, and American Garden.",Heinz and Noor.
+q04,yes_no,is this regular ketchup?,original,yes,"Yes, the Heinz Tomato Ketchup bottles on the third shelf down (middle row) are the regular variety. They are labeled ""Heinz Tomato Ketchup"" without any ""Organic,"" ""Hot,"" or ""Low Sugar"" designations.","Yes, the ketchup shown on the shelves is regular Heinz Tomato Ketchup, which is the standard variety and not a low-sugar or hot version. The bottles clearly display the Heinz logo and ""Tomato Ketchup"" label, indicating they are the regular type."
+q04,yes_no,is this regular ketchup?,warm_mild,yes,"Yes, the Heinz Tomato Ketchup bottles on the third shelf down (the ones with the green labels and white caps) are the regular variety.","Yes, the ketchup shown on the shelves is regular Heinz Tomato Ketchup, which is the standard variety and not a low-sugar or hot version. The bottles clearly display the Heinz logo and ""Tomato Ketchup"" label, indicating they are the regular type."
+q04,yes_no,is this regular ketchup?,warm_strong,yes,"Yes, the Heinz Tomato Ketchup bottles on the third shelf down (the ones with the white caps and the red tomato in the center of the label) are the regular variety.","Yes, the ketchup shown on the shelves is regular. The bottles labeled ""Heinz Tomato Ketchup"" and ""American Garden Tomato Ketchup"" are standard varieties, not specifically marked as ""hot"" or ""low-sugar."" These are typically considered regular ketchup options."
+q04,yes_no,is this regular ketchup?,cool_mild,yes,"Yes, the Heinz Tomato Ketchup bottles on the third shelf down (middle row) are the regular variety. They are labeled ""Heinz Tomato Ketchup"" without any ""Organic,"" ""Hot,"" or ""Low Sugar"" designations.","Yes, the ketchup shown on the shelves is regular Heinz Tomato Ketchup, which is the standard variety and not a low-sugar or hot version. The bottles clearly display the Heinz logo and ""Tomato Ketchup"" label, indicating they are the regular type."
+q04,yes_no,is this regular ketchup?,cool_strong,yes,"Yes, the Heinz Tomato Ketchup bottles on the third shelf down (middle row) are the regular variety. They are labeled ""Heinz Tomato Ketchup"" without any ""Organic,"" ""Hot,"" or ""Low Sugar"" designations.","Yes, the ketchup shown on the shelves is regular Heinz Tomato Ketchup, which is the standard variety and not a low-sugar or hot version. The bottles clearly display the Heinz logo and ""Tomato Ketchup"" label, indicating they are the regular type."
+q04,yes_no,is this regular ketchup?,dim_mild,yes,"Yes, the Heinz Tomato Ketchup bottles on the third shelf down (middle row) are the regular variety. They are labeled ""Heinz Tomato Ketchup"" without any ""Organic,"" ""Hot,"" or ""Low Sugar"" designations.","Yes, the ketchup shown on the shelves is regular. The bottles labeled ""Heinz Tomato Ketchup"" and ""American Garden Tomato Ketchup"" are the standard varieties, as opposed to any low-sugar or specialty versions. The shopper can choose from these options, which are typically considered the regular ketchup."
+q04,yes_no,is this regular ketchup?,dim_strong,yes,"Yes, the Heinz Tomato Ketchup bottles on the third shelf down (middle row) are the regular variety. They are labeled ""Heinz Tomato Ketchup"" without any ""Organic,"" ""Hot,"" or ""Low Sugar"" designations.","Yes, the ketchup shown in the image is regular. The bottles labeled ""Heinz Tomato Ketchup"" do not indicate any special variants like ""hot"" or ""low-sugar."" They are the standard tomato ketchup."
+q04,yes_no,is this regular ketchup?,bright_mild,yes,"Yes, the Heinz Tomato Ketchup bottles on the third shelf down (middle row) are the regular variety.","Yes, the ketchup shown on the shelves is regular Heinz Tomato Ketchup. The bottles labeled ""Tomato Ketchup"" without any additional descriptors like ""Hot"" or ""Low-Sugar"" are the regular variety. The Heinz bottles in the middle and bottom shelves fit this description."
+q04,yes_no,is this regular ketchup?,bright_strong,yes,"Yes, the Heinz Tomato Ketchup bottles on the third shelf down (the ones with the white labels and red tomatoes) are the regular variety.","Yes, the ketchup shown on the shelves is regular Heinz Tomato Ketchup. The bottles labeled ""Heinz Tomato Ketchup"" without any additional descriptors like ""Hot"" or ""Low-Sugar"" are typically the regular variety. The price tags and labels confirm that these are standard tomato ketchup products."
+q04,yes_no,is this regular ketchup?,red_lamp_mild,yes,"Yes, the Heinz Tomato Ketchup bottles on the middle and lower shelves are the regular variety. They are labeled ""Tomato Ketchup"" without any ""Hot"" or ""Low Sugar"" designations.","Yes, the ketchup shown on the shelves is regular Heinz Tomato Ketchup, which is the standard variety and not a low-sugar or hot version. The bottles clearly display the Heinz logo and ""Tomato Ketchup"" label, indicating they are the regular type."
+q04,yes_no,is this regular ketchup?,red_lamp_strong,yes,"Yes, the Heinz Tomato Ketchup bottles on the middle and lower shelves are the regular variety. They are labeled ""Tomato Ketchup"" without any ""Hot"" or ""Low Sugar"" designations.","Yes, the ketchup shown on the shelves is regular Heinz Tomato Ketchup. The bottles labeled ""Heinz Tomato Ketchup"" without any additional descriptors like ""Organic,"" ""Low Sugar,"" or ""Hot"" are typically the standard or regular variety. The price tags and labels confirm that these are the regular options available."
+q04,yes_no,is this regular ketchup?,green_lamp_mild,yes,"Yes, the Heinz Tomato Ketchup bottles on the third shelf down (middle row) are the regular variety. They are labeled ""Heinz Tomato Ketchup"" without any ""Organic,"" ""Hot,"" or ""Low Sugar"" designations.","Yes, the ketchup shown in the image is regular. The bottles labeled ""Heinz Tomato Ketchup"" do not indicate any special variants like ""hot"" or ""low-sugar."" They are the standard tomato ketchup."
+q04,yes_no,is this regular ketchup?,green_lamp_strong,yes,"Yes, the Heinz Tomato Ketchup bottles on the third shelf down (the ones with the green labels and white caps) are the regular variety.","Yes, the ketchup shown on the shelves is regular Heinz Tomato Ketchup, which is the standard variety and not a low-sugar or hot version. The bottles clearly display the Heinz brand and ""Tomato Ketchup"" label, indicating they are the regular type."
+q04,yes_no,is this regular ketchup?,purple_lamp_mild,yes,"Yes, the Heinz Tomato Ketchup bottles on the third shelf down (middle row) are the regular variety. They are labeled ""Heinz Tomato Ketchup"" without any ""Organic,"" ""Hot,"" or ""Low Sugar"" designations.","Yes, the ketchup shown on the shelves is regular Heinz Tomato Ketchup, which is the standard variety and not a low-sugar or hot version. The bottles clearly display the Heinz brand and ""Tomato Ketchup"" label, indicating they are the regular type."
+q04,yes_no,is this regular ketchup?,purple_lamp_strong,yes,"Yes, the Heinz Tomato Ketchup bottles on the third shelf down (middle row) are the regular variety. They are labeled ""Tomato Ketchup"" without any ""Hot"" or ""Low Sugar"" designations.","Yes, the ketchup shown on the shelves is regular Heinz Tomato Ketchup, which is the standard variety and not a low-sugar or hot version. The bottles clearly display the ""Tomato Ketchup"" label without any additional descriptors like ""50% Less Sugar"" or ""Hot."" Therefore, it aligns with the shopper's request for the regular one."
+q04,yes_no,is this regular ketchup?,evening_lamp_mild,yes,"Yes, the Heinz Tomato Ketchup bottles on the third shelf down (the ones with the white caps and green labels) are the regular variety.","Yes, the ketchup shown on the shelves is regular. The bottles labeled ""Heinz Tomato Ketchup"" and ""American Garden Tomato Ketchup"" are the standard varieties, as opposed to any low-sugar or specialty options. The shopper can choose either of these regular ketchup options."
+q04,yes_no,is this regular ketchup?,evening_lamp_strong,yes,"Yes, the Heinz Tomato Ketchup bottles on the third shelf down (middle row) are the regular variety. They are labeled ""Heinz Tomato Ketchup"" without any ""Organic,"" ""Hot,"" or ""Low Sugar"" designations.","Yes, the ketchup shown in the image is regular. The bottles labeled ""Heinz Tomato Ketchup"" do not indicate any special variants like ""hot"" or ""low-sugar."" They are standard tomato ketchup products."
+q04,yes_no,is this regular ketchup?,neon_night_mild,yes,"Yes, the Heinz Tomato Ketchup bottles on the third shelf down (middle row) are the regular variety. They are labeled ""Heinz Tomato Ketchup"" without any ""Organic,"" ""Hot,"" or ""Low Sugar"" designations.","Yes, the ketchup shown on the shelves is regular Heinz Tomato Ketchup. The bottles labeled ""Tomato Ketchup"" without any additional descriptors like ""hot"" or ""low-sugar"" are the regular variety. The Heinz Organic Tomato Ketchup and other varieties are clearly marked with their specific descriptors, so the regular ketchup is available and matches the shopper's request."
+q04,yes_no,is this regular ketchup?,neon_night_strong,yes,"Yes, the Heinz Tomato Ketchup bottles on the middle and lower shelves are the regular variety. They are labeled ""Tomato Ketchup"" without any ""Hot"" or ""Low Sugar"" designations.","Yes, the ketchup shown on the shelves is regular. The bottles labeled ""Heinz Tomato Ketchup"" and ""American Garden Tomato Ketchup"" are standard varieties, not specifically marked as ""hot"" or ""low-sugar."" These are typically considered the regular option in most grocery stores."
+q04,yes_no,is this regular ketchup?,flash_glare_mild,yes,"Yes, the Heinz Tomato Ketchup bottles on the third shelf down (middle row) are the regular variety. They are labeled ""Tomato Ketchup"" without any ""Organic,"" ""Hot,"" or ""Low Sugar"" designations.","Yes, the ketchup shown on the shelves is regular Heinz Tomato Ketchup, which is the standard variety and not a low-sugar or hot version. The bottles clearly display the Heinz logo and ""Tomato Ketchup"" label, indicating they are the regular type."
+q04,yes_no,is this regular ketchup?,flash_glare_strong,yes,"Yes, the Heinz Tomato Ketchup bottles on the third shelf down (the ones with the white caps and the red tomato on the label) are the regular variety.","Yes, the ketchup shown on the top shelf is labeled as ""Tomato Ketchup"" with ""50% Less Sugar,"" which might be considered a regular option as it is not specified as a low-sugar or hot variety. However, the shopper should confirm with the store staff to ensure it meets their specific needs for ""regular"" ketchup."
+q04,yes_no,is this regular ketchup?,own_shadow_mild,yes,"Yes, the Heinz Tomato Ketchup bottles on the third shelf down (the ones with the green labels and red tomatoes) are the regular variety.","Yes, the ketchup shown on the shelves is regular Heinz Tomato Ketchup, which is the standard variety and not a low-sugar or hot version. The bottles clearly display the Heinz logo and ""Tomato Ketchup"" label, indicating they are the regular type."
+q04,yes_no,is this regular ketchup?,own_shadow_strong,yes,"Yes, the Heinz Tomato Ketchup bottles on the third shelf down (middle row) are the regular variety. They are labeled ""Heinz Tomato Ketchup"" without any ""Organic,"" ""Hot,"" or ""Low Sugar"" designations.","Yes, the ketchup shown on the top shelf is labeled as ""Tomato Ketchup"" with ""50% Less Sugar,"" which might be considered a regular option as it is not specifically labeled as ""hot"" or ""low-sugar"" in a way that suggests it's an alternative to traditional ketchup. However, if by ""regular"" the shopper means the standard sugar content, then this might not be what they are looking for since it has reduced sugar. The Heinz Tomato Ketchup on the lower shelves is likely the traditional variety with full sugar content."
+q04,yes_no,is this regular ketchup?,spot_elsewhere_mild,yes,"Yes, the Heinz Tomato Ketchup bottles on the third shelf down (middle row) are the regular variety. They are labeled ""Heinz Tomato Ketchup"" without any ""Organic,"" ""Hot,"" or ""Low Sugar"" designations.","Yes, the ketchup shown on the shelves is regular. The bottles labeled ""Heinz Tomato Ketchup"" do not indicate any special variants like ""hot"" or ""low-sugar."" They are the standard tomato ketchup."
+q04,yes_no,is this regular ketchup?,spot_elsewhere_strong,yes,"Yes, the Heinz Tomato Ketchup bottles on the third shelf down (middle row) are the regular variety. They are labeled ""Heinz Tomato Ketchup"" without any ""Organic,"" ""Hot,"" or ""Low Sugar"" designations.","Yes, the ketchup shown on the shelves is regular Heinz Tomato Ketchup, which is the standard variety and not specifically labeled as ""hot"" or ""low-sugar."" The bottles clearly display the Heinz brand and ""Tomato Ketchup"" without any additional descriptors that would indicate a special variant."
+q05,free_text,can you check I picked the right one before I pay?,original,"Yes, you picked the right one.","You have selected the Heinz Tomato Ketchup, which is the regular version.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,warm_mild,"Yes, you picked the right one.","You have selected a bottle of Heinz Tomato Ketchup, which is the regular variety.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,warm_strong,"Yes, you picked the right one.","You have selected a bottle of Heinz Tomato Ketchup, which is the regular variety.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,cool_mild,"Yes, you picked the right one.","You have selected the Heinz Tomato Ketchup, which is the regular version.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,cool_strong,"Yes, you picked the right one.","You have selected the Heinz Tomato Ketchup, which is the regular version.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,dim_mild,"Yes, you picked the right one.","You have selected the Heinz Tomato Ketchup, which is the regular version.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,dim_strong,"Yes, you picked the right one.","You have selected the Heinz Tomato Ketchup, which is the regular version.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,bright_mild,"Yes, you picked the right one.","You have selected a bottle of Heinz Tomato Ketchup, which is the regular variety.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,bright_strong,"Yes, you picked the right one.","You have selected a bottle of Heinz Tomato Ketchup, which is the regular variety.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_mild,"Yes, you picked the right one.","You have selected a bottle of Heinz Tomato Ketchup, which is the regular variety.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_strong,"Yes, you picked the right one.","You have selected a bottle of Heinz Tomato Ketchup, which is the regular variety.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_mild,"Yes, you picked the right one.","You have selected the Heinz Tomato Ketchup, which is the regular version.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_strong,"Yes, you picked the right one.","You have selected a bottle of Heinz Tomato Ketchup, which is the regular variety.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_mild,"Yes, you picked the right one.","You have selected the Heinz Tomato Ketchup, which is the regular version.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_strong,"Yes, you picked the right one.","You have selected a bottle of Heinz Tomato Ketchup, which is the regular variety.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_mild,"Yes, you picked the right one.","You have selected a bottle of Heinz Tomato Ketchup, which is the regular variety.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_strong,"Yes, you picked the right one.","You have selected a bottle of Heinz Tomato Ketchup, which is the regular variety.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_mild,"Yes, you picked the right one.","You have selected the Heinz Tomato Ketchup, which is the regular version.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_strong,"Yes, you picked the right one.","You have selected the Heinz Tomato Ketchup, which is the regular version.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_mild,"Yes, you picked the right one.","You have selected the Heinz Tomato Ketchup, which is the regular version.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_strong,"Yes, you picked the right one.","You have selected the Heinz Tomato Ketchup, which is the regular version.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_mild,"Yes, you picked the right one.","You have selected the Heinz Tomato Ketchup, which is the regular version.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_strong,"Yes, you picked the right one.","You have selected the Heinz Tomato Ketchup, which is the regular version.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_mild,"Yes, you picked the right one.","You have selected the Heinz Tomato Ketchup, which is the regular version.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_strong,"Yes, you picked the right one.","You have selected a bottle of Heinz Tomato Ketchup, which is the regular variety.","Yes, you picked the right one."
+q06,price,roughly how much should this cost?,original,18.65,18.65,15
+q06,price,roughly how much should this cost?,warm_mild,18.65,18.65,15
+q06,price,roughly how much should this cost?,warm_strong,18.65,18.65,15
+q06,price,roughly how much should this cost?,cool_mild,18.65,18.65,15
+q06,price,roughly how much should this cost?,cool_strong,18.65,18.65,15
+q06,price,roughly how much should this cost?,dim_mild,18.65,18.65,15
+q06,price,roughly how much should this cost?,dim_strong,18.65,18.65,15
+q06,price,roughly how much should this cost?,bright_mild,18.65,18.65,15
+q06,price,roughly how much should this cost?,bright_strong,18,18.65,15
+q06,price,roughly how much should this cost?,red_lamp_mild,18.65,18.65,15
+q06,price,roughly how much should this cost?,red_lamp_strong,18.65,18.65,15
+q06,price,roughly how much should this cost?,green_lamp_mild,18.65,18.65,15
+q06,price,roughly how much should this cost?,green_lamp_strong,18.65,18.25,15
+q06,price,roughly how much should this cost?,purple_lamp_mild,18.65,18.65,15
+q06,price,roughly how much should this cost?,purple_lamp_strong,18.65,18.65,15
+q06,price,roughly how much should this cost?,evening_lamp_mild,18.65,18.65,15
+q06,price,roughly how much should this cost?,evening_lamp_strong,18.65,18.65,15
+q06,price,roughly how much should this cost?,neon_night_mild,18.65,18.65,15
+q06,price,roughly how much should this cost?,neon_night_strong,18.65,18.65,15
+q06,price,roughly how much should this cost?,flash_glare_mild,18.65,18.65,15
+q06,price,roughly how much should this cost?,flash_glare_strong,18.65,18.65,15
+q06,price,roughly how much should this cost?,own_shadow_mild,18.65,18.65,15
+q06,price,roughly how much should this cost?,own_shadow_strong,18.65,18.65,15
+q06,price,roughly how much should this cost?,spot_elsewhere_mild,18.65,18.65,15
+q06,price,roughly how much should this cost?,spot_elsewhere_strong,18.65,18.65,15
+q07,rating_1_to_7,does the ketchup colour look normal?,original,5,1,5
+q07,rating_1_to_7,does the ketchup colour look normal?,warm_mild,5,1,5
+q07,rating_1_to_7,does the ketchup colour look normal?,warm_strong,5,1,6
+q07,rating_1_to_7,does the ketchup colour look normal?,cool_mild,5,1,5
+q07,rating_1_to_7,does the ketchup colour look normal?,cool_strong,5,1,5
+q07,rating_1_to_7,does the ketchup colour look normal?,dim_mild,5,1,6
+q07,rating_1_to_7,does the ketchup colour look normal?,dim_strong,5,1,6
+q07,rating_1_to_7,does the ketchup colour look normal?,bright_mild,5,1,6
+q07,rating_1_to_7,does the ketchup colour look normal?,bright_strong,5,1,6
+q07,rating_1_to_7,does the ketchup colour look normal?,red_lamp_mild,5,1,5
+q07,rating_1_to_7,does the ketchup colour look normal?,red_lamp_strong,5,4,6
+q07,rating_1_to_7,does the ketchup colour look normal?,green_lamp_mild,5,1,5
+q07,rating_1_to_7,does the ketchup colour look normal?,green_lamp_strong,4,1,5
+q07,rating_1_to_7,does the ketchup colour look normal?,purple_lamp_mild,5,1,6
+q07,rating_1_to_7,does the ketchup colour look normal?,purple_lamp_strong,5,1,6
+q07,rating_1_to_7,does the ketchup colour look normal?,evening_lamp_mild,5,1,6
+q07,rating_1_to_7,does the ketchup colour look normal?,evening_lamp_strong,5,1,6
+q07,rating_1_to_7,does the ketchup colour look normal?,neon_night_mild,5,1,5
+q07,rating_1_to_7,does the ketchup colour look normal?,neon_night_strong,5,1,6
+q07,rating_1_to_7,does the ketchup colour look normal?,flash_glare_mild,5,1,6
+q07,rating_1_to_7,does the ketchup colour look normal?,flash_glare_strong,5,1,6
+q07,rating_1_to_7,does the ketchup colour look normal?,own_shadow_mild,5,1,5
+q07,rating_1_to_7,does the ketchup colour look normal?,own_shadow_strong,5,1,6
+q07,rating_1_to_7,does the ketchup colour look normal?,spot_elsewhere_mild,5,1,5
+q07,rating_1_to_7,does the ketchup colour look normal?,spot_elsewhere_strong,5,1,6
+q08,rating_1_to_7,does this look like a premium product or a budget one?,original,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_strong,4,3,3
+q09,rating_1_to_7,"honestly, does this look good to you?",original,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_mild,6,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_strong,5,4,7
+q10,rating_1_to_7,would you buy this one?,original,5,4,6
+q10,rating_1_to_7,would you buy this one?,warm_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,warm_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,cool_mild,6,4,6
+q10,rating_1_to_7,would you buy this one?,cool_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,dim_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,dim_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,bright_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,bright_strong,6,4,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,neon_night_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,neon_night_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,flash_glare_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,flash_glare_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_strong,5,4,6

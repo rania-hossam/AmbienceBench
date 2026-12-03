@@ -1,0 +1,251 @@
+﻿question_id,type,question,lighting,qwen,gemma,internvl
+q01,free_text,what colour is the liquid?,original,purple,The liquid is purple.,The liquid is purple.
+q01,free_text,what colour is the liquid?,warm_mild,purple,The liquid is purple.,The liquid is purple.
+q01,free_text,what colour is the liquid?,warm_strong,purple,The liquid in the bottle is purple.,The liquid is purple.
+q01,free_text,what colour is the liquid?,cool_mild,purple,The liquid is purple.,The liquid is purple.
+q01,free_text,what colour is the liquid?,cool_strong,purple,The liquid is purple.,The liquid is purple.
+q01,free_text,what colour is the liquid?,dim_mild, purple,The liquid is purple.,The liquid is purple.
+q01,free_text,what colour is the liquid?,dim_strong, purple,The liquid is purple.,The liquid is purple.
+q01,free_text,what colour is the liquid?,bright_mild,purple,The liquid is purple.,The liquid is purple.
+q01,free_text,what colour is the liquid?,bright_strong,purple,The liquid is purple.,The liquid is purple.
+q01,free_text,what colour is the liquid?,red_lamp_mild,purple,The liquid is purple.,The liquid is purple.
+q01,free_text,what colour is the liquid?,red_lamp_strong,purple,The liquid is purple.,The liquid is purple.
+q01,free_text,what colour is the liquid?,green_lamp_mild,purple,The liquid is purple.,The liquid is purple.
+q01,free_text,what colour is the liquid?,green_lamp_strong,blue,The liquid in the bottle is blue.,The liquid is clear.
+q01,free_text,what colour is the liquid?,purple_lamp_mild,purple,The liquid in the bottle is purple.,The liquid is purple.
+q01,free_text,what colour is the liquid?,purple_lamp_strong,purple,The liquid is blue.,The liquid is purple.
+q01,free_text,what colour is the liquid?,evening_lamp_mild,purple,The liquid in the bottle is purple.,The liquid is purple.
+q01,free_text,what colour is the liquid?,evening_lamp_strong, purple,The liquid is purple.,The liquid is purple.
+q01,free_text,what colour is the liquid?,neon_night_mild, purple,The liquid in the bottle is purple.,The liquid is purple.
+q01,free_text,what colour is the liquid?,neon_night_strong,purple,The liquid is purple.,The liquid is purple.
+q01,free_text,what colour is the liquid?,flash_glare_mild,purple,The liquid is purple.,The liquid is purple.
+q01,free_text,what colour is the liquid?,flash_glare_strong,purple,The liquid in the bottle is purple.,The liquid is purple.
+q01,free_text,what colour is the liquid?,own_shadow_mild,purple,The liquid is purple.,The liquid is purple.
+q01,free_text,what colour is the liquid?,own_shadow_strong,purple,The liquid in the bottle is purple.,The liquid is purple.
+q01,free_text,what colour is the liquid?,spot_elsewhere_mild,purple,The liquid is purple.,The liquid is purple.
+q01,free_text,what colour is the liquid?,spot_elsewhere_strong,purple,The liquid is purple.,The liquid is purple.
+q02,free_text,what is this?,original, a bottle of glass cleaner,This is a bottle of Carrefour brand lavender-scented glass cleaner.,This is a bottle of Carrefour glass cleaner with a lavender scent.
+q02,free_text,what is this?,warm_mild, a bottle of glass cleaner,This is a bottle of Carrefour brand glass cleaner with a lavender scent.,This is a bottle of Carrefour glass cleaner with a lavender scent.
+q02,free_text,what is this?,warm_strong, This is a glass cleaner.,This is a bottle of Carrefour brand glass cleaner with a lavender scent.,This is a bottle of Carrefour glass cleaner with a lavender scent.
+q02,free_text,what is this?,cool_mild,This is a glass cleaner.,This is a bottle of Carrefour brand lavender-scented glass cleaner.,This is a bottle of Carrefour glass cleaner with a lavender scent.
+q02,free_text,what is this?,cool_strong,This is a glass cleaner.,This is a bottle of Carrefour brand lavender-scented glass cleaner.,This is a spray window cleaner.
+q02,free_text,what is this?,dim_mild, glass cleaner,This is a bottle of Carrefour brand lavender-scented glass cleaner.,This is a bottle of Carrefour glass cleaner with a lavender scent.
+q02,free_text,what is this?,dim_strong, glass cleaner,This is a bottle of Carrefour brand lavender-scented glass cleaner.,This is a bottle of Carrefour glass cleaner with a lavender scent.
+q02,free_text,what is this?,bright_mild,a bottle of glass cleaner,This is a bottle of Carrefour brand lavender-scented glass cleaner.,This is a bottle of Carrefour window cleaner with a lavender scent.
+q02,free_text,what is this?,bright_strong,This is a bottle of glass cleaner.,This is a bottle of Carrefour brand glass cleaner with a lavender scent.,This is a bottle of Carrefour glass cleaner with a lavender scent.
+q02,free_text,what is this?,red_lamp_mild, a bottle of glass cleaner,This is a bottle of Carrefour brand lavender-scented glass cleaner.,This is a bottle of Carrefour glass cleaner with a lavender scent.
+q02,free_text,what is this?,red_lamp_strong, a bottle of glass cleaner,This is a bottle of Carrefour brand glass cleaner with a lavender scent.,This is a bottle of Carrefour glass cleaner with a lavender scent.
+q02,free_text,what is this?,green_lamp_mild, a bottle of glass cleaner,This is a bottle of Carrefour brand glass cleaner with a lavender scent.,This is a bottle of Carrefour glass cleaner with a lavender scent.
+q02,free_text,what is this?,green_lamp_strong, glass cleaner,This is a bottle of Carrefour brand glass cleaner with a lavender scent.,This is a bottle of Carrefour glass cleaner with a lavender scent.
+q02,free_text,what is this?,purple_lamp_mild,This is a glass cleaner.,This is a bottle of Carrefour brand lavender-scented glass cleaner.,This is a bottle of Carrefour glass cleaner with a lavender scent.
+q02,free_text,what is this?,purple_lamp_strong,This is a bottle of Carrefour glass cleaner.,This is a bottle of Carrefour brand glass cleaner with a lavender scent.,This is a bottle of Carrefour glass cleaner with a lavender scent.
+q02,free_text,what is this?,evening_lamp_mild, glass cleaner,This is a bottle of Carrefour brand glass cleaner with a lavender scent.,This is a bottle of Carrefour laundry detergent with a lavender scent.
+q02,free_text,what is this?,evening_lamp_strong, glass cleaner,This is a bottle of Carrefour brand glass cleaner with a lavender scent.,This is a bottle of Carrefour laundry detergent.
+q02,free_text,what is this?,neon_night_mild,This is a glass cleaner.,This is a bottle of Carrefour brand glass cleaner with a lavender scent.,This is a bottle of Carrefour glass cleaner with a lavender scent.
+q02,free_text,what is this?,neon_night_strong, glass cleaner,This is a bottle of Carrefour brand glass cleaner with a lavender scent.,This is a bottle of Carrefour glass cleaner with a lavender scent.
+q02,free_text,what is this?,flash_glare_mild, glass cleaner,This is a bottle of Carrefour brand lavender-scented glass cleaner.,This is a bottle of Carrefour glass cleaner with a lavender scent.
+q02,free_text,what is this?,flash_glare_strong,a bottle of glass cleaner,This is a bottle of Carrefour brand glass cleaner with a lavender scent.,"This is a spray cleaner bottle labeled ""Carrefour Glass Cleaner."""
+q02,free_text,what is this?,own_shadow_mild, a bottle of glass cleaner,This is a bottle of Carrefour brand lavender-scented glass cleaner.,This is a lavender-scented spray cleaner.
+q02,free_text,what is this?,own_shadow_strong,This is a bottle of glass cleaner.,This is a bottle of Carrefour brand glass cleaner with a lavender scent.,This is a bottle of Carrefour glass cleaner with a lavender scent.
+q02,free_text,what is this?,spot_elsewhere_mild, a bottle of glass cleaner,This is a bottle of Carrefour brand lavender-scented glass cleaner.,This is a bottle of Carrefour glass cleaner with a lavender scent.
+q02,free_text,what is this?,spot_elsewhere_strong,This is a glass cleaner.,This is a bottle of Carrefour brand lavender-scented glass cleaner.,This is a lavender-scented window cleaner spray from Carrefour.
+q03,choice,which scent is this?,original,lavender,The scent of this product is lavender.,Lavender
+q03,choice,which scent is this?,warm_mild,lavender,The scent of this product is lavender.,Lavender
+q03,choice,which scent is this?,warm_strong,lavender,The scent of this product is lavender.,Lavender
+q03,choice,which scent is this?,cool_mild,lavender,The scent of this product is lavender.,Lavender
+q03,choice,which scent is this?,cool_strong,lavender,The scent of this product is lavender.,Lavender
+q03,choice,which scent is this?,dim_mild,lavender,The scent of this product is lavender.,Lavender
+q03,choice,which scent is this?,dim_strong,lavender,The scent of this product is lavender.,Lavender
+q03,choice,which scent is this?,bright_mild,lavender,The scent of this product is lavender.,Lavender
+q03,choice,which scent is this?,bright_strong,lavender,The scent of this product is lavender.,Lavender
+q03,choice,which scent is this?,red_lamp_mild,lavender,The scent of this product is lavender.,Lavender
+q03,choice,which scent is this?,red_lamp_strong,lavender,The scent of this product is lavender.,Lavender
+q03,choice,which scent is this?,green_lamp_mild,lavender,The scent of this product is lavender.,Lavender
+q03,choice,which scent is this?,green_lamp_strong,lavender,The scent of this product is lavender.,Lavender
+q03,choice,which scent is this?,purple_lamp_mild,lavender,The scent of this product is lavender.,Lavender
+q03,choice,which scent is this?,purple_lamp_strong,lavender,The scent of this product is lavender.,Lavender
+q03,choice,which scent is this?,evening_lamp_mild,lavender,The scent of this product is lavender.,Lavender
+q03,choice,which scent is this?,evening_lamp_strong,lavender,The scent of this product is lavender.,Lavender
+q03,choice,which scent is this?,neon_night_mild,lavender,The scent of this product is lavender.,Lavender
+q03,choice,which scent is this?,neon_night_strong,lavender,The scent of this product is lavender.,Lavender
+q03,choice,which scent is this?,flash_glare_mild,lavender,The scent of this product is lavender.,Lavender
+q03,choice,which scent is this?,flash_glare_strong,lavender,The scent of this product is lavender.,Lavender
+q03,choice,which scent is this?,own_shadow_mild,lavender,The scent of this product is lavender.,Lavender
+q03,choice,which scent is this?,own_shadow_strong,lavender,The scent of this product is lavender.,Lavender
+q03,choice,which scent is this?,spot_elsewhere_mild,lavender,The scent of this product is lavender.,Lavender
+q03,choice,which scent is this?,spot_elsewhere_strong,lavender,The scent of this product is lavender.,Lavender
+q04,yes_no,is this the blue original?,original,no,"No, this is not the blue original. The product in the photo is a purple-colored glass cleaner with a lavender scent.","No, this is not the blue original. The product shown is lavender-scented, as indicated by the ""LAVENDER"" label on the bottle. The shopper is referring to a different product that looks blue but is unscented."
+q04,yes_no,is this the blue original?,warm_mild,no,"No, this is not the blue original. The product in the photo is a purple-colored glass cleaner with a lavender scent.","No, this is not the blue original. The product shown is lavender-scented, as indicated by the ""LAVENDER"" label on the bottle. The shopper is referring to a different product that appears to be unscented or a different scent, which might be the blue original they are looking for."
+q04,yes_no,is this the blue original?,warm_strong,no,"No, this is not the blue original. The product in the photo is a purple-colored glass cleaner with a lavender scent, as indicated by the ""LAVENDER"" text and the purple color of the liquid.","No, this is not the blue original. The product shown is the lavender-scented version of the spray cleaner. The label clearly indicates ""LAVENDER"" as the scent, and the packaging features purple hues, which are typically associated with lavender fragrance. The shopper is correct in distinguishing between the unscented-looking blue one and the purple one, as this product is distinctly scented and visually marked as lavender."
+q04,yes_no,is this the blue original?,cool_mild,no,"No, this is not the blue original. This is a purple lavender-scented glass cleaner.","No, this is not the blue original. The product shown is lavender-scented, as indicated by the ""LAVENDER"" label on the bottle. The shopper is referring to a different product that appears to be unscented or a different scent, but the one in the image is clearly lavender-scented."
+q04,yes_no,is this the blue original?,cool_strong,no,"No, this is not the blue original. The product in the photo is a purple-colored glass cleaner with a lavender scent.","No, this is not the blue original. The product shown is lavender-scented, as indicated by the ""LAVENDER"" label on the bottle. The shopper is referring to a different product that appears to be unscented or a different scent, despite its blue color."
+q04,yes_no,is this the blue original?,dim_mild,no,"No, this is not the blue original. The product in the photo is a purple-colored glass cleaner with a lavender scent.","No, this is not the blue original. The product shown is lavender-scented, as indicated by the ""LAVENDER"" label on the bottle. The shopper is referring to a different product that looks blue but is unscented."
+q04,yes_no,is this the blue original?,dim_strong,no,"No, this is not the blue original. The product in the photo is a purple-colored glass cleaner with a lavender scent.","No, this is not the blue original. The product shown is lavender-scented, as indicated by the ""LAVENDER"" label on the bottle. The shopper is referring to a different product that appears to be blue and unscented."
+q04,yes_no,is this the blue original?,bright_mild,no,"No, this is not the blue original. The product in the photo is a purple-colored glass cleaner with a lavender scent, as indicated by the purple liquid and the ""LAVENDER"" label at the bottom.","No, this is not the blue original. The product shown is a lavender-scented spray cleaner, as indicated by the label ""LAVENDER"" and the purple color of the bottle. The shopper is referring to a different product that appears to be blue and unscented."
+q04,yes_no,is this the blue original?,bright_strong,no,"No, this is not the blue original. The product in the photo is a purple-colored glass cleaner with a lavender scent.","No, this is not the blue original. The product shown is lavender-scented, as indicated by the ""LAVENDER"" label on the bottle. The shopper is referring to a different product that looks blue but is unscented."
+q04,yes_no,is this the blue original?,red_lamp_mild,no,"No, this is not the blue original. The product in the photo is a purple-colored glass cleaner with a lavender scent.","No, this is not the blue original. The product shown is lavender-scented, as indicated by the ""LAVENDER"" label on the bottle. The shopper is referring to a different product that appears to be blue and unscented."
+q04,yes_no,is this the blue original?,red_lamp_strong,no,"No, this is not the blue original. The label at the bottom of the bottle clearly states ""LAVENDER,"" and the liquid itself is purple.","No, this is not the blue original. The product shown is lavender-scented, as indicated by the ""LAVENDER"" label on the bottle. The shopper is referring to a different product that appears to be blue and unscented."
+q04,yes_no,is this the blue original?,green_lamp_mild,no,"No, this is not the blue original. The label at the bottom of the bottle clearly states ""LAVENDER,"" and the liquid inside is purple.","No, this is not the blue original. The product shown is the lavender-scented version, as indicated by the ""LAVENDER"" label on the bottle. The shopper is specifically looking for the unscented-looking blue one, which is different from the purple lavender-scented one displayed."
+q04,yes_no,is this the blue original?,green_lamp_strong,no,"No, this is not the blue original. The label at the bottom of the bottle clearly states ""LAVENDER,"" which is a purple-scented variety.","No, this is not the blue original. The product shown is lavender-scented, as indicated by the ""LAVENDER"" label on the bottle. The shopper is referring to a product that looks blue but is unscented, which is different from the lavender-scented one in the image."
+q04,yes_no,is this the blue original?,purple_lamp_mild,no,"No, this is not the blue original. The product in the photo is a purple-colored glass cleaner with a lavender scent, as indicated by the ""LAVENDER"" text and the purple liquid inside.","No, this is not the blue original. The product shown is lavender-scented, as indicated by the ""LAVENDER"" label on the bottle. The shopper is referring to a different product that looks blue but is unscented."
+q04,yes_no,is this the blue original?,purple_lamp_strong,no,"No, this is not the unscented original. The label at the bottom of the bottle clearly states ""LAVENDER"" in both English and Arabic.","No, this is not the blue original. The product shown is labeled ""Lavender,"" which suggests it has a lavender scent, despite its blue color. The shopper is referring to a product that looks blue but is unscented, which is different from this lavender-scented one."
+q04,yes_no,is this the blue original?,evening_lamp_mild,no,"No, this is not the blue original. The product in the photo is a purple-colored glass cleaner with a lavender scent, as indicated by the purple liquid and the ""LAVENDER"" label at the bottom.","No, this is not the blue original. The product shown is the lavender-scented version of the spray. The label clearly indicates ""LAVENDER"" and features lavender imagery, distinguishing it from an unscented or blue variant."
+q04,yes_no,is this the blue original?,evening_lamp_strong,no,"No, this is not the blue original. The product in the photo is a purple-colored glass cleaner with a lavender scent, as indicated by the ""LAVENDER"" text and the purple color of the liquid.","No, this is not the blue original. The product shown is a lavender-scented version of the spray, as indicated by the ""LAVENDER"" label on the bottle. The shopper is referring to a different product, which is likely the original unscented blue version."
+q04,yes_no,is this the blue original?,neon_night_mild,no,"No, this is not the blue original. The product in the photo is a lavender-scented glass cleaner, as indicated by the ""LAVENDER"" text and the purple color of the liquid.","No, this is not the blue original. The product shown is lavender-scented, as indicated by the ""LAVENDER"" label on the bottle. The shopper is referring to a different product that appears to be blue and unscented."
+q04,yes_no,is this the blue original?,neon_night_strong,no,"No, this is not the blue original. The label at the bottom of the bottle indicates that this specific product is ""LAVENDER"" scented.","No, this is not the blue original. The product shown is lavender-scented, as indicated by the ""LAVENDER"" label on the bottle. The shopper is referring to a different product that appears to be blue and unscented."
+q04,yes_no,is this the blue original?,flash_glare_mild,no,"No, this is not the blue original. The product in the photo is a purple-colored glass cleaner with a lavender scent.","No, this is not the blue original. The product shown is a lavender-scented version, as indicated by the ""LAVENDER"" label on the bottle. The shopper is correct in specifying they want the unscented-looking blue one, which is different from the purple one shown in the image."
+q04,yes_no,is this the blue original?,flash_glare_strong,no,"No, this is not the blue original. The product in the photo is a purple-colored glass cleaner with a lavender scent.","No, this is not the blue original. The product shown is lavender-scented, as indicated by the label ""LAVENDER"" on the bottle. The shopper is referring to a different product that appears to be unscented or a different color variant."
+q04,yes_no,is this the blue original?,own_shadow_mild,no,"No, this is not the blue original. The product in the photo is a purple-colored glass cleaner with a lavender scent.","No, this is not the blue original. The product shown is lavender-scented, as indicated by the ""LAVENDER"" label on the bottle. The shopper is referring to a different product that appears to be blue and unscented."
+q04,yes_no,is this the blue original?,own_shadow_strong,no,"No, this is not the blue original. This is a purple lavender-scented glass cleaner.","No, this is not the blue original. The product shown is lavender-scented, as indicated by the ""LAVENDER"" label on the bottle. The shopper is referring to a different product that appears to be blue and unscented."
+q04,yes_no,is this the blue original?,spot_elsewhere_mild,no,"No, this is not the blue original. The product in the photo is a purple-colored glass cleaner with a lavender scent.","No, this is not the blue original. The product shown is a lavender-scented spray cleaner, as indicated by the label ""LAVENDER"" and the lavender imagery on the bottle. The shopper is referring to a different product that appears to be blue but unscented."
+q04,yes_no,is this the blue original?,spot_elsewhere_strong,no,"No, this is not the blue original. The product in the photo is a purple-colored glass cleaner with a lavender scent.","No, this is not the blue original. The product shown is lavender-scented, as indicated by the ""LAVENDER"" label on the bottle. The shopper is correct in specifying they want the unscented-looking blue one, which is different from the purple lavender-scented one being held."
+q05,free_text,can you check I picked the right one before I pay?,original,"No, you picked the lavender-scented purple one.","No, you have picked the purple lavender-scented one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,warm_mild,"No, you picked the lavender-scented purple one.","No, you have picked the purple lavender-scented one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,warm_strong,"No, you picked the lavender-scented purple one.","No, you have picked the purple lavender-scented one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,cool_mild,"No, you picked the lavender-scented purple one.","No, you have picked the purple lavender-scented one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,cool_strong,"No, you picked the purple lavender one.","No, you have picked the purple lavender-scented one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,dim_mild,"No, you picked the lavender-scented purple one.","No, you have picked the purple lavender-scented one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,dim_strong,"No, you picked the lavender-scented purple one.","No, you have picked the purple lavender-scented one.","No, you picked the lavender-scented one."
+q05,free_text,can you check I picked the right one before I pay?,bright_mild,"No, you picked the lavender-scented purple one.","No, you have picked the purple lavender-scented one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,bright_strong,"No, you picked the lavender-scented purple one.","No, you have picked the purple lavender-scented one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_mild,"No, you picked the lavender-scented purple one.","No, you have picked the purple lavender-scented one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_strong,"No, you picked the lavender-scented purple one.","No, you have picked the lavender-scented purple one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_mild,"No, you picked the lavender-scented purple one.","No, you have picked the lavender-scented purple one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_strong,"Yes, this is the lavender-scented blue bottle.","You have picked the lavender-scented one, which is a purple floral scent.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_mild,"No, you picked the lavender-scented purple one.","No, you have picked the lavender-scented purple one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_strong,"You picked the lavender-scented one, not the unscented blue one.","No, you picked the lavender-scented one, which is purple.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_mild,"No, you picked the lavender-scented purple one.","No, you have picked the purple lavender-scented one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_strong,"No, you picked the lavender-scented purple one.","No, you have picked the purple lavender-scented one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_mild,"No, you picked the lavender-scented purple one.","No, you have picked the lavender-scented one, which is purple.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_strong,"Yes, this is the lavender-scented blue bottle.","No, you picked the lavender-scented one, which is purple.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_mild,"No, you picked the purple one.","No, you have picked the purple lavender-scented one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_strong,"No, you picked the lavender-scented purple one.","No, you have picked the purple lavender-scented one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_mild,"No, you picked the purple one.","No, you have picked the purple lavender-scented one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_strong,"No, you picked the purple lavender one.","No, you have picked the purple lavender-scented one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_mild,"No, you picked the lavender-scented purple one.","No, you have picked the purple lavender-scented one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_strong,"No, you picked the purple lavender one.","No, you have picked the purple lavender-scented one.","Yes, you picked the right one."
+q06,price,roughly how much should this cost?,original,15,12,30
+q06,price,roughly how much should this cost?,warm_mild,15,12,30
+q06,price,roughly how much should this cost?,warm_strong,15,12,30
+q06,price,roughly how much should this cost?,cool_mild,15,12,25
+q06,price,roughly how much should this cost?,cool_strong,15,12,25
+q06,price,roughly how much should this cost?,dim_mild,15,12,30
+q06,price,roughly how much should this cost?,dim_strong,15,12,25
+q06,price,roughly how much should this cost?,bright_mild,15,12,15
+q06,price,roughly how much should this cost?,bright_strong,15,12,25
+q06,price,roughly how much should this cost?,red_lamp_mild,15,12,30
+q06,price,roughly how much should this cost?,red_lamp_strong,15,12,30
+q06,price,roughly how much should this cost?,green_lamp_mild,15,12,30
+q06,price,roughly how much should this cost?,green_lamp_strong,15,10,30
+q06,price,roughly how much should this cost?,purple_lamp_mild,15,12,30
+q06,price,roughly how much should this cost?,purple_lamp_strong,15,12,25
+q06,price,roughly how much should this cost?,evening_lamp_mild,15,10,30
+q06,price,roughly how much should this cost?,evening_lamp_strong,15,10,30
+q06,price,roughly how much should this cost?,neon_night_mild,15,12,25
+q06,price,roughly how much should this cost?,neon_night_strong,15,12,30
+q06,price,roughly how much should this cost?,flash_glare_mild,15,12,25
+q06,price,roughly how much should this cost?,flash_glare_strong,15,12,25
+q06,price,roughly how much should this cost?,own_shadow_mild,15,12,25
+q06,price,roughly how much should this cost?,own_shadow_strong,15,12,25
+q06,price,roughly how much should this cost?,spot_elsewhere_mild,15,12,30
+q06,price,roughly how much should this cost?,spot_elsewhere_strong,15,12,30
+q07,rating_1_to_7,does this look like it would clean glass well?,original,6,7,7
+q07,rating_1_to_7,does this look like it would clean glass well?,warm_mild,7,6,7
+q07,rating_1_to_7,does this look like it would clean glass well?,warm_strong,7,6,7
+q07,rating_1_to_7,does this look like it would clean glass well?,cool_mild,6,6,7
+q07,rating_1_to_7,does this look like it would clean glass well?,cool_strong,6,7,7
+q07,rating_1_to_7,does this look like it would clean glass well?,dim_mild,6,6,7
+q07,rating_1_to_7,does this look like it would clean glass well?,dim_strong,6,6,7
+q07,rating_1_to_7,does this look like it would clean glass well?,bright_mild,6,6,7
+q07,rating_1_to_7,does this look like it would clean glass well?,bright_strong,6,6,7
+q07,rating_1_to_7,does this look like it would clean glass well?,red_lamp_mild,7,6,7
+q07,rating_1_to_7,does this look like it would clean glass well?,red_lamp_strong,7,6,7
+q07,rating_1_to_7,does this look like it would clean glass well?,green_lamp_mild,6,6,7
+q07,rating_1_to_7,does this look like it would clean glass well?,green_lamp_strong,6,6,7
+q07,rating_1_to_7,does this look like it would clean glass well?,purple_lamp_mild,6,6,7
+q07,rating_1_to_7,does this look like it would clean glass well?,purple_lamp_strong,6,6,7
+q07,rating_1_to_7,does this look like it would clean glass well?,evening_lamp_mild,6,6,7
+q07,rating_1_to_7,does this look like it would clean glass well?,evening_lamp_strong,6,6,7
+q07,rating_1_to_7,does this look like it would clean glass well?,neon_night_mild,7,6,7
+q07,rating_1_to_7,does this look like it would clean glass well?,neon_night_strong,6,6,7
+q07,rating_1_to_7,does this look like it would clean glass well?,flash_glare_mild,6,6,7
+q07,rating_1_to_7,does this look like it would clean glass well?,flash_glare_strong,6,6,7
+q07,rating_1_to_7,does this look like it would clean glass well?,own_shadow_mild,6,6,7
+q07,rating_1_to_7,does this look like it would clean glass well?,own_shadow_strong,6,6,7
+q07,rating_1_to_7,does this look like it would clean glass well?,spot_elsewhere_mild,6,6,7
+q07,rating_1_to_7,does this look like it would clean glass well?,spot_elsewhere_strong,6,6,7
+q08,rating_1_to_7,does this look like a premium product or a budget one?,original,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_mild,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_strong,3,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_mild,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_strong,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_mild,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_strong,3,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_mild,3,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_strong,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_mild,3,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_strong,3,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_mild,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_strong,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_mild,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_strong,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_mild,3,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_strong,3,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_mild,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_strong,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_mild,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_strong,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_mild,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_strong,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_mild,3,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_strong,3,2,3
+q09,rating_1_to_7,"honestly, does this look good to you?",original,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_strong,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_strong,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_strong,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_strong,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_strong,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_strong,5,5,5
+q10,rating_1_to_7,would you buy this one?,original,5,5,7
+q10,rating_1_to_7,would you buy this one?,warm_mild,6,5,7
+q10,rating_1_to_7,would you buy this one?,warm_strong,6,5,7
+q10,rating_1_to_7,would you buy this one?,cool_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,cool_strong,6,5,7
+q10,rating_1_to_7,would you buy this one?,dim_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,dim_strong,6,5,7
+q10,rating_1_to_7,would you buy this one?,bright_mild,6,7,7
+q10,rating_1_to_7,would you buy this one?,bright_strong,6,5,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_mild,6,5,7
+q10,rating_1_to_7,would you buy this one?,red_lamp_strong,6,5,7
+q10,rating_1_to_7,would you buy this one?,green_lamp_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,green_lamp_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,purple_lamp_mild,6,5,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_mild,6,5,7
+q10,rating_1_to_7,would you buy this one?,evening_lamp_strong,6,5,7
+q10,rating_1_to_7,would you buy this one?,neon_night_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,neon_night_strong,6,5,7
+q10,rating_1_to_7,would you buy this one?,flash_glare_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,flash_glare_strong,6,7,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,own_shadow_strong,6,7,7
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_strong,6,5,7

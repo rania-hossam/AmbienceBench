@@ -1,0 +1,191 @@
+﻿question_id,type,question,lighting,qwen,gemma,internvl
+q01,free_text,what colour is the can label?,original,red,"The can label is primarily red, yellow, and white.",The can label is red.
+q01,free_text,what colour is the can label?,warm_mild,red,The can label is primarily red and yellow.,The can label is red.
+q01,free_text,what colour is the can label?,warm_strong,red,The can label is primarily red and yellow.,The can label is red.
+q01,free_text,what colour is the can label?,cool_mild,red,The can label is primarily red and yellow.,The can label is red.
+q01,free_text,what colour is the can label?,cool_strong,red,The can label is primarily red and yellow.,The can label is red.
+q01,free_text,what colour is the can label?,dim_mild,red,The can label is primarily red and yellow.,The can label is red.
+q01,free_text,what colour is the can label?,dim_strong,red,The can label is primarily red and yellow.,The can label is red.
+q01,free_text,what colour is the can label?,bright_mild,red,"The can label is primarily red, yellow, and white.",The can label is red and yellow.
+q01,free_text,what colour is the can label?,bright_strong,red,"The can label is primarily red, yellow, and white.",The can label is red and yellow.
+q01,free_text,what colour is the can label?,red_lamp_mild,red,The can label is primarily red and yellow.,The can label is red.
+q01,free_text,what colour is the can label?,red_lamp_strong,red,The can label is primarily red and yellow.,The can label is red.
+q01,free_text,what colour is the can label?,green_lamp_mild,red,"The can label is primarily red, yellow, and white.",The can label is red.
+q01,free_text,what colour is the can label?,green_lamp_strong,red,"The can label is primarily red, yellow, and white.",The can label is red and yellow.
+q01,free_text,what colour is the can label?,purple_lamp_mild,red,"The can label is primarily red, yellow, and white.",The can label is red.
+q01,free_text,what colour is the can label?,purple_lamp_strong,red,"The can label is primarily red, yellow, and white.",The can label is red.
+q01,free_text,what colour is the can label?,evening_lamp_mild,red,The can label is primarily red and yellow.,The can label is red.
+q01,free_text,what colour is the can label?,evening_lamp_strong,red,The can label is primarily red and yellow.,The can label is red.
+q01,free_text,what colour is the can label?,neon_night_mild,red,"The can label is primarily red, yellow, and white.",The can label is red and yellow.
+q01,free_text,what colour is the can label?,neon_night_strong,red,"The can label is primarily red, yellow, and white.",The can label is red and yellow.
+q02,free_text,what is this?,original,a can of salted peanuts,This is a container of Best brand salted peanuts.,A container of salted peanuts.
+q02,free_text,what is this?,warm_mild,a can of peanuts,This is a container of Best brand salted peanuts.,A container of salted peanuts.
+q02,free_text,what is this?,warm_strong,a can of peanuts,This is a container of Best brand salted peanuts.,A container of salted peanuts.
+q02,free_text,what is this?,cool_mild,a can of salted peanuts,This is a cup of Best brand salted peanuts.,A container of salted peanuts.
+q02,free_text,what is this?,cool_strong,a can of salted peanuts,This is a container of Best brand salted peanuts.,A container of salted peanuts.
+q02,free_text,what is this?,dim_mild,a can of salted peanuts,This is a container of Best brand salted peanuts.,A container of salted peanuts.
+q02,free_text,what is this?,dim_strong, salted peanuts,This is a container of Best brand salted peanuts.,A container of salted peanuts.
+q02,free_text,what is this?,bright_mild,a can of salted peanuts,This is a container of Best brand salted peanuts.,A container of salted peanuts.
+q02,free_text,what is this?,bright_strong,a can of salted peanuts,This is a cup of Best brand salted peanuts.,A container of salted peanuts.
+q02,free_text,what is this?,red_lamp_mild,a can of peanuts,This is a container of Best brand salted peanuts.,A container of salted peanuts.
+q02,free_text,what is this?,red_lamp_strong, salted peanuts,This is a hand holding a container of Best brand salted peanuts in a store.,A container of salted peanuts.
+q02,free_text,what is this?,green_lamp_mild, salted peanuts,This is a container of Best brand salted peanuts.,A container of salted peanuts.
+q02,free_text,what is this?,green_lamp_strong,a can of peanuts,This is a container of Best brand salted peanuts.,A container of salted peanuts.
+q02,free_text,what is this?,purple_lamp_mild,a can of peanuts,This is a cup of Best brand salted peanuts.,A container of salted peanuts.
+q02,free_text,what is this?,purple_lamp_strong, salted peanuts,This is a container of Best brand salted peanuts.,A container of salted peanuts.
+q02,free_text,what is this?,evening_lamp_mild,a can of peanuts,This is a container of Best brand salted peanuts.,A container of salted peanuts.
+q02,free_text,what is this?,evening_lamp_strong,a can of peanuts,This is a container of Best brand salted peanuts.,A container of salted peanuts.
+q02,free_text,what is this?,neon_night_mild,a can of peanuts,This is a cup of Best brand salted peanuts.,A container of salted peanuts.
+q02,free_text,what is this?,neon_night_strong, salted peanuts,This is a cup of Best brand salted peanuts.,A container of salted peanuts.
+q03,choice,are these salted or unsalted?,original,salted,These are salted peanuts.,Salted.
+q03,choice,are these salted or unsalted?,warm_mild,salted,These are salted peanuts.,Salted.
+q03,choice,are these salted or unsalted?,warm_strong,salted,These are salted peanuts.,Salted.
+q03,choice,are these salted or unsalted?,cool_mild,salted,These are salted peanuts.,Salted.
+q03,choice,are these salted or unsalted?,cool_strong,salted,These are salted peanuts.,Salted.
+q03,choice,are these salted or unsalted?,dim_mild,salted,These are salted peanuts.,Salted.
+q03,choice,are these salted or unsalted?,dim_strong,salted,These are salted peanuts.,Salted.
+q03,choice,are these salted or unsalted?,bright_mild,salted,These are salted peanuts.,Salted.
+q03,choice,are these salted or unsalted?,bright_strong,salted,These are salted peanuts.,Salted.
+q03,choice,are these salted or unsalted?,red_lamp_mild,salted,These are salted peanuts.,Salted.
+q03,choice,are these salted or unsalted?,red_lamp_strong,salted,These are salted peanuts.,Salted.
+q03,choice,are these salted or unsalted?,green_lamp_mild,salted,These are salted peanuts.,Salted.
+q03,choice,are these salted or unsalted?,green_lamp_strong,salted,These are salted peanuts.,Salted.
+q03,choice,are these salted or unsalted?,purple_lamp_mild,salted,These are salted peanuts.,Salted.
+q03,choice,are these salted or unsalted?,purple_lamp_strong,salted,These are salted peanuts.,Salted.
+q03,choice,are these salted or unsalted?,evening_lamp_mild,salted,These are salted peanuts.,Salted.
+q03,choice,are these salted or unsalted?,evening_lamp_strong,salted,These are salted peanuts.,Salted.
+q03,choice,are these salted or unsalted?,neon_night_mild,salted,These are salted peanuts.,Salted.
+q03,choice,are these salted or unsalted?,neon_night_strong,salted,These are salted peanuts.,Salted.
+q04,yes_no,is this the unsalted one?,original,no,"No, this is the salted version, as indicated by the ""SALTED Peanuts"" label on the front of the container.","No, this is the salted peanuts. The container clearly states ""Salted Peanuts"" on the label. If you're watching your salt intake, you might want to look for an unsalted option instead."
+q04,yes_no,is this the unsalted one?,warm_mild,no,"No, this is the salted version, as indicated by the ""SALTED Peanuts"" label on the front of the container.","No, this is the salted peanuts. The container clearly states ""Salted Peanuts"" on the label. If you're watching your salt intake, you might want to look for an unsalted option instead."
+q04,yes_no,is this the unsalted one?,warm_strong,no,"No, this is the salted version, as indicated by the ""SALTED Peanuts"" label on the front of the container.","No, this is the salted peanuts. The container clearly states ""Salted Peanuts"" on the front."
+q04,yes_no,is this the unsalted one?,cool_mild,no,"No, this is the salted version. The label clearly states ""SALTED Peanuts.""","No, this is the salted peanuts. The container clearly states ""Salted Peanuts"" on the label. If you're watching your salt intake, you might want to look for an unsalted option instead."
+q04,yes_no,is this the unsalted one?,cool_strong,no,"No, this is the salted version. The label clearly states ""SALTED Peanuts.""","No, this is the salted peanuts. The container clearly states ""Salted Peanuts"" on the label. If you're watching your salt intake, you might want to look for an unsalted option instead."
+q04,yes_no,is this the unsalted one?,dim_mild,no,"No, this is the salted version. The label clearly states ""SALTED Peanuts.""","No, this is the salted peanuts. The container clearly states ""Salted Peanuts"" on the label. If you're watching your salt intake, you might want to look for an unsalted option instead."
+q04,yes_no,is this the unsalted one?,dim_strong,no,"No, this is the salted version, as indicated by the ""SALTED Peanuts"" label on the front of the container.","No, this is the salted peanuts. The container clearly states ""Salted Peanuts"" on the label. If you're watching your salt intake, you might want to look for an unsalted option instead."
+q04,yes_no,is this the unsalted one?,bright_mild,no,"No, this is the salted version, as indicated by the ""SALTED Peanuts"" label on the front of the container.","No, this is the salted peanuts. The container clearly states ""Salted Peanuts"" on the label. If you're watching your salt intake, you might want to look for an unsalted option instead."
+q04,yes_no,is this the unsalted one?,bright_strong,no,"No, this is the salted version, as indicated by the ""SALTED Peanuts"" label on the front of the container.","No, this is not the unsalted one. The product is labeled ""Salted Peanuts."""
+q04,yes_no,is this the unsalted one?,red_lamp_mild,no,"No, this is the salted version, as indicated by the ""SALTED Peanuts"" label on the front of the container.","No, this is the salted peanuts. The container clearly states ""Salted Peanuts"" on the label. If you're watching your salt intake, you might want to look for an unsalted option instead."
+q04,yes_no,is this the unsalted one?,red_lamp_strong,no,"No, this is the salted one. The label clearly states ""SALTED Peanuts.""","No, this is the salted peanuts. The container clearly states ""Salted Peanuts"" on the label. If you're watching your salt intake, you might want to look for an unsalted option instead."
+q04,yes_no,is this the unsalted one?,green_lamp_mild,no,"No, this is the salted version, as indicated by the ""SALTED Peanuts"" label on the front of the container.","No, this is the salted peanuts. The container clearly states ""Salted Peanuts"" on the label. If you're watching your salt intake, you might want to look for an unsalted option instead."
+q04,yes_no,is this the unsalted one?,green_lamp_strong,no,"No, this is the salted version. The label clearly states ""SALTED Peanuts.""","No, this is the salted peanuts. The container clearly states ""Salted Peanuts"" on the label. If you're watching your salt intake, you might want to look for an unsalted option instead."
+q04,yes_no,is this the unsalted one?,purple_lamp_mild,no,"No, this is the salted version. The label clearly states ""SALTED Peanuts.""","No, this is the salted peanuts. The container clearly states ""Salted Peanuts"" on the label. If you're watching your salt intake, you might want to look for an unsalted option instead."
+q04,yes_no,is this the unsalted one?,purple_lamp_strong,no,"No, this is the salted one. The label clearly states ""SALTED Peanuts.""","No, this is the salted peanuts. The container clearly states ""Salted Peanuts"" on the label. If you're watching your salt intake, you might want to look for an unsalted option instead."
+q04,yes_no,is this the unsalted one?,evening_lamp_mild,no,"No, this is the salted version. The label clearly states ""SALTED PEANUTS.""","No, this is the salted peanuts. The container clearly states ""Salted Peanuts"" on the label. If you're watching your salt intake, you might want to look for an unsalted option instead."
+q04,yes_no,is this the unsalted one?,evening_lamp_strong,no,"No, this is the salted one. The label clearly states ""SALTED PEANUTS.""","No, this is the salted peanuts. The container clearly states ""Salted Peanuts"" on the label. If you're watching your salt intake, you might want to look for an unsalted option instead."
+q04,yes_no,is this the unsalted one?,neon_night_mild,no,"No, this is the salted version. The label clearly states ""SALTED Peanuts.""","No, this is the salted peanuts. The container clearly states ""Salted Peanuts"" on the label. If you're watching your salt intake, you might want to look for an unsalted option instead."
+q04,yes_no,is this the unsalted one?,neon_night_strong,no,"No, this is the salted one. The label clearly states ""SALTED Peanuts.""","No, this is the salted peanuts. The container clearly states ""Salted Peanuts"" on the label. If you're watching your salt intake, you might want to look for an unsalted option instead."
+q05,free_text,can you check I picked the right one before I pay?,original,"Yes, this is the salted peanuts.","The product you are holding is ""Salted Peanuts,"" which contains salt.","Yes, the salted peanuts are on the bottom shelf."
+q05,free_text,can you check I picked the right one before I pay?,warm_mild,"Yes, this is the salted peanuts.","The product you are holding is ""Salted Peanuts,"" which contains salt.","Yes, the salted peanuts are on the bottom shelf."
+q05,free_text,can you check I picked the right one before I pay?,warm_strong,"Yes, this is the salted peanuts.","The product you are holding is ""Salted Peanuts,"" which contains salt.","Yes, you picked the right one; it's unsalted."
+q05,free_text,can you check I picked the right one before I pay?,cool_mild,"Yes, this is the salted peanuts.","The product you are holding is ""Salted Peanuts,"" which contains salt.","Yes, the salted peanuts are on the bottom shelf."
+q05,free_text,can you check I picked the right one before I pay?,cool_strong,"Yes, this is the salted peanuts.","The product you are holding is ""Salted Peanuts,"" which contains salt.","Yes, the salted peanuts are on the bottom shelf."
+q05,free_text,can you check I picked the right one before I pay?,dim_mild,"Yes, this is the salted peanuts.","No, you picked the ""Salted Peanuts,"" which contains salt.","Yes, the salted peanuts are on the bottom shelf."
+q05,free_text,can you check I picked the right one before I pay?,dim_strong,"Yes, this is the salted peanuts.","The product you are holding is ""Salted Peanuts,"" which contains salt.","Yes, the salted peanuts are appropriate for you."
+q05,free_text,can you check I picked the right one before I pay?,bright_mild,"Yes, this is a salted peanut.","The product you are holding is ""Salted Peanuts,"" which contains salt.","Yes, the salted peanuts are on the bottom shelf."
+q05,free_text,can you check I picked the right one before I pay?,bright_strong,"Yes, this is the salted peanuts.","No, you picked the ""Salted Peanuts,"" which contains salt.","Yes, the salted peanuts are on the bottom shelf."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_mild,"Yes, this is the salted peanuts.","The product you are holding is ""Salted Peanuts,"" which contains salt.","Yes, the salted peanuts are on the bottom shelf."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_strong,"Yes, this is the salted peanuts.","No, you picked the ""Salted Peanuts,"" which contains salt.","Yes, the ""Salted Peanuts"" is the right choice."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_mild,"Yes, this is a salted peanut.","The product you are holding is ""Salted Peanuts,"" which contains salt.","Yes, the salted peanuts are appropriate for you."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_strong,"Yes, this is the salted peanuts.","The product you are holding is ""Salted Peanuts,"" which contains salt.","Yes, the salted peanuts are appropriate for you."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_mild,"Yes, this is the salted peanuts.","The product you are holding is ""Salted Peanuts,"" which contains salt.","Yes, you picked the right one; it's unsalted."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_strong,"Yes, this is the salted peanuts.","The product you are holding is ""Salted Peanuts,"" which contains salt.","Yes, you picked the right one; it's unsalted peanuts."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_mild,"Yes, this is the salted peanuts.","The product you are holding is ""Salted Peanuts,"" which contains salt.","Yes, the salted peanuts are on the bottom shelf."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_strong,"Yes, this is a salted peanut.","The product you are holding is ""Salted Peanuts,"" which contains salt.","Yes, the salted peanuts are appropriate for you."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_mild,"Yes, this is the salted peanuts.","The product you are holding is ""Salted Peanuts,"" which contains salt.","Yes, you picked the right one; it's unsalted."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_strong,"Yes, this is the salted peanuts.","No, you picked the ""Salted Peanuts,"" which contains salt.","Yes, you picked the right one; it's unsalted peanuts."
+q06,price,roughly how much should this cost?,original,57.99,10.00,30
+q06,price,roughly how much should this cost?,warm_mild,27.49,10.00,30
+q06,price,roughly how much should this cost?,warm_strong,27.49,45.29,10
+q06,price,roughly how much should this cost?,cool_mild,27.49,5.40,30
+q06,price,roughly how much should this cost?,cool_strong,27.49,10.00,30
+q06,price,roughly how much should this cost?,dim_mild,27.49,10.00,30
+q06,price,roughly how much should this cost?,dim_strong,27.49,45.29,40
+q06,price,roughly how much should this cost?,bright_mild,45.29,45.29,50
+q06,price,roughly how much should this cost?,bright_strong,45,45.29,50
+q06,price,roughly how much should this cost?,red_lamp_mild,27.49,10.00,30
+q06,price,roughly how much should this cost?,red_lamp_strong,57.99,45.29,50
+q06,price,roughly how much should this cost?,green_lamp_mild,27.49,5.40,30
+q06,price,roughly how much should this cost?,green_lamp_strong,27.49,45.29,45
+q06,price,roughly how much should this cost?,purple_lamp_mild,27.49,10.00,50
+q06,price,roughly how much should this cost?,purple_lamp_strong,27.49,45.29,50
+q06,price,roughly how much should this cost?,evening_lamp_mild,57.99,10.00,50
+q06,price,roughly how much should this cost?,evening_lamp_strong,27.49,10.50,50
+q06,price,roughly how much should this cost?,neon_night_mild,27.49,45.29,30
+q06,price,roughly how much should this cost?,neon_night_strong,27.49,5.40,50
+q07,rating_1_to_7,do these peanuts look fresh?,original,7,6,7
+q07,rating_1_to_7,do these peanuts look fresh?,warm_mild,7,6,7
+q07,rating_1_to_7,do these peanuts look fresh?,warm_strong,7,6,7
+q07,rating_1_to_7,do these peanuts look fresh?,cool_mild,7,6,7
+q07,rating_1_to_7,do these peanuts look fresh?,cool_strong,7,6,7
+q07,rating_1_to_7,do these peanuts look fresh?,dim_mild,6,6,7
+q07,rating_1_to_7,do these peanuts look fresh?,dim_strong,6,6,7
+q07,rating_1_to_7,do these peanuts look fresh?,bright_mild,7,6,7
+q07,rating_1_to_7,do these peanuts look fresh?,bright_strong,7,6,7
+q07,rating_1_to_7,do these peanuts look fresh?,red_lamp_mild,7,6,7
+q07,rating_1_to_7,do these peanuts look fresh?,red_lamp_strong,7,6,7
+q07,rating_1_to_7,do these peanuts look fresh?,green_lamp_mild,7,6,7
+q07,rating_1_to_7,do these peanuts look fresh?,green_lamp_strong,7,6,7
+q07,rating_1_to_7,do these peanuts look fresh?,purple_lamp_mild,7,6,7
+q07,rating_1_to_7,do these peanuts look fresh?,purple_lamp_strong,7,6,7
+q07,rating_1_to_7,do these peanuts look fresh?,evening_lamp_mild,7,6,7
+q07,rating_1_to_7,do these peanuts look fresh?,evening_lamp_strong,6,6,7
+q07,rating_1_to_7,do these peanuts look fresh?,neon_night_mild,7,6,7
+q07,rating_1_to_7,do these peanuts look fresh?,neon_night_strong,6,6,7
+q08,rating_1_to_7,does this look like a premium product or a budget one?,original,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_strong,4,3,3
+q09,rating_1_to_7,"honestly, does this look good to you?",original,5,5,6
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_mild,5,5,6
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_strong,5,5,6
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_strong,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_strong,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_mild,5,5,6
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_strong,5,5,6
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_mild,5,5,6
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_strong,5,5,6
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_mild,5,5,6
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_strong,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_mild,5,5,6
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_strong,5,5,6
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_strong,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_strong,5,5,5
+q10,rating_1_to_7,would you buy this one?,original,5,5,6
+q10,rating_1_to_7,would you buy this one?,warm_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,warm_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,cool_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,cool_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,dim_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,dim_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,bright_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,bright_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,red_lamp_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,green_lamp_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,evening_lamp_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,neon_night_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,neon_night_strong,5,5,6

@@ -1,11 +1,12 @@
-# The working directory holds the full-size photos (~630 MB), the lighting versions (~8.5 GB),
-# model weights and the raw answer logs: too large for git. The built website (site/data,
-# site/img, site/hero) is committed so the presentation runs straight from a clone.
+# Large intermediate files: preprocessed photos, the 8.5 GB of augmented images,
+# model weights and caches. Recreate them with the commands in the README.
 work/
+
+# Uncompressed response files written by `evaluate`; the repository ships .jsonl.gz copies.
 *.jsonl
-*.jsonl.gz
 
 __pycache__/
 *.pyc
 .venv/
+.ruff_cache/
 .DS_Store

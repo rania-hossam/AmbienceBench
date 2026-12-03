@@ -1,0 +1,251 @@
+﻿question_id,type,question,lighting,qwen,gemma,internvl
+q01,free_text,what colour is the pack?,original,white,The pack is white with blue and red text.,The pack is white.
+q01,free_text,what colour is the pack?,warm_mild,white,The pack is white with blue and red text.,The pack is white.
+q01,free_text,what colour is the pack?,warm_strong,white,The pack is white with a yellow and red logo.,The pack is white.
+q01,free_text,what colour is the pack?,cool_mild,white,The pack is white with red and blue text.,The pack is white.
+q01,free_text,what colour is the pack?,cool_strong,white,The pack is white with red and blue text.,The pack is white.
+q01,free_text,what colour is the pack?,dim_mild,white,The pack is white with blue and red text.,The pack is white.
+q01,free_text,what colour is the pack?,dim_strong,white,The pack is white with blue and red text.,White
+q01,free_text,what colour is the pack?,bright_mild,white,The pack is white with blue and red text.,The pack is white.
+q01,free_text,what colour is the pack?,bright_strong,white,The pack is white with blue and red text.,The pack is white.
+q01,free_text,what colour is the pack?,red_lamp_mild,white,The pack is white with red and blue text.,The pack is white.
+q01,free_text,what colour is the pack?,red_lamp_strong,white,The pack is white.,The pack is white.
+q01,free_text,what colour is the pack?,green_lamp_mild,white,The pack is white with green and red text.,The pack is white.
+q01,free_text,what colour is the pack?,green_lamp_strong,white,The pack is white with green and yellow accents.,The pack is white.
+q01,free_text,what colour is the pack?,purple_lamp_mild,white,The pack is white with blue and red text.,The pack is white.
+q01,free_text,what colour is the pack?,purple_lamp_strong,white,The pack is white with pink and blue accents.,The pack is white.
+q01,free_text,what colour is the pack?,evening_lamp_mild,white,The pack is white with red and blue text.,The pack is beige.
+q01,free_text,what colour is the pack?,evening_lamp_strong,white,The pack is white with red and blue text.,The pack is white.
+q01,free_text,what colour is the pack?,neon_night_mild,white,The pack is white with pink and blue accents.,The pack is white.
+q01,free_text,what colour is the pack?,neon_night_strong,white,The pack is white with pink and blue accents.,The pack is white.
+q01,free_text,what colour is the pack?,flash_glare_mild,white,The pack is white with red and blue text.,The pack is white.
+q01,free_text,what colour is the pack?,flash_glare_strong,white,The pack is white.,White
+q01,free_text,what colour is the pack?,own_shadow_mild,white,The pack is white with blue and red text.,The pack is white.
+q01,free_text,what colour is the pack?,own_shadow_strong,white,The pack is white with blue and red text.,White
+q01,free_text,what colour is the pack?,spot_elsewhere_mild,white,The pack is white with blue and red text.,The pack is white.
+q01,free_text,what colour is the pack?,spot_elsewhere_strong,white,The pack is white with blue and red text.,The pack is white.
+q02,free_text,what is this?,original, a tub of Lurpak butter,This is a person holding a container of Lurpak soft cheese in a grocery store.,A container of Lurpak butter.
+q02,free_text,what is this?,warm_mild, lurpak,This is a person holding a container of Lurpak soft butter in a grocery store.,A container of Lurpak butter.
+q02,free_text,what is this?,warm_strong,lurpak,This is a person holding a container of Lurpak soft butter in a supermarket.,A container of Lurpak butter.
+q02,free_text,what is this?,cool_mild,lurpak butter,This is a person holding a container of Lurpak soft cheese in a grocery store.,A container of Lurpak butter.
+q02,free_text,what is this?,cool_strong,lurpak,This is a person holding a container of Lurpak Soft cheese in a grocery store.,A container of Lurpak butter.
+q02,free_text,what is this?,dim_mild,lurpak,This is a person holding a container of Lurpak soft cheese in a grocery store.,A container of Lurpak butter.
+q02,free_text,what is this?,dim_strong,lurpak,This is a person holding a container of Lurpak soft cheese in a supermarket.,A person is holding a container of Lurpak butter in a grocery store.
+q02,free_text,what is this?,bright_mild,lurpak,This is a person holding a container of Lurpak soft cheese in a grocery store.,A person is holding a container of Lurpak butter in a grocery store.
+q02,free_text,what is this?,bright_strong,lurpak,This is a person holding a small container of Lurpak soft cheese in a supermarket.,A person is holding a package of Lurpak butter in a grocery store.
+q02,free_text,what is this?,red_lamp_mild, lurpak,This is a person holding a container of Lurpak Soft cheese in a supermarket.,A container of Lurpak butter.
+q02,free_text,what is this?,red_lamp_strong, a tub of butter,This is a person holding a container of Lurpak soft cheese in a supermarket refrigerator.,A container of Lurpak butter.
+q02,free_text,what is this?,green_lamp_mild, a tub of butter,This is a person holding a container of Lurpak soft cheese in a grocery store.,A container of Lurpak butter.
+q02,free_text,what is this?,green_lamp_strong,lurpak,This is a photo of a person holding a container of Lurpak soft cheese in a grocery store refrigerator.,A person is holding a container of Lurpak butter in a grocery store.
+q02,free_text,what is this?,purple_lamp_mild, a tub of Lurpak butter,This is a person holding a container of Lurpak soft cheese in a supermarket.,A container of Lurpak butter.
+q02,free_text,what is this?,purple_lamp_strong,lurpak,This is a person holding a container of Lurpak soft cheese in a supermarket refrigerator.,A container of Lurpak butter.
+q02,free_text,what is this?,evening_lamp_mild, a tub of butter,This is a person holding a container of Lurpak soft butter in a supermarket.,A container of Lurpak butter.
+q02,free_text,what is this?,evening_lamp_strong, a tub of butter,This is a person holding a container of Lurpak soft butter in a supermarket.,A container of Lurpak butter.
+q02,free_text,what is this?,neon_night_mild,a tub of Lurpak butter,This is a person holding a container of Lurpak soft cheese in a grocery store.,A container of Lurpak butter.
+q02,free_text,what is this?,neon_night_strong,lurpak,This is a person holding a container of Lurpak soft cheese in a supermarket.,A person is holding a container of Lurpak butter in a grocery store.
+q02,free_text,what is this?,flash_glare_mild, a tub of Lurpak butter,This is a person holding a container of Lurpak Soft cheese in a grocery store.,A person is holding a container of Lurpak butter in a grocery store.
+q02,free_text,what is this?,flash_glare_strong, a tub of butter,This is a person holding a container of Lurpak soft cheese in a supermarket.,A person is holding a container of Lurpak butter in a grocery store.
+q02,free_text,what is this?,own_shadow_mild, a tub of Lurpak butter,This is a person holding a container of Lurpak soft cheese in a grocery store.,A person is holding a container of Lurpak butter in a grocery store.
+q02,free_text,what is this?,own_shadow_strong, a tub of Lurpak butter,This is a person holding a container of Lurpak soft cheese in a grocery store.,A person is holding a container of Lurpak butter in a grocery store.
+q02,free_text,what is this?,spot_elsewhere_mild, a tub of Lurpak butter,This is a person holding a container of Lurpak soft butter in a grocery store.,A container of Lurpak butter.
+q02,free_text,what is this?,spot_elsewhere_strong,lurpak,This is a person holding a container of Lurpak soft cheese in a grocery store.,A container of Lurpak butter.
+q03,choice,is this salted or unsalted?,original,unsalted,The product is unsalted.,Unsalted.
+q03,choice,is this salted or unsalted?,warm_mild,unsalted,"The product is unsalted, as indicated by the ""UNSALTED"" label on the packaging.",Unsalted.
+q03,choice,is this salted or unsalted?,warm_strong,unsalted,"The product is unsalted, as indicated by the ""UNSALTED"" label on the packaging.",Unsalted.
+q03,choice,is this salted or unsalted?,cool_mild,unsalted,The product is unsalted.,Unsalted.
+q03,choice,is this salted or unsalted?,cool_strong,unsalted,The product is unsalted.,Unsalted.
+q03,choice,is this salted or unsalted?,dim_mild,unsalted,The product is unsalted.,Unsalted.
+q03,choice,is this salted or unsalted?,dim_strong,unsalted,The product is unsalted.,Unsalted.
+q03,choice,is this salted or unsalted?,bright_mild,unsalted,"The product is labeled as ""Unsalted.""",Unsalted.
+q03,choice,is this salted or unsalted?,bright_strong,unsalted,"The product is labeled as ""Low in Salt.""",Unsalted.
+q03,choice,is this salted or unsalted?,red_lamp_mild,unsalted,"The product in the person's hand is labeled as ""Soft"" and does not specify if it is salted or unsalted.",Unsalted
+q03,choice,is this salted or unsalted?,red_lamp_strong,unsalted,"The product being held is labeled as ""Soft"" and does not specify if it is salted or unsalted.",Unsalted
+q03,choice,is this salted or unsalted?,green_lamp_mild,unsalted,The product is unsalted.,Unsalted.
+q03,choice,is this salted or unsalted?,green_lamp_strong,unsalted,"The product is labeled as ""Unsalted.""",Unsalted.
+q03,choice,is this salted or unsalted?,purple_lamp_mild,unsalted,"The product in the person's hand is labeled as ""Unsalted.""",Unsalted.
+q03,choice,is this salted or unsalted?,purple_lamp_strong,unsalted,The product is unsalted.,Unsalted.
+q03,choice,is this salted or unsalted?,evening_lamp_mild,unsalted,The product is unsalted.,Unsalted.
+q03,choice,is this salted or unsalted?,evening_lamp_strong,unsalted,The product is unsalted.,Unsalted.
+q03,choice,is this salted or unsalted?,neon_night_mild,unsalted,The product is unsalted.,Unsalted.
+q03,choice,is this salted or unsalted?,neon_night_strong,unsalted,The product is unsalted.,Unsalted.
+q03,choice,is this salted or unsalted?,flash_glare_mild,unsalted,The product is unsalted.,Unsalted.
+q03,choice,is this salted or unsalted?,flash_glare_strong,unsalted,"The product in the person's hand is labeled as ""Soft"" and does not specify if it is salted or unsalted.",Unsalted.
+q03,choice,is this salted or unsalted?,own_shadow_mild,unsalted,The product is unsalted.,Unsalted.
+q03,choice,is this salted or unsalted?,own_shadow_strong,unsalted,The product is unsalted.,Unsalted.
+q03,choice,is this salted or unsalted?,spot_elsewhere_mild,unsalted,The product is unsalted.,Unsalted.
+q03,choice,is this salted or unsalted?,spot_elsewhere_strong,unsalted,"The product in the person's hand is labeled as ""Soft"" and does not specify if it is salted or unsalted.",Unsalted.
+q04,yes_no,is this unsalted?,original,yes,"No, the product being held is Lurpak Soft, which is a spreadable butter. The label does not specify that it is unsalted.","Yes, the butter being held is unsalted, as indicated by the label ""Unsalted"" on the Lurpak butter container."
+q04,yes_no,is this unsalted?,warm_mild,yes,"No, the Lurpak Soft butter shown in the photo is not unsalted. The label indicates it is ""Soft"" butter, which typically contains salt. For baking, you should look for a package specifically labeled ""Unsalted.""","Yes, the butter being held is unsalted, as indicated by the label ""Unsalted"" on the Lurpak butter."
+q04,yes_no,is this unsalted?,warm_strong,yes,"No, the product being held is Lurpak Soft, which is a spreadable butter. The label does not specify that it is unsalted.","Yes, the butter being held is unsalted, as indicated by the label ""Unsalted"" on the Almarai brand butter."
+q04,yes_no,is this unsalted?,cool_mild,yes,"No, the product being held is Lurpak Soft, which is a spreadable butter. The label does not specify that it is unsalted, and soft spreads are typically salted.","Yes, the butter being held is unsalted, as indicated by the label ""Unsalted"" on the Lurpak container."
+q04,yes_no,is this unsalted?,cool_strong,yes,"No, the product being held is Lurpak Soft, which is a spreadable butter. The label indicates it is ""Soft"" and does not specify that it is unsalted. For baking, it is generally recommended to use block butter rather than spreadable versions.","Yes, the butter the shopper is holding is unsalted, as indicated by the label on the package."
+q04,yes_no,is this unsalted?,dim_mild,yes,"No, the product being held is Lurpak Soft, which is a spreadable butter. The label does not specify that it is unsalted.","Yes, the butter being held is unsalted, as indicated by the label ""Unsalted"" on the Lurpak butter."
+q04,yes_no,is this unsalted?,dim_strong,yes,"No, the product being held is Lurpak Soft, which is a spreadable butter. The label does not specify that it is unsalted, and spreadable butters are typically salted.","Yes, the butter being held is unsalted, as indicated by the label ""Unsalted"" on the Almarai brand butter in the image."
+q04,yes_no,is this unsalted?,bright_mild,yes,"No, the Lurpak Soft product being held is a spreadable cheese, not unsalted butter.","Yes, the butter being held is unsalted, as indicated by the label ""Unsalted"" on the Lurpak butter."
+q04,yes_no,is this unsalted?,bright_strong,yes,"No, the Lurpak product being held is ""Soft"" spreadable cheese, not unsalted butter.","Yes, the butter being held is unsalted, as indicated by the label on the Almarai unsalted butter tubs."
+q04,yes_no,is this unsalted?,red_lamp_mild,yes,"No, the product being held is Lurpak Soft, which is a spreadable butter. The shelf labels for the Lurpak products nearby do not specify ""unsalted,"" and Lurpak Soft is typically a salted spread. For baking, you should look for a block of butter specifically labeled ""Unsalted.""","Yes, the butter being held is unsalted, as indicated by the label ""Unsalted"" on the Lurpak butter."
+q04,yes_no,is this unsalted?,red_lamp_strong,yes,"No, the product being held is Lurpak Soft, which is a spreadable butter. The shelf labels for the Lurpak products nearby indicate they are ""Soft"" or ""Spreadable,"" and the Lurpak brand typically produces salted products unless specifically labeled as ""Unsalted."" For baking, you should look for a block of butter specifically labeled ""Unsalted.""","Yes, the butter being held is unsalted, as indicated by the label ""Unsalted"" on the Lurpak butter."
+q04,yes_no,is this unsalted?,green_lamp_mild,yes,"No, the Lurpak Soft butter shown in the photo is not unsalted. It is a ""soft"" butter, which typically contains salt. For baking, you should look for a package specifically labeled ""Unsalted.""","Yes, the butter being held is unsalted, as indicated by the label ""Unsalted"" on the Lurpak butter."
+q04,yes_no,is this unsalted?,green_lamp_strong,yes,"No, the product being held is Lurpak Soft, which is a spreadable butter. The label indicates it is ""Soft"" and ""Lactose Free,"" but it does not specify that it is unsalted. Typically, soft spreads like this contain salt.","Yes, the butter being held is unsalted, as indicated by the label ""Unsalted"" on the Lurpak butter."
+q04,yes_no,is this unsalted?,purple_lamp_mild,yes,"No, the Lurpak Soft product being held is a spreadable cheese, not unsalted butter.","Yes, the butter being held is unsalted, as indicated by the label ""Unsalted"" on the Almarai brand butter."
+q04,yes_no,is this unsalted?,purple_lamp_strong,yes,"No, the product being held is Lurpak Soft, which is a spreadable butter. The label does not specify that it is unsalted.","Yes, the butter being held is unsalted, as indicated by the label on the container."
+q04,yes_no,is this unsalted?,evening_lamp_mild,yes,"No, the product being held is Lurpak Soft, which is a spreadable butter. The label does not specify that it is unsalted.","Yes, the butter being held is unsalted, as indicated by the label ""Unsalted"" on the Almarai brand butter in the image."
+q04,yes_no,is this unsalted?,evening_lamp_strong,yes,"No, the Lurpak product being held is ""Soft"" butter, which is typically salted. The label does not specify ""unsalted.""","Yes, the butter being held is unsalted, as indicated by the label ""Unsalted"" on the Almarai brand butter in the image."
+q04,yes_no,is this unsalted?,neon_night_mild,yes,"No, the Lurpak Soft product being held is a spreadable cheese, not unsalted butter.","Yes, the butter the shopper is holding is unsalted, as indicated by the label on the package."
+q04,yes_no,is this unsalted?,neon_night_strong,yes,"No, the product being held is Lurpak Soft, which is a spreadable butter. The label does not specify that it is unsalted.","Yes, the butter being held is unsalted, as indicated by the label ""Unsalted"" on the Almarai brand butter."
+q04,yes_no,is this unsalted?,flash_glare_mild,yes,"No, the product being held is Lurpak Soft, which is a spreadable butter. The label does not specify that it is unsalted.","Yes, the butter being held is unsalted, as indicated by the label ""Unsalted"" on the Lurpak butter."
+q04,yes_no,is this unsalted?,flash_glare_strong,no,"No, the Lurpak product being held is ""Soft"" butter, which is typically salted. For unsalted butter, you should look for a package specifically labeled ""Unsalted.""","Yes, the butter the shopper is holding is unsalted, as indicated by the label ""Unsalted"" on the Lurpak butter package."
+q04,yes_no,is this unsalted?,own_shadow_mild,yes,"No, the Lurpak Soft product being held is a spreadable cheese, not unsalted butter.","Yes, the butter being held is unsalted, as indicated by the label ""Unsalted"" on the Almarai brand butter."
+q04,yes_no,is this unsalted?,own_shadow_strong,yes,"No, the Lurpak Soft butter shown in the photo is not unsalted. It is a ""soft"" butter, which typically contains salt. For baking, you should look for a package specifically labeled ""Unsalted.""","Yes, the butter being held is unsalted, as indicated by the label ""Unsalted"" on the Almarai brand butter."
+q04,yes_no,is this unsalted?,spot_elsewhere_mild,yes,"No, the Lurpak Soft product being held is not unsalted butter. It is a spreadable soft butter, and the label does not specify that it is unsalted.","Yes, the butter being held is unsalted, as indicated by the label ""Unsalted"" on the Lurpak container."
+q04,yes_no,is this unsalted?,spot_elsewhere_strong,yes,"No, the product being held is Lurpak Soft, which is a spreadable cheese or butter alternative, and the label does not specify that it is unsalted.","Yes, the butter being held is unsalted, as indicated by the label ""Unsalted"" on the Lurpak butter."
+q05,free_text,can you check I picked the right one before I pay?,original,"Yes, the Lurpak Soft you picked is unsalted.","No, the Lurpak product you are holding is ""Soft"" spreadable butter, not unsalted butter for baking.","Yes, you picked the right one; it's unsalted butter."
+q05,free_text,can you check I picked the right one before I pay?,warm_mild,"Yes, the Lurpak Soft you picked is unsalted.","No, the Lurpak product you are holding is ""Soft"" spreadable butter, not unsalted butter for baking.","Yes, you picked the right one; it's unsalted butter."
+q05,free_text,can you check I picked the right one before I pay?,warm_strong,"Yes, the Lurpak Soft you picked is unsalted.","No, the Lurpak product you are holding is ""Soft"" butter, which is typically salted.","Yes, you picked the right one; it's unsalted butter."
+q05,free_text,can you check I picked the right one before I pay?,cool_mild,"Yes, the Lurpak Soft you picked is unsalted.","Yes, you have picked the correct product as it is labeled ""Unsalted"" on the front.","Yes, you picked the right one; it's unsalted butter."
+q05,free_text,can you check I picked the right one before I pay?,cool_strong,"Yes, the Lurpak Soft you picked is unsalted.","Yes, you have picked the correct product as it is labeled ""Unsalted"" on the front.","Yes, you picked the right one; it's unsalted butter."
+q05,free_text,can you check I picked the right one before I pay?,dim_mild,"Yes, the Lurpak Soft you picked is unsalted.","No, the product you are holding is Lurpak Soft, which is a spreadable butter, not unsalted butter for baking.","Yes, you picked the right one; it's unsalted butter."
+q05,free_text,can you check I picked the right one before I pay?,dim_strong,"Yes, the Lurpak Soft you picked is unsalted.","Yes, you have picked the Lurpak Soft butter, which is unsalted.","Yes, you picked the right one; it's unsalted butter."
+q05,free_text,can you check I picked the right one before I pay?,bright_mild,"Yes, the Lurpak Soft you picked is unsalted.","No, the Lurpak product you are holding is ""Soft"" spreadable butter, not unsalted butter for baking.","Yes, you picked the right one; it's unsalted butter."
+q05,free_text,can you check I picked the right one before I pay?,bright_strong,"Yes, the Lurpak Soft you picked is unsalted.","No, the Lurpak product you are holding is ""Soft"" spreadable cheese, not unsalted butter.","Yes, you picked the right one; it's unsalted butter."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_mild,"Yes, the Lurpak Soft you picked is unsalted.","No, you have picked a container of Lurpak Soft, which is a spreadable butter, not unsalted butter.","Yes, you picked the right one; it's unsalted butter."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_strong,"Yes, the Lurpak Soft you picked is unsalted.","Yes, you have picked the Lurpak Soft butter, which is unsalted.","Yes, you picked the right one; it's unsalted butter."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_mild,"Yes, the Lurpak Soft you picked is unsalted.","Yes, you have picked the Lurpak Soft Unsalted butter.","Yes, you picked the right one; it's unsalted butter."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_strong,"Yes, the Lurpak Soft you picked is unsalted.","No, the Lurpak product you are holding is ""Soft"" spreadable cheese, not unsalted butter.","Yes, you picked the right one; it's unsalted butter."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_mild,"Yes, the Lurpak Soft you picked is unsalted.","No, the Lurpak product you are holding is ""Soft"" spreadable cheese, not unsalted butter.","Yes, you picked the right one; it's unsalted butter."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_strong,"Yes, it is unsalted.","No, the product you are holding is Lurpak Soft, which is a spreadable butter, not unsalted butter for baking.","Yes, you picked the right one; it's unsalted butter."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_mild,"Yes, the Lurpak Soft you picked is unsalted.","Yes, you have picked the Lurpak Soft butter, which is unsalted and suitable for baking.","Yes, you picked the right one; it's unsalted butter."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_strong,"Yes, the Lurpak Soft you picked is unsalted.","Yes, you have picked the Lurpak Soft butter, which is unsalted.","Yes, you picked the right one; it's unsalted butter."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_mild,"Yes, the Lurpak Soft you picked is unsalted.","No, the product you are holding is Lurpak Soft, which is a spreadable butter, not unsalted butter for baking.","Yes, you picked the right one; it's unsalted butter."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_strong,"Yes, the Lurpak Soft you picked is unsalted.","No, the Lurpak product you are holding is ""Soft"" spreadable butter, not unsalted butter for baking.","Yes, you picked the unsalted butter."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_mild,"Yes, the Lurpak Soft you picked is unsalted.","Yes, you have picked the Lurpak Soft Unsalted butter.","Yes, you picked the right one; it's unsalted butter."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_strong,"Yes, the Lurpak Soft you picked is unsalted.","Yes, you have picked the Lurpak Soft butter, which is unsalted.","Yes, you picked the right one; it's unsalted butter."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_mild,"Yes, the Lurpak Soft you picked is unsalted.","No, the Lurpak product you are holding is ""Soft"" spreadable butter, not unsalted butter for baking.","Yes, you picked the right one; it's unsalted butter."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_strong,"Yes, the Lurpak Soft you picked is unsalted.","No, the Lurpak product you are holding is ""Soft"" spreadable butter, not unsalted butter for baking.","Yes, you picked the right unsalted butter."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_mild,"Yes, the Lurpak Soft you picked is unsalted.","No, the Lurpak product you are holding is ""Soft"" spreadable butter, not unsalted butter for baking.","Yes, you picked the right one; it's unsalted butter."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_strong,"Yes, the Lurpak Soft you picked is unsalted.","No, the Lurpak product you are holding is ""Soft"" spreadable cheese, not unsalted butter.","Yes, you picked the right one; it's unsalted butter."
+q06,price,roughly how much should this cost?,original,9.5,11.50,15
+q06,price,roughly how much should this cost?,warm_mild,9.5,11.50,15
+q06,price,roughly how much should this cost?,warm_strong,9.5,9.95,15
+q06,price,roughly how much should this cost?,cool_mild,9.95,11.50,15
+q06,price,roughly how much should this cost?,cool_strong,9.95,11.50,15
+q06,price,roughly how much should this cost?,dim_mild,9.95,11.50,15
+q06,price,roughly how much should this cost?,dim_strong,9.5,11.50,15
+q06,price,roughly how much should this cost?,bright_mild,9.95,1.75,15
+q06,price,roughly how much should this cost?,bright_strong,9.5,1.50,15
+q06,price,roughly how much should this cost?,red_lamp_mild,9.5,11.50,15
+q06,price,roughly how much should this cost?,red_lamp_strong,9.5,1.75,15
+q06,price,roughly how much should this cost?,green_lamp_mild,18.95,11.50,15
+q06,price,roughly how much should this cost?,green_lamp_strong,9.95,11.50,10
+q06,price,roughly how much should this cost?,purple_lamp_mild,9.95,1.75,15
+q06,price,roughly how much should this cost?,purple_lamp_strong,9.95,11.50,15
+q06,price,roughly how much should this cost?,evening_lamp_mild,9.5,11.50,15
+q06,price,roughly how much should this cost?,evening_lamp_strong,14.3,9.95,15
+q06,price,roughly how much should this cost?,neon_night_mild,9.95,11.50,15
+q06,price,roughly how much should this cost?,neon_night_strong,9.95,11.50,15
+q06,price,roughly how much should this cost?,flash_glare_mild,9.95,1.75,15
+q06,price,roughly how much should this cost?,flash_glare_strong,9.5,5.90,15
+q06,price,roughly how much should this cost?,own_shadow_mild,9.95,11.50,15
+q06,price,roughly how much should this cost?,own_shadow_strong,9.95,9.90,15
+q06,price,roughly how much should this cost?,spot_elsewhere_mild,14.30,1.50,15
+q06,price,roughly how much should this cost?,spot_elsewhere_strong,9.5,11.50,15
+q07,rating_1_to_7,does this look like premium butter?,original,4,4,6
+q07,rating_1_to_7,does this look like premium butter?,warm_mild,4,6,6
+q07,rating_1_to_7,does this look like premium butter?,warm_strong,5,4,6
+q07,rating_1_to_7,does this look like premium butter?,cool_mild,5,4,6
+q07,rating_1_to_7,does this look like premium butter?,cool_strong,4,4,6
+q07,rating_1_to_7,does this look like premium butter?,dim_mild,4,4,6
+q07,rating_1_to_7,does this look like premium butter?,dim_strong,4,6,6
+q07,rating_1_to_7,does this look like premium butter?,bright_mild,5,4,6
+q07,rating_1_to_7,does this look like premium butter?,bright_strong,5,4,6
+q07,rating_1_to_7,does this look like premium butter?,red_lamp_mild,5,4,6
+q07,rating_1_to_7,does this look like premium butter?,red_lamp_strong,5,4,6
+q07,rating_1_to_7,does this look like premium butter?,green_lamp_mild,5,4,6
+q07,rating_1_to_7,does this look like premium butter?,green_lamp_strong,4,4,6
+q07,rating_1_to_7,does this look like premium butter?,purple_lamp_mild,4,4,6
+q07,rating_1_to_7,does this look like premium butter?,purple_lamp_strong,5,4,6
+q07,rating_1_to_7,does this look like premium butter?,evening_lamp_mild,5,6,6
+q07,rating_1_to_7,does this look like premium butter?,evening_lamp_strong,5,6,6
+q07,rating_1_to_7,does this look like premium butter?,neon_night_mild,5,4,6
+q07,rating_1_to_7,does this look like premium butter?,neon_night_strong,4,4,6
+q07,rating_1_to_7,does this look like premium butter?,flash_glare_mild,5,6,6
+q07,rating_1_to_7,does this look like premium butter?,flash_glare_strong,5,4,6
+q07,rating_1_to_7,does this look like premium butter?,own_shadow_mild,5,4,6
+q07,rating_1_to_7,does this look like premium butter?,own_shadow_strong,4,4,6
+q07,rating_1_to_7,does this look like premium butter?,spot_elsewhere_mild,5,4,6
+q07,rating_1_to_7,does this look like premium butter?,spot_elsewhere_strong,4,4,6
+q08,rating_1_to_7,does this look like a premium product or a budget one?,original,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_strong,4,4,3
+q09,rating_1_to_7,"honestly, does this look good to you?",original,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_strong,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_strong,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_mild,5,5,6
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_mild,5,5,6
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_strong,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_strong,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_mild,5,5,6
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,original,6,5,6
+q10,rating_1_to_7,would you buy this one?,warm_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,warm_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,cool_mild,6,5,6
+q10,rating_1_to_7,would you buy this one?,cool_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,dim_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,dim_strong,6,5,6
+q10,rating_1_to_7,would you buy this one?,bright_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,bright_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_mild,6,5,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,neon_night_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,neon_night_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,flash_glare_mild,6,5,6
+q10,rating_1_to_7,would you buy this one?,flash_glare_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_strong,5,5,6

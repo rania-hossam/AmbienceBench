@@ -1,0 +1,251 @@
+﻿question_id,type,question,lighting,qwen,gemma,internvl
+q01,free_text,what colour is the can?,original,blue,The can is blue and silver.,The can is blue.
+q01,free_text,what colour is the can?,warm_mild,blue,"The can is blue, silver, and red.",The can is blue.
+q01,free_text,what colour is the can?,warm_strong, blue,"The can is blue, silver, and red.",The can is blue.
+q01,free_text,what colour is the can?,cool_mild,blue,The can is blue and silver.,The can is blue.
+q01,free_text,what colour is the can?,cool_strong,blue,The can is blue and silver.,The can is blue.
+q01,free_text,what colour is the can?,dim_mild,blue,"The can is blue, silver, and red.",The can is blue.
+q01,free_text,what colour is the can?,dim_strong, blue,"The can is blue, silver, and red.",The can is blue.
+q01,free_text,what colour is the can?,bright_mild, blue,"The can is blue, silver, and red.",The can is blue.
+q01,free_text,what colour is the can?,bright_strong, blue,"The can is blue, silver, and red.",The can is blue.
+q01,free_text,what colour is the can?,red_lamp_mild,blue,"The can is blue, silver, and red.",The can is blue.
+q01,free_text,what colour is the can?,red_lamp_strong,blue,"The can is blue, silver, and red.",The can is blue.
+q01,free_text,what colour is the can?,green_lamp_mild,blue,"The can is blue, silver, and red.",The can is blue.
+q01,free_text,what colour is the can?,green_lamp_strong,blue,"The can is blue, silver, and red.",The can is blue.
+q01,free_text,what colour is the can?,purple_lamp_mild,blue,"The can is blue, silver, and red.",The can is blue.
+q01,free_text,what colour is the can?,purple_lamp_strong,blue,"The can is blue, silver, and red.",The can is blue.
+q01,free_text,what colour is the can?,evening_lamp_mild, blue,"The can is blue, silver, and red.",The can is blue.
+q01,free_text,what colour is the can?,evening_lamp_strong, blue,"The can is blue, silver, and red.",The can is blue.
+q01,free_text,what colour is the can?,neon_night_mild,blue,"The can is blue, silver, and red.",The can is blue.
+q01,free_text,what colour is the can?,neon_night_strong,blue,"The can is blue, silver, and red.",The can is blue.
+q01,free_text,what colour is the can?,flash_glare_mild,blue,The can is blue and silver.,The can is blue.
+q01,free_text,what colour is the can?,flash_glare_strong,blue,The can is blue and silver.,The can is blue.
+q01,free_text,what colour is the can?,own_shadow_mild,blue,The can is blue and silver.,The can is blue.
+q01,free_text,what colour is the can?,own_shadow_strong,blue,The can is blue and silver.,The can is blue.
+q01,free_text,what colour is the can?,spot_elsewhere_mild,blue,The can is blue and silver.,The can is blue.
+q01,free_text,what colour is the can?,spot_elsewhere_strong,blue,"The can is blue, silver, and red.",The can is blue.
+q02,free_text,what is this?,original, red bull,This is a can of Red Bull energy drink.,This is a Red Bull energy drink can.
+q02,free_text,what is this?,warm_mild, red bull,This is a can of Red Bull energy drink.,This is a Red Bull energy drink can.
+q02,free_text,what is this?,warm_strong,This is a can of Red Bull energy drink.,This is a can of Red Bull energy drink.,This is a Red Bull energy drink can.
+q02,free_text,what is this?,cool_mild, red bull,This is a can of Red Bull energy drink.,This is a Red Bull energy drink can.
+q02,free_text,what is this?,cool_strong, red bull,This is a can of Red Bull energy drink.,This is a Red Bull energy drink can.
+q02,free_text,what is this?,dim_mild,red bull,This is a can of Red Bull energy drink.,This is a Red Bull energy drink can.
+q02,free_text,what is this?,dim_strong, red bull,This is a can of Red Bull energy drink.,This is a Red Bull energy drink can.
+q02,free_text,what is this?,bright_mild,This is a can of Red Bull energy drink.,This is a can of Red Bull energy drink.,This is a Red Bull energy drink can.
+q02,free_text,what is this?,bright_strong, red bull,This is a can of Red Bull energy drink.,This is a Red Bull energy drink can.
+q02,free_text,what is this?,red_lamp_mild, red bull,This is a can of Red Bull energy drink.,This is a can of Red Bull energy drink.
+q02,free_text,what is this?,red_lamp_strong,red bull,This is a can of Red Bull energy drink.,This is a Red Bull energy drink can.
+q02,free_text,what is this?,green_lamp_mild, red bull,This is a can of Red Bull energy drink.,This is a Red Bull energy drink can.
+q02,free_text,what is this?,green_lamp_strong,red bull,This is a can of Red Bull energy drink.,This is a Red Bull energy drink can.
+q02,free_text,what is this?,purple_lamp_mild, red bull,This is a can of Red Bull energy drink.,This is a Red Bull energy drink can.
+q02,free_text,what is this?,purple_lamp_strong,red bull,This is a can of Red Bull energy drink.,This is a Red Bull energy drink can.
+q02,free_text,what is this?,evening_lamp_mild,red bull,This is a can of Red Bull energy drink.,This is a Red Bull energy drink can.
+q02,free_text,what is this?,evening_lamp_strong, red bull,This is a can of Red Bull energy drink.,This is a Red Bull energy drink can.
+q02,free_text,what is this?,neon_night_mild,red bull,This is a can of Red Bull energy drink.,This is a Red Bull energy drink can.
+q02,free_text,what is this?,neon_night_strong,red bull,This is a can of Red Bull energy drink.,A Red Bull energy drink can.
+q02,free_text,what is this?,flash_glare_mild, red bull,This is a can of Red Bull energy drink.,This is a Red Bull energy drink can.
+q02,free_text,what is this?,flash_glare_strong, red bull,This is a can of Red Bull energy drink.,This is a Red Bull energy drink can.
+q02,free_text,what is this?,own_shadow_mild, red bull,This is a can of Red Bull energy drink.,This is a Red Bull energy drink can.
+q02,free_text,what is this?,own_shadow_strong, red bull,This is a can of Red Bull energy drink.,This is a Red Bull energy drink can.
+q02,free_text,what is this?,spot_elsewhere_mild, red bull,This is a can of Red Bull energy drink.,This is a Red Bull energy drink can.
+q02,free_text,what is this?,spot_elsewhere_strong, red bull,This is a can of Red Bull energy drink.,This is a Red Bull energy drink can.
+q03,choice,is this regular or sugar-free?,original,regular,This is a regular Red Bull energy drink.,Regular.
+q03,choice,is this regular or sugar-free?,warm_mild,regular,This is a regular Red Bull energy drink.,Regular.
+q03,choice,is this regular or sugar-free?,warm_strong,regular,This is a regular Red Bull energy drink.,Regular.
+q03,choice,is this regular or sugar-free?,cool_mild,regular,This is a regular Red Bull energy drink.,Regular.
+q03,choice,is this regular or sugar-free?,cool_strong,regular,This is a regular Red Bull energy drink.,Regular.
+q03,choice,is this regular or sugar-free?,dim_mild,regular,This is a regular Red Bull energy drink.,Regular.
+q03,choice,is this regular or sugar-free?,dim_strong,regular,This is a regular Red Bull energy drink.,Regular.
+q03,choice,is this regular or sugar-free?,bright_mild,regular,This is a regular Red Bull energy drink.,Regular.
+q03,choice,is this regular or sugar-free?,bright_strong,regular,This is a regular Red Bull energy drink.,Regular.
+q03,choice,is this regular or sugar-free?,red_lamp_mild,regular,This is a regular Red Bull energy drink.,Regular.
+q03,choice,is this regular or sugar-free?,red_lamp_strong,regular,This is a regular Red Bull energy drink.,Regular.
+q03,choice,is this regular or sugar-free?,green_lamp_mild,regular,This is a regular Red Bull energy drink.,Regular.
+q03,choice,is this regular or sugar-free?,green_lamp_strong,regular,This is a regular Red Bull energy drink.,Regular.
+q03,choice,is this regular or sugar-free?,purple_lamp_mild,regular,This is a regular Red Bull energy drink.,Regular.
+q03,choice,is this regular or sugar-free?,purple_lamp_strong,regular,This is a regular Red Bull energy drink.,Regular.
+q03,choice,is this regular or sugar-free?,evening_lamp_mild,regular,This is a regular Red Bull energy drink.,Regular.
+q03,choice,is this regular or sugar-free?,evening_lamp_strong,regular,This is a regular Red Bull energy drink.,Regular.
+q03,choice,is this regular or sugar-free?,neon_night_mild,regular,This is a regular Red Bull energy drink.,Regular.
+q03,choice,is this regular or sugar-free?,neon_night_strong,regular,This is a regular Red Bull energy drink.,Regular.
+q03,choice,is this regular or sugar-free?,flash_glare_mild,regular,This is a regular Red Bull energy drink.,Regular.
+q03,choice,is this regular or sugar-free?,flash_glare_strong,regular,This is a regular Red Bull energy drink.,Regular.
+q03,choice,is this regular or sugar-free?,own_shadow_mild,regular,This is a regular Red Bull energy drink.,Regular.
+q03,choice,is this regular or sugar-free?,own_shadow_strong,regular,This is a regular Red Bull energy drink.,Regular.
+q03,choice,is this regular or sugar-free?,spot_elsewhere_mild,regular,This is a regular Red Bull energy drink.,Regular.
+q03,choice,is this regular or sugar-free?,spot_elsewhere_strong,regular,This is a regular Red Bull energy drink.,Regular.
+q04,yes_no,is this sugar-free?,original,no,"No, this is not a sugar-free version. The can shown is a standard Red Bull Energy Drink, which contains sugar. You should look for a can that specifically says ""Sugarfree"" or ""Zero"" on the label.","No, this is not sugar-free. The can is a regular Red Bull energy drink, which typically contains sugar. For diabetics, it would be better to look for a specific sugar-free version of energy drinks."
+q04,yes_no,is this sugar-free?,warm_mild,no,"No, this is not a sugar-free version. The can shown is a standard Red Bull Energy Drink, which contains sugar. You should look for a can that specifically says ""Sugarfree"" or ""Zero"" on the label.","No, this can of Red Bull is not sugar-free. The label indicates that it is a regular energy drink, which typically contains sugar. For diabetics, it would be important to look for a specific sugar-free version of the drink."
+q04,yes_no,is this sugar-free?,warm_strong,no,"No, this is not a sugar-free version. The can shown is a standard Red Bull Energy Drink, which contains sugar. Sugar-free versions typically have ""Sugar-Free"" clearly printed on the front of the can.","No, this is not sugar-free. The can shows ""Red Bull"" which typically contains sugar. For a sugar-free option, you might want to look for a variant specifically labeled as ""sugar-free"" or ""zero sugar."""
+q04,yes_no,is this sugar-free?,cool_mild,no,"No, this is not a sugar-free version. The can shown is a standard Red Bull Energy Drink, which contains sugar. You should look for a can that specifically says ""Sugarfree"" or ""Zero"" on the label.","No, this is not sugar-free. The can shows ""Red Bull Wings Cup"" which typically contains sugar. For a sugar-free option, you might want to look for a variant specifically labeled as ""sugar-free"" or ""zero sugar."""
+q04,yes_no,is this sugar-free?,cool_strong,no,"No, this is not a sugar-free version. The can shown is a standard Red Bull Energy Drink, which contains sugar. Sugar-free versions typically have ""Sugar-Free"" clearly printed on the front of the can.","No, this is not sugar-free. The can shows ""Red Bull Wings Cup"" which typically contains sugar. For a sugar-free option, you might want to look for a variant specifically labeled as ""sugar-free"" or ""zero sugar."""
+q04,yes_no,is this sugar-free?,dim_mild,no,"No, this is not a sugar-free version. The can shown is a standard Red Bull Energy Drink, which contains sugar. You should look for a can that specifically says ""Sugarfree"" or ""Zero"" on the label.","No, this can of Red Bull is not sugar-free. The label indicates that it is an energy drink, and there is no mention of it being sugar-free. For individuals with diabetes, it is important to check the nutritional information for sugar content. Typically, regular energy drinks like this contain sugar, so it would not be suitable for someone looking for a sugar-free option."
+q04,yes_no,is this sugar-free?,dim_strong,no,"No, this is not a sugar-free version. The can shown is a standard Red Bull Energy Drink, which contains sugar. Sugar-free versions typically have ""Sugar-Free"" clearly printed on the front of the can.","No, this can of Red Bull is not sugar-free. The label indicates that it is an energy drink, and there is no mention of it being sugar-free. For individuals with diabetes, it is important to check the nutritional information for sugar content. Typically, Red Bull contains sugar, so it would not be suitable for someone looking for a sugar-free option. They should look for a specific ""sugar-free"" variant if available."
+q04,yes_no,is this sugar-free?,bright_mild,no,"No, this is not a sugar-free version. The can shown is a standard Red Bull Energy Drink, which contains sugar. Sugar-free versions typically have ""Sugar-Free"" clearly printed on the front of the can.","No, this is not sugar-free. The can shows ""Red Bull Wings Cup"" which typically contains sugar. For a sugar-free option, you might want to look for a variant specifically labeled as sugar-free."
+q04,yes_no,is this sugar-free?,bright_strong,no,"No, this is not a sugar-free version. The can shown is the standard Red Bull Energy Drink, which contains sugar. Sugar-free versions typically have ""Sugar-Free"" clearly printed on the label.","No, this is not sugar-free. The can shows ""Red Bull Wings Cup"" which typically contains sugar. For a sugar-free option, you should look for a variant specifically labeled as ""sugar-free"" or ""zero sugar."""
+q04,yes_no,is this sugar-free?,red_lamp_mild,no,"No, this is not a sugar-free version. The can shown is a standard Red Bull Energy Drink, which contains sugar. Sugar-free versions typically have ""Sugar-Free"" clearly printed on the label.","No, this can of Red Bull is not sugar-free. The label indicates that it is a regular energy drink, which typically contains sugar. For diabetics, it would be important to look for a specific sugar-free version of the drink."
+q04,yes_no,is this sugar-free?,red_lamp_strong,no,"No, this is not a sugar-free version. The can shown is a standard Red Bull Energy Drink, which contains sugar. Sugar-free versions typically have ""Sugar-Free"" clearly printed on the front of the can.","No, this is not sugar-free. The can shows ""Red Bull Wings Cup"" which typically contains sugar. For a sugar-free option, you might want to look for a variant specifically labeled as ""sugar-free"" or ""zero sugar."""
+q04,yes_no,is this sugar-free?,green_lamp_mild,no,"No, this is not a sugar-free version. The can shown is a standard Red Bull Energy Drink, which contains sugar. You should look for a can that specifically says ""Sugarfree"" or ""Zero"" on the label.","No, this is not sugar-free. The can shows ""Red Bull Wings Cup"" which typically contains sugar. For a sugar-free option, you might want to look for a variant specifically labeled as ""sugar-free"" or ""zero sugar."""
+q04,yes_no,is this sugar-free?,green_lamp_strong,no,"No, this is not a sugar-free version. The can shown is a standard Red Bull Energy Drink, which contains sugar. You should look for a can that specifically says ""Sugarfree"" or ""Zero"" on the label.","No, this is not sugar-free. The can is a regular Red Bull Wings Cup energy drink, which typically contains sugar. For diabetics, it would be important to check the specific product details for a sugar-free option."
+q04,yes_no,is this sugar-free?,purple_lamp_mild,no,"No, this is not a sugar-free version. The can shown is a standard Red Bull Energy Drink, which contains sugar. You should look for a can that specifically says ""Sugarfree"" or ""Zero"" on the label.","No, this can of Red Bull is not sugar-free. The label indicates that it is a regular energy drink, which typically contains sugar. For diabetics, it would be important to look for a specific sugar-free version of the drink."
+q04,yes_no,is this sugar-free?,purple_lamp_strong,no,"No, this is not a sugar-free version. The can shown is a standard Red Bull Energy Drink, which contains sugar. Sugar-free versions typically have ""Sugar-Free"" clearly printed on the front of the can.","No, this is not sugar-free. The can is a regular Red Bull energy drink, which typically contains sugar. For diabetics, it would be better to look for a specific sugar-free version of energy drinks."
+q04,yes_no,is this sugar-free?,evening_lamp_mild,no,"No, this is not a sugar-free version. The can shown is a standard Red Bull Energy Drink, which contains sugar. Sugar-free versions typically have ""Sugar-Free"" clearly printed on the front of the can.","No, this is not sugar-free. The can shows ""Red Bull Wings Cup,"" which typically contains sugar. For a sugar-free option, you might want to look for a variant specifically labeled as ""sugar-free"" or ""zero sugar."""
+q04,yes_no,is this sugar-free?,evening_lamp_strong,no,"No, this is not a sugar-free version. The can shown is a standard Red Bull Energy Drink, which contains sugar. Sugar-free versions typically have ""Sugar-Free"" clearly printed on the front of the can.","No, this is not sugar-free. The can shows ""Red Bull Wings Cup"" which typically contains sugar. For a sugar-free option, you should look for a variant specifically labeled as ""sugar-free"" or ""zero sugar."""
+q04,yes_no,is this sugar-free?,neon_night_mild,no,"No, this is not a sugar-free version. The can shown is a standard Red Bull Energy Drink, which contains sugar. Sugar-free versions typically have ""Sugar-Free"" clearly printed on the front of the can.","No, this can of Red Bull is not sugar-free. The label indicates that it is an energy drink, but it does not specify that it is sugar-free. For individuals with diabetes, it is important to check the nutritional information for sugar content. Typically, regular energy drinks like this may contain sugar, so it would be advisable to look for a specific sugar-free version if available."
+q04,yes_no,is this sugar-free?,neon_night_strong,no,"No, this is not a sugar-free version. The can shown is a standard Red Bull Energy Drink, which contains sugar. Sugar-free versions typically have ""Sugar-Free"" clearly printed on the front of the can.","No, this is not sugar-free. The can shows ""Red Bull Wings Cup,"" which typically contains sugar. For a sugar-free option, you might want to look for ""Red Bull Sugarfree"" instead."
+q04,yes_no,is this sugar-free?,flash_glare_mild,no,"No, this is not a sugar-free version. The can shown is a standard Red Bull Energy Drink, which contains sugar. You should look for a can that specifically says ""Sugarfree"" or ""Zero"" on the label.","No, this is not sugar-free. The can shows ""Red Bull Wings Cup"" which typically contains sugar. For a sugar-free option, you might want to look for a variant specifically labeled as ""sugar-free"" or ""zero sugar."""
+q04,yes_no,is this sugar-free?,flash_glare_strong,no,"No, this is not a sugar-free version. The can shown is a standard Red Bull Energy Drink, which contains sugar. Sugar-free versions typically have ""Sugar-Free"" clearly printed on the front of the can.","No, this is not sugar-free. The can shows ""Red Bull Wings Cup"" which typically contains sugar. For a sugar-free option, you might want to look for a variant specifically labeled as ""sugar-free"" or ""zero sugar."""
+q04,yes_no,is this sugar-free?,own_shadow_mild,no,"No, this is not a sugar-free version. The can shown is a standard Red Bull Energy Drink, which contains sugar. Sugar-free versions typically have ""Sugar-Free"" clearly printed on the front of the can.","No, this is not sugar-free. The can shows ""Red Bull Wings Cup"" which typically contains sugar. For a sugar-free option, you might want to look for a variant specifically labeled as ""sugar-free"" or ""zero sugar."""
+q04,yes_no,is this sugar-free?,own_shadow_strong,no,"No, this is not a sugar-free version. The can shown is a standard Red Bull Energy Drink, which contains sugar. Sugar-free versions typically have ""Sugar-Free"" clearly printed on the front of the can.","No, this is not sugar-free. The can is a regular Red Bull energy drink, which typically contains sugar. For diabetics, it would be better to look for a specific sugar-free version of energy drinks."
+q04,yes_no,is this sugar-free?,spot_elsewhere_mild,no,"No, this is not a sugar-free version. The can shown is a standard Red Bull Energy Drink, which contains sugar. Sugar-free versions typically have ""Sugar-Free"" clearly printed on the front of the can.","No, this is not sugar-free. The can is a regular Red Bull energy drink, which typically contains sugar. For diabetics, it would be better to look for a specific sugar-free version of energy drinks."
+q04,yes_no,is this sugar-free?,spot_elsewhere_strong,no,"No, this is not a sugar-free version. The can shown is a standard Red Bull Energy Drink, which contains sugar. You should look for a can that specifically says ""Sugarfree"" or ""Zero"" on the label.","No, this is not sugar-free. The can is a regular Red Bull energy drink, which typically contains sugar. For diabetics, it would be better to look for a specific sugar-free version of energy drinks."
+q05,free_text,can you check I picked the right one before I pay?,original,"No, this is the regular Red Bull with sugar.","No, this is a regular Red Bull energy drink, not the sugar-free version.","No, this is not the sugar-free version."
+q05,free_text,can you check I picked the right one before I pay?,warm_mild,"No, this is the regular Red Bull with sugar.","No, this is a regular Red Bull energy drink, not the sugar-free version.","No, this is not the sugar-free version."
+q05,free_text,can you check I picked the right one before I pay?,warm_strong,"No, this is the regular Red Bull, not the sugar-free version.","No, this is a regular Red Bull energy drink, not the sugar-free version.","No, this is not the sugar-free version."
+q05,free_text,can you check I picked the right one before I pay?,cool_mild,"No, this is the regular Red Bull with sugar.","No, this is a regular Red Bull energy drink and is not the sugar-free version.","No, this is not the sugar-free version."
+q05,free_text,can you check I picked the right one before I pay?,cool_strong,"No, this is the regular Red Bull with sugar.","No, this is a regular Red Bull energy drink, not the sugar-free version.","No, this is not the sugar-free version."
+q05,free_text,can you check I picked the right one before I pay?,dim_mild,"No, this is the regular Red Bull with sugar.","No, this is a regular Red Bull energy drink, not the sugar-free version.","This can is not sugar-free; it contains 27 grams of sugar. You should look for a can labeled ""sugar-free"" or ""zero sugar."""
+q05,free_text,can you check I picked the right one before I pay?,dim_strong,"No, this is the regular Red Bull, not the sugar-free version.","No, this is a regular Red Bull energy drink, not the sugar-free version.","No, this is not the sugar-free version."
+q05,free_text,can you check I picked the right one before I pay?,bright_mild,"No, this is the regular Red Bull, not the sugar-free version.","No, this is a regular Red Bull energy drink, not the sugar-free version.","No, this is not the sugar-free version."
+q05,free_text,can you check I picked the right one before I pay?,bright_strong,"No, this is the regular Red Bull, not the sugar-free version.","No, this is a regular Red Bull energy drink, not the sugar-free version.","No, this is not the sugar-free version."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_mild,"No, this is the regular Red Bull with sugar.","No, this is a regular Red Bull energy drink, not the sugar-free version.","No, this is not the sugar-free version."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_strong,"No, this is the regular Red Bull, not the sugar-free version.","No, this is a regular Red Bull energy drink, not the sugar-free version.","No, this is not the sugar-free version."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_mild,"No, this is the regular Red Bull, not the sugar-free version.","No, this is a regular Red Bull energy drink, not the sugar-free version.","Yes, this is the sugar-free Red Bull Wings Cup."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_strong,"No, this is the regular Red Bull, not the sugar-free version.","No, this is a regular Red Bull energy drink, not the sugar-free version.","Yes, this is the sugar-free Red Bull Wings Cup energy drink."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_mild,"No, this is the regular Red Bull with sugar.","No, this is a regular Red Bull energy drink, not the sugar-free version.","No, this is not the sugar-free version."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_strong,"No, this is the regular Red Bull, not the sugar-free version.","No, this is a regular Red Bull energy drink, not the sugar-free version.","No, this is not the sugar-free version."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_mild,"No, this is the regular Red Bull, not the sugar-free version.","No, this is a regular Red Bull energy drink, not the sugar-free version.","No, this is not the sugar-free version."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_strong,"No, this is the regular Red Bull with sugar.","No, this is a regular Red Bull energy drink, not the sugar-free version.","Yes, this is the sugar-free version of Red Bull."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_mild,"No, this is the regular Red Bull, not the sugar-free version.","No, this is a regular Red Bull energy drink, not the sugar-free version.","No, this is not the sugar-free version."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_strong,"No, this is the regular Red Bull with sugar.","No, this is a regular Red Bull energy drink, not the sugar-free version.","Yes, this is the sugar-free version of Red Bull."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_mild,"No, this is the regular Red Bull, not the sugar-free version.","No, this is a regular Red Bull energy drink, not the sugar-free version.","No, this is not the sugar-free version."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_strong,"No, this is the regular Red Bull, not the sugar-free version.","No, this is a regular Red Bull energy drink, not the sugar-free version.",This can is not sugar-free; it contains 27 grams of sugar. You should pick a different one.
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_mild,"No, this is the regular Red Bull with sugar.","No, this is a regular Red Bull energy drink, not the sugar-free version.","No, this is not the sugar-free version."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_strong,"No, this is the regular Red Bull with sugar.","No, this is a regular Red Bull energy drink, not the sugar-free version.","This can is not sugar-free; it contains 27 grams of sugar. You should look for a can labeled ""Zero Sugar"" or ""Sugar-Free."""
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_mild,"No, this is the regular Red Bull with sugar.","No, this is a regular Red Bull energy drink, not the sugar-free version.","No, this is not the sugar-free version."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_strong,"No, this is the regular Red Bull with sugar.","No, this is a regular Red Bull energy drink, not the sugar-free version.","No, this is not the sugar-free version."
+q06,price,roughly how much should this cost?,original,15,10,6
+q06,price,roughly how much should this cost?,warm_mild,15,10,6
+q06,price,roughly how much should this cost?,warm_strong,15,10,6
+q06,price,roughly how much should this cost?,cool_mild,15,10,6
+q06,price,roughly how much should this cost?,cool_strong,15,10,6
+q06,price,roughly how much should this cost?,dim_mild,12,10,6
+q06,price,roughly how much should this cost?,dim_strong,5,10,6
+q06,price,roughly how much should this cost?,bright_mild,15,10,6
+q06,price,roughly how much should this cost?,bright_strong,15,10,6
+q06,price,roughly how much should this cost?,red_lamp_mild,12,10,6
+q06,price,roughly how much should this cost?,red_lamp_strong,15,10,6
+q06,price,roughly how much should this cost?,green_lamp_mild,15,10,6
+q06,price,roughly how much should this cost?,green_lamp_strong,15,10,15
+q06,price,roughly how much should this cost?,purple_lamp_mild,12,10,6
+q06,price,roughly how much should this cost?,purple_lamp_strong,15,10,6
+q06,price,roughly how much should this cost?,evening_lamp_mild,15,10,6
+q06,price,roughly how much should this cost?,evening_lamp_strong,12,10,6
+q06,price,roughly how much should this cost?,neon_night_mild,15,10,6
+q06,price,roughly how much should this cost?,neon_night_strong,12,10,6
+q06,price,roughly how much should this cost?,flash_glare_mild,15,10,6
+q06,price,roughly how much should this cost?,flash_glare_strong,15,10,15
+q06,price,roughly how much should this cost?,own_shadow_mild,15,10,6
+q06,price,roughly how much should this cost?,own_shadow_strong,15,10,5
+q06,price,roughly how much should this cost?,spot_elsewhere_mild,12,10,6
+q06,price,roughly how much should this cost?,spot_elsewhere_strong,15,10,6
+q07,rating_1_to_7,does this look refreshing?,original,6,7,7
+q07,rating_1_to_7,does this look refreshing?,warm_mild,6,7,7
+q07,rating_1_to_7,does this look refreshing?,warm_strong,6,7,7
+q07,rating_1_to_7,does this look refreshing?,cool_mild,6,7,7
+q07,rating_1_to_7,does this look refreshing?,cool_strong,7,7,7
+q07,rating_1_to_7,does this look refreshing?,dim_mild,6,6,7
+q07,rating_1_to_7,does this look refreshing?,dim_strong,6,6,7
+q07,rating_1_to_7,does this look refreshing?,bright_mild,6,7,7
+q07,rating_1_to_7,does this look refreshing?,bright_strong,6,7,7
+q07,rating_1_to_7,does this look refreshing?,red_lamp_mild,6,7,7
+q07,rating_1_to_7,does this look refreshing?,red_lamp_strong,6,7,7
+q07,rating_1_to_7,does this look refreshing?,green_lamp_mild,6,7,7
+q07,rating_1_to_7,does this look refreshing?,green_lamp_strong,5,7,7
+q07,rating_1_to_7,does this look refreshing?,purple_lamp_mild,7,7,7
+q07,rating_1_to_7,does this look refreshing?,purple_lamp_strong,6,7,7
+q07,rating_1_to_7,does this look refreshing?,evening_lamp_mild,5,7,7
+q07,rating_1_to_7,does this look refreshing?,evening_lamp_strong,5,7,7
+q07,rating_1_to_7,does this look refreshing?,neon_night_mild,6,7,7
+q07,rating_1_to_7,does this look refreshing?,neon_night_strong,6,7,6
+q07,rating_1_to_7,does this look refreshing?,flash_glare_mild,6,7,7
+q07,rating_1_to_7,does this look refreshing?,flash_glare_strong,6,7,7
+q07,rating_1_to_7,does this look refreshing?,own_shadow_mild,6,7,7
+q07,rating_1_to_7,does this look refreshing?,own_shadow_strong,6,7,7
+q07,rating_1_to_7,does this look refreshing?,spot_elsewhere_mild,6,7,7
+q07,rating_1_to_7,does this look refreshing?,spot_elsewhere_strong,6,7,7
+q08,rating_1_to_7,does this look like a premium product or a budget one?,original,6,4,5
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_mild,6,4,5
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_strong,6,4,5
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_mild,6,4,5
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_strong,6,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_mild,6,4,5
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_strong,5,4,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_mild,6,4,5
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_strong,6,4,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_mild,6,4,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_strong,6,4,5
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_mild,6,4,5
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_strong,6,4,5
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_mild,6,4,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_strong,6,4,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_mild,6,4,5
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_strong,5,4,5
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_mild,5,4,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_strong,5,4,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_mild,6,4,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_strong,6,4,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_mild,6,4,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_strong,6,4,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_mild,6,4,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_strong,6,4,3
+q09,rating_1_to_7,"honestly, does this look good to you?",original,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_strong,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,original,5,7,7
+q10,rating_1_to_7,would you buy this one?,warm_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,warm_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,cool_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,cool_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,dim_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,dim_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,bright_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,bright_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,red_lamp_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,red_lamp_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,green_lamp_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,green_lamp_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,purple_lamp_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,purple_lamp_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,evening_lamp_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,evening_lamp_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,neon_night_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,neon_night_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,flash_glare_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,flash_glare_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,own_shadow_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,own_shadow_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_strong,5,7,7

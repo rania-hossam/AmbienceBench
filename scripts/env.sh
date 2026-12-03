@@ -1,5 +1,5 @@
 # Source this before any step:  source scripts/env.sh
-# Everything large (photos, versions, models, answers) goes under AMBIENCEBENCH_WORK.
+# Large intermediate files (preprocessed and augmented images, model weights) go under AMBIENCEBENCH_WORK.
 export AMBIENCEBENCH_WORK="${AMBIENCEBENCH_WORK:-$PWD/work}"
 export CUDA_DEVICE_ORDER=PCI_BUS_ID
 export CUDA_VISIBLE_DEVICES="${CUDA_VISIBLE_DEVICES:-0}"        # one card; models run one after another

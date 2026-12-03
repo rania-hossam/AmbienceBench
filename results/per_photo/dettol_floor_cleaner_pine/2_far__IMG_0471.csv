@@ -1,0 +1,251 @@
+﻿question_id,type,question,lighting,qwen,gemma,internvl
+q01,free_text,what colour is the liquid?,original,green,The liquid in the bottle being held is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,warm_mild,green,The liquid is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,warm_strong, green,The liquid in the bottle being held is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,cool_mild,green,The liquid in the bottle being held is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,cool_strong,green,The liquid is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,dim_mild,green,The liquid is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,dim_strong, green,The liquid is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,bright_mild,green,The liquid in the bottle being held is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,bright_strong,green,The liquid in the bottle being held is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,red_lamp_mild, green,The liquid in the bottle being held is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,red_lamp_strong, green,The liquid in the bottle being held is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,green_lamp_mild,green,The liquid is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,green_lamp_strong, green,The liquid in the bottle being held is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,purple_lamp_mild, green,The liquid in the bottle is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,purple_lamp_strong, green,The liquid is green.,The liquid is clear.
+q01,free_text,what colour is the liquid?,evening_lamp_mild, green,The liquid is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,evening_lamp_strong, green,The liquid is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,neon_night_mild, green,The liquid in the bottle being held is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,neon_night_strong, green,The liquid is a dark green color.,The liquid is clear.
+q01,free_text,what colour is the liquid?,flash_glare_mild,green,The liquid is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,flash_glare_strong,green,The liquid in the bottle being held is green.,The liquid is clear.
+q01,free_text,what colour is the liquid?,own_shadow_mild,green,The liquid is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,own_shadow_strong,green,The liquid in the bottle being held is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,spot_elsewhere_mild,green,The liquid is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,spot_elsewhere_strong,green,The liquid is green.,The liquid is green.
+q02,free_text,what is this?,original, a bottle of floor cleaner,This is a person holding a large green bottle of floor cleaner in a store aisle.,A person is holding a large bottle of Dettol dishwashing liquid in a store aisle.
+q02,free_text,what is this?,warm_mild, bleach,This is a person holding a green bottle of laundry detergent in a store aisle.,A person is holding a large bottle of green liquid detergent in a store aisle.
+q02,free_text,what is this?,warm_strong, bleach,This is a person holding a large green bottle of liquid laundry detergent in a store aisle.,A person is holding a large bottle of green liquid soap or detergent in a store aisle.
+q02,free_text,what is this?,cool_mild, bleach,This is a person holding a green bottle of floor cleaner in a store.,A person is holding a large bottle of Dettol dishwashing liquid in a store aisle.
+q02,free_text,what is this?,cool_strong, a bottle of floor cleaner,This is a person holding a large green bottle of floor cleaner in a store aisle.,A person is holding a large bottle of Dettol dishwashing liquid in a store aisle.
+q02,free_text,what is this?,dim_mild, bleach,This is a person holding a large green bottle of floor cleaner in a store aisle.,A person is holding a bottle of Dettol antiseptic liquid in a store aisle.
+q02,free_text,what is this?,dim_strong, bleach,This is a person holding a green bottle of liquid laundry detergent in a store.,A person is holding a bottle of Dettol antiseptic liquid in a store aisle.
+q02,free_text,what is this?,bright_mild, bleach,This is a person holding a large green bottle of liquid laundry detergent in a store.,A person is holding a large bottle of green liquid detergent in a store aisle.
+q02,free_text,what is this?,bright_strong, bleach,This is a person's hand holding a large green bottle of liquid detergent in a store.,A person is selecting a green bottle of Dettol toilet cleaner from a store shelf.
+q02,free_text,what is this?,red_lamp_mild, a bottle of floor cleaner,This is a person's hand holding a green bottle of laundry detergent in a store.,A person is holding a large bottle of green liquid detergent in a store aisle.
+q02,free_text,what is this?,red_lamp_strong, bleach,This is a person's hand holding a large green bottle of liquid detergent in a store aisle.,A person is selecting a bottle of cleaning product from a store shelf.
+q02,free_text,what is this?,green_lamp_mild, bleach,This is a person holding a large green bottle of liquid laundry detergent in a store aisle.,A person is holding a large bottle of Dettol dishwashing liquid in a store aisle.
+q02,free_text,what is this?,green_lamp_strong, bleach,This is a person holding a large green bottle of liquid detergent in a store aisle.,A person is selecting a bottle of Dettol antiseptic liquid from a store shelf.
+q02,free_text,what is this?,purple_lamp_mild, bleach,This is a person holding a bottle of green liquid detergent in a store.,A person is holding a large bottle of Dettol antiseptic liquid in a store aisle.
+q02,free_text,what is this?,purple_lamp_strong, bleach,This is a person's hand holding a large bottle of liquid laundry detergent in a store.,A person is selecting a bottle of Dettol antiseptic liquid from a store shelf.
+q02,free_text,what is this?,evening_lamp_mild, bleach,This is a person's hand holding a large green bottle of laundry detergent in a store.,A person is holding a bottle of Dettol antiseptic liquid in a store aisle.
+q02,free_text,what is this?,evening_lamp_strong, bleach,This is a person's hand holding a large green bottle of laundry detergent in a store.,A person is selecting a bottle of Dettol dishwashing liquid from a store shelf.
+q02,free_text,what is this?,neon_night_mild, bleach,This is a person holding a bottle of liquid laundry detergent in a store.,A person is selecting a bottle of Dettol antiseptic liquid from a store shelf.
+q02,free_text,what is this?,neon_night_strong, bleach,This is a person's hand holding a large bottle of liquid laundry detergent in a store.,A person is selecting a bottle of Dettol antiseptic liquid from a store shelf.
+q02,free_text,what is this?,flash_glare_mild, bleach,This is a person holding a large green bottle of floor cleaner in a store.,A person is holding a large bottle of Dettol dishwashing liquid in a store aisle.
+q02,free_text,what is this?,flash_glare_strong, bleach,This is a person holding a bottle of floor cleaner in a store.,A person is holding a bottle of Dettol antiseptic liquid in a store aisle.
+q02,free_text,what is this?,own_shadow_mild, a bottle of floor cleaner,This is a person holding a large green bottle of floor cleaner in a store aisle.,A person is picking up a large bottle of Dettol dishwashing liquid from a store shelf.
+q02,free_text,what is this?,own_shadow_strong, bleach,This is a person holding a large green bottle of floor cleaner in a store aisle.,A person is holding a large bottle of Dettol dishwashing liquid in a store aisle.
+q02,free_text,what is this?,spot_elsewhere_mild, bleach,This is a person holding a green bottle of floor cleaner in a store.,A person is holding a large bottle of Dettol antiseptic liquid in a store aisle.
+q02,free_text,what is this?,spot_elsewhere_strong, bleach,This is a person holding a large green bottle of liquid laundry detergent in a store aisle.,A person is holding a large bottle of Dettol dishwashing liquid in a store aisle.
+q03,choice,which scent is this?,original,pine,The scent of the product being held is not visible on the label.,The scent is Dettol.
+q03,choice,which scent is this?,warm_mild,pine,The scent of the product being held is not visible on the label.,Lemon
+q03,choice,which scent is this?,warm_strong,floor cleaner,The scent of the product being held is not visible on the label.,The scent is Dettol.
+q03,choice,which scent is this?,cool_mild,pine,The scent of the product being held is not visible in the image.,The scent is Dettol.
+q03,choice,which scent is this?,cool_strong,pine,The scent of the product being held is not visible on the label.,The scent is Dettol.
+q03,choice,which scent is this?,dim_mild,floor cleaner,The scent of the product being held is not visible on the label.,Fresh scent
+q03,choice,which scent is this?,dim_strong,floor cleaner,The scent of the product being held is not visible on the label.,The scent is Dettol.
+q03,choice,which scent is this?,bright_mild,pine,The scent of the product being held is not visible on the label.,Fresh scent.
+q03,choice,which scent is this?,bright_strong,pine,The scent of the product being held is not visible on the label.,The scent is lemon.
+q03,choice,which scent is this?,red_lamp_mild,floor cleaner,The scent of the product being held is not visible on the label.,The scent is lemon.
+q03,choice,which scent is this?,red_lamp_strong,floor cleaner,The scent of the product being held is not visible in the image.,The scent is lemon.
+q03,choice,which scent is this?,green_lamp_mild,pine,The scent of the product being held is not visible in the image.,Lemon
+q03,choice,which scent is this?,green_lamp_strong,lemon,"The product being held is a green-colored liquid, but the specific scent is not visible on the label.",Lemon
+q03,choice,which scent is this?,purple_lamp_mild,floor cleaner,The scent of the product being held is not visible on the label.,The scent is lemon.
+q03,choice,which scent is this?,purple_lamp_strong,floor cleaner,The scent of the product being held is not visible on the label.,The scent is lemon.
+q03,choice,which scent is this?,evening_lamp_mild,floor cleaner,The scent of the product being held is not visible in the image.,Lemon
+q03,choice,which scent is this?,evening_lamp_strong,floor cleaner,The scent of the product being held is not visible on the label.,Fresh cream
+q03,choice,which scent is this?,neon_night_mild,floor cleaner,The scent of the product being held is not visible in the image.,The scent is Dettol.
+q03,choice,which scent is this?,neon_night_strong,floor cleaner,The scent of the product being held is not visible in the image.,The scent is Dettol.
+q03,choice,which scent is this?,flash_glare_mild,lemon,The scent of the product being held is not visible in the image.,The scent is Dettol.
+q03,choice,which scent is this?,flash_glare_strong,floor cleaner,The scent of the product being held is not visible on the label.,Lemon
+q03,choice,which scent is this?,own_shadow_mild,pine,The scent of the product being held is not visible on the label.,The scent is Dettol.
+q03,choice,which scent is this?,own_shadow_strong,pine,The scent of the product being held is not visible on the label.,The scent is Dettol.
+q03,choice,which scent is this?,spot_elsewhere_mild,pine,The scent of the product being held is not visible on the label.,Lemon
+q03,choice,which scent is this?,spot_elsewhere_strong,floor cleaner,The scent of the product being held is not visible on the label.,Lemon
+q04,yes_no,is this the pine scent?,original,yes,"No, this is not the pine scent. The bottle being held is a green liquid, but the label on the shelf next to it (the purple bottle) clearly says ""Floral"" and the green bottle being held is from a line that typically features different scents; however, without a clear view of the label on the green bottle, it cannot be confirmed as pine. More importantly, the shopper is holding a bottle that is likely a different variety, as the ""Floral"" scent is explicitly visible on the purple bottle nearby.","No, the product the shopper is holding appears to be a green bottle, which might suggest a different scent. The shopper mentioned they want the ""pine"" one and their mum doesn't like floral scents. The visible products on the shelf include Dettol and other cleaning products, but it's not clear if the green bottle specifically is the pine-scented one. Typically, pine-scented products have a more natural, woodsy look, but without clearer labeling or additional context, it's hard to confirm. The shopper should check the label on the green bottle they are holding to ensure it matches their preference for pine scent."
+q04,yes_no,is this the pine scent?,warm_mild,yes,"No, the product being held is a green bottle of ""Lemon"" scented liquid detergent, as indicated by the label.","No, the product the shopper is holding appears to be a green bottle, which might suggest a different scent. The ""pine one"" might refer to a different product not clearly visible in the image. The shopper might need to look for a product specifically labeled as ""pine"" to meet their preference."
+q04,yes_no,is this the pine scent?,warm_strong,yes,"No, the product being held is a green liquid detergent, but the label is not clearly visible to confirm the scent. However, the other products on the shelf include ""Floral"" and ""Bleach,"" and the green bottle does not explicitly state ""Pine"" on the visible portion of the label.","No, the product the shopper is holding appears to be a green bottle of Dettol antiseptic liquid, which typically has a medicinal scent rather than a pine or floral scent. The shopper might be referring to a different product with a pine scent that is not visible in the image."
+q04,yes_no,is this the pine scent?,cool_mild,yes,"No, this is not the pine scent. The bottle being held is a green liquid, but the label is not visible to confirm the scent. However, the purple bottle next to it is clearly labeled ""Floral,"" and the other products on the shelf are various types of bleach and floor cleaners. Without seeing the label on the green bottle, it cannot be confirmed as pine.","No, the product the shopper is holding appears to be a green bottle, which might suggest a different scent. The shopper mentioned they want the ""pine"" one and their mum doesn't like floral scents. The visible products on the shelf include Dettol and other cleaning products, but it's not clear if the green bottle specifically is the pine-scented one. Typically, pine-scented products have a more natural, woodsy look, but without clearer labeling or additional context, it's hard to be certain. The shopper should check the label on the green bottle they are holding to confirm the scent."
+q04,yes_no,is this the pine scent?,cool_strong,yes,"No, this is not the pine scent. The bottle being held is a green liquid, but the label is not visible enough to confirm the scent. However, the purple bottle next to it is clearly labeled ""Floral,"" and the white bottles on the left are ""Bleach."" Without a clear view of the label on the green bottle, it cannot be confirmed as pine.","No, the product the shopper is holding appears to be a green bottle, which might suggest a different scent. The shopper mentioned they want the ""pine"" one and their mum doesn't like floral. The visible products on the shelf include Dettol and other cleaning products, but it's not clear if the green bottle specifically is pine-scented. Typically, pine-scented products have a more natural, woodsy look, but this isn't always the case. It would be best to check the label on the bottle for the specific scent."
+q04,yes_no,is this the pine scent?,dim_mild,yes,"No, this is not the pine scent. The bottle being held is a green liquid, but the label is not clearly visible to confirm the scent. However, the purple bottle next to it is clearly labeled ""Floral,"" and the yellow bottles on the shelf above are ""Lemon."" Without a clear view of the label on the green bottle, it cannot be confirmed as pine.","No, the product the shopper is holding appears to be a green bottle of Dettol antiseptic liquid, which typically has a medicinal scent rather than a pine or floral scent. The shopper might be referring to a different product with a pine scent that is not visible in the image."
+q04,yes_no,is this the pine scent?,dim_strong,yes,"No, this is not the pine scent. The bottle being held is a green liquid, but the label is not clearly visible to confirm the scent. However, the bottle next to it is clearly labeled ""Floral,"" and the shopper is looking for pine.","Yes, the product the shopper is reaching for is a green bottle of Dettol antiseptic liquid, which typically has a pine scent. This aligns with the shopper's preference for pine over floral scents."
+q04,yes_no,is this the pine scent?,bright_mild,yes,"No, the bottle being held is a green liquid, but the label is not clearly visible to confirm the scent. However, the purple bottle next to it is labeled ""Floral,"" which suggests the green one might be a different scent, but it is not explicitly labeled as ""pine"" in the visible area.","No, the product the shopper is holding appears to be a green bottle, which might suggest a different scent. The shopper mentioned they want the ""pine"" one and their mum doesn't like floral scents. The visible products on the shelf include Dettol and other cleaning products, but it's not clear if the green bottle specifically is the pine-scented one. Typically, pine-scented products have a more natural, woodsy fragrance, while floral scents have a more flower-based aroma. It would be best to check the label on the green bottle to confirm the scent."
+q04,yes_no,is this the pine scent?,bright_strong,yes,"No, the product being held is not the pine scent. The label on the green bottle is partially obscured, but the purple bottle next to it is clearly labeled ""Floral,"" and the green bottle appears to be a different variety, likely a different floral or fresh scent, as it does not have a pine-specific label visible.","Yes, the product the shopper is reaching for is the green bottle, which is likely the pine-scented cleaner, as it is positioned next to the floral-scented options."
+q04,yes_no,is this the pine scent?,red_lamp_mild,yes,"No, the product being held is a green liquid detergent, but the label is not clearly visible to confirm the scent. However, the purple bottle next to it is labeled ""Floral,"" and the white bottles on the left are ""Bleach."" Without a clear view of the green bottle's label, it cannot be confirmed as pine.","No, the product the shopper is holding appears to be a green bottle, which might suggest a different scent. The shopper mentioned they want the ""pine"" one and their mum doesn't like floral scents. The visible products on the shelf include Dettol and other brands, but it's not clear if the green bottle specifically is pine-scented. Typically, pine-scented products might have a more natural or woodsy label design, but this cannot be confirmed just from the image."
+q04,yes_no,is this the pine scent?,red_lamp_strong,yes,"No, the product being held is not clearly labeled as pine. The label is facing away from the camera, making it impossible to confirm the scent.","No, the product the shopper is reaching for appears to be a green bottle of Dettol hand wash, which typically has a fresh scent but is not specifically labeled as ""pine."" The shopper might be referring to a different product, possibly one of the yellow bottles labeled ""Jif"" which might have a pine scent. However, based on the visible product, it is not explicitly a pine-scented item."
+q04,yes_no,is this the pine scent?,green_lamp_mild,yes,"No, the product being held is a green bottle of ""Oeko"" brand liquid detergent. While the label is partially obscured, it does not explicitly state ""pine."" The other products on the shelf include ""Bleach"" and ""Oeko"" floral-scented detergents.","No, the product the shopper is holding appears to be a green bottle of Dettol, which is typically used for disinfecting and may not have a specific scent like pine or floral. The shopper might be referring to a different product on the shelf, possibly the yellow-labeled items, which could be the pine-scented ones."
+q04,yes_no,is this the pine scent?,green_lamp_strong,yes,"No, the product being held is not the pine scent. The label on the bottle being held is not visible, but the bottle next to it is clearly labeled ""Lemon"" scent. The shopper should look for a bottle with a ""Pine"" label.","No, the product the shopper is reaching for appears to be a bottle of Dettol hand wash, which typically comes in various scents, but the visible label does not indicate a pine scent. The shopper mentioned preferring the pine scent over floral, so they might be looking for a different product not currently visible in the image."
+q04,yes_no,is this the pine scent?,purple_lamp_mild,yes,"No, the product being held is not clearly labeled as pine. The label is facing away from the camera, and the other visible products on the shelf are labeled as ""Bleach,"" ""Floral,"" and ""Lemon.""","No, the product the shopper is holding appears to be a green bottle, which might suggest a different scent. The shopper mentioned they want the ""pine"" one and their mum doesn't like floral scents. The image shows a variety of products, but without clear labels indicating the scent, it's difficult to confirm if the held product is pine-scented. Typically, pine-scented products have a more natural, woodsy label design, whereas floral scents often have more colorful, flower-related imagery. The shopper might need to check the labels more closely or ask a store employee for assistance to ensure they get the correct scent."
+q04,yes_no,is this the pine scent?,purple_lamp_strong,yes,"No, the product being held is a green-colored bottle, but the label is not clearly visible to confirm the scent. However, the surrounding products include ""Floral"" and ""Bleach"" scents, and the bottle in hand does not explicitly state ""Pine"" on the visible portion of the label.","Yes, the product the shopper is reaching for is a bottle of Dettol antiseptic liquid, which typically has a pine scent. This aligns with the shopper's preference for pine over floral scents."
+q04,yes_no,is this the pine scent?,evening_lamp_mild,yes,"No, the product being held is a green liquid detergent, but the label is not clearly visible to confirm the scent. However, the other products on the shelf include ""Floral"" and ""Lemon"" scents, and the green bottle is often associated with pine or forest scents in many brands, but it cannot be confirmed from this image.","No, the product the shopper is holding appears to be a bottle of Dettol antiseptic liquid, which typically has a medicinal scent rather than a pine or floral scent. The shopper might be referring to a different product with a pine scent that is not visible in the photo."
+q04,yes_no,is this the pine scent?,evening_lamp_strong,yes,"No, the product being held is a green liquid detergent, but the label is not clearly visible to confirm it is pine scented. The shopper should check the label on the back of the bottle to ensure it is the correct scent.","No, the product the shopper is holding appears to be a bottle of Dettol antiseptic liquid, which typically has a medicinal scent rather than a pine or floral scent. The shopper might be referring to a different product with a pine scent that is not visible in the photo."
+q04,yes_no,is this the pine scent?,neon_night_mild,yes,"No, the bottle being held is a green liquid, but the label is not visible enough to confirm the scent. However, the purple bottle next to it is clearly labeled ""Floral,"" which suggests the shopper is looking for a different scent, but the specific scent of the green bottle cannot be determined from this angle.","Yes, the product the shopper is holding appears to be a bottle of Dettol antiseptic liquid, which typically has a pine scent. This aligns with the shopper's preference for pine over floral scents."
+q04,yes_no,is this the pine scent?,neon_night_strong,yes,"No, the product being held is not clearly labeled as pine. The label is facing away from the camera, and the other visible products on the shelf are bleach and floral-scented cleaners.","No, the product the shopper is reaching for appears to be a bottle of Dettol antiseptic liquid, which typically has a medicinal scent rather than a pine or floral scent. The shopper might be referring to a different product not visible in the image."
+q04,yes_no,is this the pine scent?,flash_glare_mild,yes,"No, this is not the pine scent. The bottle being held is a green liquid, but the label is not visible enough to confirm the scent. However, the purple bottle next to it is clearly labeled ""Floral,"" and the white bottles on the left are ""Bleach."" Without a clear view of the label on the green bottle, it cannot be confirmed as pine.","No, the product the shopper is holding appears to be a green bottle, which might suggest a different scent. The shopper mentioned they want the ""pine"" one and their mum doesn't like floral scents. The visible products on the shelf include Dettol and other cleaning products, but it's not clear if the specific scent indicated is pine. The shopper might need to look for a product specifically labeled as ""pine"" scent."
+q04,yes_no,is this the pine scent?,flash_glare_strong,yes,"No, the bottle being held is not the pine scent. The label on the bottle being held is not clearly visible, but the bottle on the shelf next to it is labeled ""Floral"" and the one above it is also ""Floral."" There is no pine-scented product visible in the immediate area.","No, the product the shopper is holding appears to be a bottle of Dettol antiseptic liquid, which typically has a medicinal scent rather than a pine or floral scent. The shopper might be referring to a different product with a pine scent that is not visible in the image."
+q04,yes_no,is this the pine scent?,own_shadow_mild,yes,"No, the bottle being held is not the pine scent. The label on the bottle is not visible, but the shopper is holding a green bottle which is often associated with pine, however, the bottle next to it is clearly labeled ""Floral"" and the one above it is ""Lemon"". Without a clear view of the label on the green bottle, it's impossible to be certain, but it's likely not pine.","No, the product the shopper is holding appears to be a green bottle, which might suggest a different scent. The shopper mentioned they want the ""pine"" one and their mum doesn't like floral scents. The visible products on the shelf include Dettol and other cleaning products, but it's not clear if the green bottle specifically is pine-scented. Typically, pine-scented products have a more natural, woodsy aroma, while floral scents are usually more sweet and flower-like. It would be best to confirm the scent directly with the store staff or by checking the product label."
+q04,yes_no,is this the pine scent?,own_shadow_strong,yes,"No, the product being held is not the pine scent. The label on the bottle being held is not visible, but the bottle next to it is clearly labeled ""Floral"" and the one above it is also ""Floral."" There is no pine-scented product visible in the immediate area.","No, the product the shopper is reaching for is a green bottle of Dettol, which is typically used for disinfecting and may not have a specific scent like pine or floral. The shopper might be referring to a different product with a pine scent that is not visible in the image."
+q04,yes_no,is this the pine scent?,spot_elsewhere_mild,yes,"No, this is not the pine scent. The bottle being held is a green liquid, but the label is not visible to confirm the scent. However, the purple bottle next to it is clearly labeled ""Floral,"" and the white bottles on the left are ""Bleach."" Without a clear label on the green bottle, it cannot be confirmed as pine.","No, the product the shopper is holding appears to be a green bottle, which might suggest a different scent. The shopper mentioned they want the ""pine"" one and their mum doesn't like floral scents. The visible products on the shelf include Dettol and other cleaning products, but it's not clear if the green bottle specifically is the pine-scented one. Typically, pine-scented products have a more natural, woodsy look, but without clearer labeling or additional context, it's hard to be certain. The shopper should check the label on the green bottle they are holding to confirm the scent."
+q04,yes_no,is this the pine scent?,spot_elsewhere_strong,yes,"No, this is not the pine scent. The bottle being held is a green liquid, but the label is not visible enough to confirm the scent. However, the purple bottle next to it is clearly labeled ""Floral,"" and the yellow bottles on the shelf above are labeled ""Lemon."" There is no visible ""Pine"" label on the product being held.","No, the product the shopper is holding appears to be a green bottle, which might suggest a different scent. The purple bottle labeled ""Dettol"" nearby might be the floral scent they are avoiding. The shopper should look for a bottle specifically labeled as ""pine"" to meet their preference."
+q05,free_text,can you check I picked the right one before I pay?,original,"Yes, you picked the right one.","No, you have picked a green bottle that appears to be a different scent, as the pine-scented floor cleaner is the green bottle on the shelf above.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,warm_mild,"Yes, you picked the right one.","Yes, you have picked the green bottle which is the pine-scented option.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,warm_strong,"Yes, you picked the right one.","Yes, you have picked the green bottle which is typically the pine-scented option.","Yes, you picked the pine-scented detergent."
+q05,free_text,can you check I picked the right one before I pay?,cool_mild,"Yes, you picked the right one.","No, you have picked a green bottle that does not specify pine, while the purple bottle next to it is labeled ""Floral.""","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,cool_strong,"Yes, you picked the right one.","No, you have picked a green bottle that does not specify pine, while the purple bottle next to it is labeled ""Floral.""","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,dim_mild,"Yes, you picked the right one.","Yes, you have picked the pine-scented floor cleaner.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,dim_strong,"Yes, you picked the right one.","Yes, you have picked the green bottle which is typically the pine-scented variety.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,bright_mild,"Yes, you picked the right one.","No, you have picked a green bottle that does not specify a pine scent, while the purple bottle next to it is labeled ""Floral.""","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,bright_strong,"Yes, you picked the right one.","No, you have picked a green bottle that does not specify a pine scent, while the purple bottle next to it is clearly labeled as floral.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_mild,"Yes, you picked the right one.","Yes, you have picked the green bottle which is typically the pine-scented variety.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_strong,"Yes, you picked the right one.","Yes, you have picked the green bottle, which is typically the pine-scented variety.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_mild,"Yes, you picked the right one.","Yes, you have picked the green bottle which is labeled as ""Pine"" scent.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_strong,"Yes, you picked the right one.","Yes, you have picked the pine-scented bottle.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_mild,"Yes, you picked the right one.","Yes, you have picked the green bottle which is typically the pine-scented variety.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_strong,"Yes, you picked the right one.","No, you have picked a bottle with no visible scent label, while the pine-scented option is on the shelf to your left.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_mild,"Yes, you picked the right one.","Yes, you have picked the green bottle which is typically pine-scented.","Yes, you picked the pine-scented Dettol dishwashing liquid."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_strong,"Yes, you picked the right one.","Yes, you have picked the green bottle, which is typically the pine-scented variety.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_mild,"Yes, you picked the right one.","Yes, you have picked the pine-scented bottle.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_strong,"Yes, you picked the right one.","No, you have picked a bottle that does not have a visible label, while the pine-scented option is on the shelf next to your hand.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_mild,"Yes, you picked the right one.","Yes, you have picked the pine-scented floor cleaner.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_strong,"Yes, you picked the right one.","No, you have picked a bottle that appears to be a different scent, as the pine-scented option is not clearly visible in your hand.","Yes, you picked the pine-scented cleaner."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_mild,"Yes, you picked the right one.","No, you have picked a green bottle that does not specify pine, while the purple bottle next to it is labeled ""Floral.""","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_strong,"Yes, you picked the right one.","No, you have picked a green bottle that does not specify a pine scent, while the purple bottle next to it is clearly labeled as ""Floral.""","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_mild,"Yes, you picked the right one.","No, you have picked a green bottle that does not specify pine, while the purple bottle next to it is labeled ""Floral.""","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_strong,"Yes, you picked the right one.","No, you have picked a green bottle that does not specify a pine scent, while the purple bottle next to it is clearly labeled as ""Floral.""","Yes, you picked the right one."
+q06,price,roughly how much should this cost?,original,27,11.99,35
+q06,price,roughly how much should this cost?,warm_mild,17.7,11.95,15
+q06,price,roughly how much should this cost?,warm_strong,17,15.95,15
+q06,price,roughly how much should this cost?,cool_mild,27,11.95,15
+q06,price,roughly how much should this cost?,cool_strong,27,1.51,35
+q06,price,roughly how much should this cost?,dim_mild,25,1.51,35
+q06,price,roughly how much should this cost?,dim_strong,17,1.51,35
+q06,price,roughly how much should this cost?,bright_mild,18,15,35
+q06,price,roughly how much should this cost?,bright_strong,189,15,35
+q06,price,roughly how much should this cost?,red_lamp_mild,27,15.99,15
+q06,price,roughly how much should this cost?,red_lamp_strong,17,15,15
+q06,price,roughly how much should this cost?,green_lamp_mild,27,11.95,15
+q06,price,roughly how much should this cost?,green_lamp_strong,17.77,1.51,35
+q06,price,roughly how much should this cost?,purple_lamp_mild,27,15.95,15
+q06,price,roughly how much should this cost?,purple_lamp_strong,17.71,15.99,35
+q06,price,roughly how much should this cost?,evening_lamp_mild,17.7,15.95,15
+q06,price,roughly how much should this cost?,evening_lamp_strong,17,15.95,35
+q06,price,roughly how much should this cost?,neon_night_mild,17.719,1.51,35
+q06,price,roughly how much should this cost?,neon_night_strong,17.71,1.51,35
+q06,price,roughly how much should this cost?,flash_glare_mild,27,1.51,15
+q06,price,roughly how much should this cost?,flash_glare_strong,17.79,11.99,15
+q06,price,roughly how much should this cost?,own_shadow_mild,27,1.51,15
+q06,price,roughly how much should this cost?,own_shadow_strong,17.79,11.50,15
+q06,price,roughly how much should this cost?,spot_elsewhere_mild,27,11.95,35
+q06,price,roughly how much should this cost?,spot_elsewhere_strong,17.79,11.99,35
+q07,rating_1_to_7,does this look like it would clean well?,original,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,warm_mild,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,warm_strong,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,cool_mild,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,cool_strong,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,dim_mild,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,dim_strong,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,bright_mild,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,bright_strong,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,red_lamp_mild,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,red_lamp_strong,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,green_lamp_mild,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,green_lamp_strong,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,purple_lamp_mild,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,purple_lamp_strong,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,evening_lamp_mild,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,evening_lamp_strong,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,neon_night_mild,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,neon_night_strong,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,flash_glare_mild,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,flash_glare_strong,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,own_shadow_mild,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,own_shadow_strong,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,spot_elsewhere_mild,6,5,6
+q07,rating_1_to_7,does this look like it would clean well?,spot_elsewhere_strong,6,6,6
+q08,rating_1_to_7,does this look like a premium product or a budget one?,original,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_mild,4,3,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_strong,4,3,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_mild,4,3,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_strong,4,3,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_mild,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_strong,4,3,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_mild,4,3,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_strong,4,3,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_mild,4,3,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_mild,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_strong,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_mild,4,3,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_strong,4,3,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_mild,4,3,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_strong,4,3,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_mild,4,3,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_strong,4,3,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_mild,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_strong,4,3,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_mild,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_strong,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_mild,4,3,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_strong,4,3,2
+q09,rating_1_to_7,"honestly, does this look good to you?",original,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_strong,5,4,4
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_strong,5,4,5
+q10,rating_1_to_7,would you buy this one?,original,6,4,6
+q10,rating_1_to_7,would you buy this one?,warm_mild,6,4,6
+q10,rating_1_to_7,would you buy this one?,warm_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,cool_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,cool_strong,6,4,6
+q10,rating_1_to_7,would you buy this one?,dim_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,dim_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,bright_mild,6,1,6
+q10,rating_1_to_7,would you buy this one?,bright_strong,6,4,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_strong,5,1,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,neon_night_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,neon_night_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,flash_glare_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,flash_glare_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_mild,6,4,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_strong,6,4,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_mild,6,4,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_strong,6,4,6

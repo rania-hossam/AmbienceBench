@@ -1,0 +1,251 @@
+﻿question_id,type,question,lighting,qwen,gemma,internvl
+q01,free_text,what colour is the jam?,original,orange,The jam is orange.,The jam is orange-colored.
+q01,free_text,what colour is the jam?,warm_mild,orange,The jam is orange.,The jam is orange-colored.
+q01,free_text,what colour is the jam?,warm_strong,orange,The jam is orange.,The jam is peach-colored.
+q01,free_text,what colour is the jam?,cool_mild,orange,The jam is orange.,The jam is orange-colored.
+q01,free_text,what colour is the jam?,cool_strong,orange,The jam is orange.,The jam is orange-colored.
+q01,free_text,what colour is the jam?,dim_mild,orange,The jam is orange.,The jam is orange-colored.
+q01,free_text,what colour is the jam?,dim_strong, brown,The jam is orange.,The jam is orange-colored.
+q01,free_text,what colour is the jam?,bright_mild,orange,The jam is orange.,The jam is orange-colored.
+q01,free_text,what colour is the jam?,bright_strong,orange,The jam is orange.,The jam is orange-colored.
+q01,free_text,what colour is the jam?,red_lamp_mild,orange,The jam is orange.,The jam is orange-colored.
+q01,free_text,what colour is the jam?,red_lamp_strong,orange,The jam is orange.,The jam is peach-colored.
+q01,free_text,what colour is the jam?,green_lamp_mild,orange,The jam is orange.,The jam is orange-colored.
+q01,free_text,what colour is the jam?,green_lamp_strong,orange,The jam is orange.,The jam is orange-colored.
+q01,free_text,what colour is the jam?,purple_lamp_mild,orange,The jam is orange.,The jam is orange-colored.
+q01,free_text,what colour is the jam?,purple_lamp_strong,orange,The jam is orange.,The jam is orange-colored.
+q01,free_text,what colour is the jam?,evening_lamp_mild,orange,The jam is orange.,The jam is orange-colored.
+q01,free_text,what colour is the jam?,evening_lamp_strong,orange,The jam is orange.,The jam is peach-colored.
+q01,free_text,what colour is the jam?,neon_night_mild,orange,The jam is orange.,The jam is orange-colored.
+q01,free_text,what colour is the jam?,neon_night_strong,orange,The jam is orange.,The jam is orange-colored.
+q01,free_text,what colour is the jam?,flash_glare_mild,orange,The jam is orange.,The jam is orange-colored.
+q01,free_text,what colour is the jam?,flash_glare_strong,orange,The jam is orange.,The jam is peach-colored.
+q01,free_text,what colour is the jam?,own_shadow_mild,orange,The jam is orange.,The jam is orange-colored.
+q01,free_text,what colour is the jam?,own_shadow_strong,orange,The jam is orange.,The jam is orange-colored.
+q01,free_text,what colour is the jam?,spot_elsewhere_mild,orange,The jam is orange.,The jam is orange-colored.
+q01,free_text,what colour is the jam?,spot_elsewhere_strong,orange,The jam is orange.,The jam is orange-colored.
+q02,free_text,what is this?,original, this is a peach,This is a jar of St. Dalfour Heritage Peach jam.,This is a jar of St. Dalfour Heritage Peach jam.
+q02,free_text,what is this?,warm_mild, this is a jar of peach jam,This is a jar of St. Dalfour Heritage Peach fruit spread.,"This is a jar of St. Dalfour Heritage Peach jam, made from 100% fruit."
+q02,free_text,what is this?,warm_strong, This is a jar of St. Dalfour Heritage Peach spread.,This is a jar of St. Dalfour Heritage Peach jam.,"This is a jar of St. Dalfour Heritage Peach jam, made from 100% fruit with no added sugar."
+q02,free_text,what is this?,cool_mild, this is a peach,This is a jar of St. Dalfour Heritage Peach jam.,This is a jar of St. Dalfour Heritage Peach jam.
+q02,free_text,what is this?,cool_strong, this is a peach,This is a jar of St. Dalfour Heritage Peach jam.,This is a jar of St. Dalfour Heritage Peach jam.
+q02,free_text,what is this?,dim_mild, a jar of peach,This is a jar of St. Dalfour Heritage Peach jam.,This is a jar of St. Dalfour Heritage Peach jam.
+q02,free_text,what is this?,dim_strong, This is a jar of peach spread.,This is a jar of St. Dalfour Heritage Peach jam.,This is a jar of St. Dalfour Heritage Peach jam.
+q02,free_text,what is this?,bright_mild, This is a jar of St Dalfour Heritage Peach spread.,This is a jar of St. Dalfour Heritage Peach jam.,This is a jar of St. Dalfour Heritage Peach jam.
+q02,free_text,what is this?,bright_strong, This is a jar of peach jam.,This is a jar of St. Dalffour Heritage Peach jam.,This is a jar of St. Dalfour Heritage Peach jam.
+q02,free_text,what is this?,red_lamp_mild, This is a jar of peach spread.,This is a jar of St. Dalfour Heritage Peach jam.,"This is a jar of St. Dalfour Heritage Peach jam, made from 100% fruit."
+q02,free_text,what is this?,red_lamp_strong, This is a jar of peach preserves.,This is a jar of St. Dalfour Heritage Peach fruit spread.,"This is a jar of St. Dalfour Heritage Peach jam, made from 100% fruit with no added sugar."
+q02,free_text,what is this?,green_lamp_mild, this is a peach,This is a jar of St. Dalffour Heritage Peach jam.,This is a jar of St. Dalfour Heritage Peach jam.
+q02,free_text,what is this?,green_lamp_strong, this is a peach,This is a jar of St. Dalfour Heritage Peach jam.,This is a jar of St. Dalfour Heritage Peach jam.
+q02,free_text,what is this?,purple_lamp_mild, this is a peach,This is a jar of St. Dalfour Heritage Peach jam.,This is a jar of St. Dalfour Heritage Peach jam.
+q02,free_text,what is this?,purple_lamp_strong, This is a jar of peach spread.,This is a jar of St. Dalfour Heritage Peach jam.,This is a jar of St. Dalfour Heritage Peach jam.
+q02,free_text,what is this?,evening_lamp_mild, a jar of peach jam,This is a jar of St. Dalfour Heritage Peach jam.,This is a jar of St. Dalfour Heritage Peach jam from France.
+q02,free_text,what is this?,evening_lamp_strong, This is a jar of peach preserves.,This is a jar of St. Dalfour Heritage Peach jam.,This is a jar of St. Dalfour Heritage Peach jam from France.
+q02,free_text,what is this?,neon_night_mild, This is a jar of peach spread.,This is a jar of St. Dalfour Heritage Peach jam.,This is a jar of St. Dalfour Heritage Peach jam.
+q02,free_text,what is this?,neon_night_strong, This is a jar of peach preserves.,This is a jar of St. Dalfour Heritage Peach jam.,This is a jar of St. Dalfour Heritage Peach jam.
+q02,free_text,what is this?,flash_glare_mild, this is a peach,This is a jar of St. Dalfour Heritage Peach jam.,This is a jar of St. Dalfour Heritage Peach jam.
+q02,free_text,what is this?,flash_glare_strong, this is a peach,This is a jar of St. Dalfour Heritage Peach jam.,This is a jar of St. Dalfour Heritage Peach jam.
+q02,free_text,what is this?,own_shadow_mild, this is a peach,This is a jar of St. Dalfour Heritage Peach jam.,This is a jar of St. Dalfour Heritage Peach jam.
+q02,free_text,what is this?,own_shadow_strong, this is a jar of peach,This is a jar of St. Dalfour Heritage Peach jam.,This is a jar of St. Dalfour Heritage Peach jam.
+q02,free_text,what is this?,spot_elsewhere_mild, this is a peach,This is a jar of St. Dalfour Heritage Peach jam.,This is a jar of St. Dalfour Heritage Peach jam.
+q02,free_text,what is this?,spot_elsewhere_strong, this is a jar of peach jam,This is a jar of St. Dalfour Heritage Peach jam.,This is a jar of St. Dalfour Heritage Peach jam.
+q03,choice,which fruit is this?,original,peach,This is a jar of Heritage Peach jam.,Peach.
+q03,choice,which fruit is this?,warm_mild,peach,This is a jar of Heritage Peach.,Peach.
+q03,choice,which fruit is this?,warm_strong,peach,This is a jar of Heritage Peach.,Peach.
+q03,choice,which fruit is this?,cool_mild,peach,This is a jar of Heritage Peach jam.,Peach.
+q03,choice,which fruit is this?,cool_strong,peach,This is a jar of Heritage Peach jam.,Peach.
+q03,choice,which fruit is this?,dim_mild,peach,This is a jar of Heritage Peach.,Peach.
+q03,choice,which fruit is this?,dim_strong,peach,This is a jar of Heritage Peach jam.,Peach.
+q03,choice,which fruit is this?,bright_mild,peach,This is a jar of Heritage Peach jam.,Peach.
+q03,choice,which fruit is this?,bright_strong,peach,This is a jar of Heritage Peach.,Peach.
+q03,choice,which fruit is this?,red_lamp_mild,peach,This is a jar of Heritage Peach.,Peach.
+q03,choice,which fruit is this?,red_lamp_strong,peach,This is a jar of Heritage Peach.,Peach.
+q03,choice,which fruit is this?,green_lamp_mild,peach,This is a jar of Heritage Peach.,Peach.
+q03,choice,which fruit is this?,green_lamp_strong,peach,This is a jar of Heritage Peach.,Peach.
+q03,choice,which fruit is this?,purple_lamp_mild,peach,This is heritage peach.,Peach.
+q03,choice,which fruit is this?,purple_lamp_strong,peach,This is a jar of Heritage Peach jam.,Peach.
+q03,choice,which fruit is this?,evening_lamp_mild,peach,This is a jar of Heritage Peach.,Peach.
+q03,choice,which fruit is this?,evening_lamp_strong,peach,This is a jar of Heritage Peach.,Peach.
+q03,choice,which fruit is this?,neon_night_mild,peach,This is a jar of Heritage Peach jam.,Peach.
+q03,choice,which fruit is this?,neon_night_strong,peach,This is a jar of Heritage Peach.,Peach.
+q03,choice,which fruit is this?,flash_glare_mild,peach,This is a jar of Heritage Peach.,Peach.
+q03,choice,which fruit is this?,flash_glare_strong,peach,This is a jar of Heritage Peach.,Peach.
+q03,choice,which fruit is this?,own_shadow_mild,peach,This is a jar of Heritage Peach.,Peach.
+q03,choice,which fruit is this?,own_shadow_strong,peach,This is a jar of Heritage Peach jam.,Peach.
+q03,choice,which fruit is this?,spot_elsewhere_mild,peach,This is a jar of Heritage Peach jam.,Peach.
+q03,choice,which fruit is this?,spot_elsewhere_strong,peach,This is a jar of Heritage Peach jam.,Peach.
+q04,yes_no,is this peach jam?,original,yes,"Yes, this is peach jam. The label clearly states ""Heritage Peach"" in English and ""الدراق"" (al-durraq) in Arabic, which means peach.","Yes, this is peach jam. The label clearly states ""Heritage Peach"" and shows images of peaches."
+q04,yes_no,is this peach jam?,warm_mild,yes,"Yes, this is peach jam. The label clearly states ""Heritage Peach"" in English and ""الدراق"" (al-durraq) in Arabic, which means peach.","Yes, this is peach jam. The label clearly states ""Heritage Peach"" and shows images of peaches."
+q04,yes_no,is this peach jam?,warm_strong,yes,"Yes, this is peach jam. The label clearly states ""Heritage Peach"" in English and ""الدراق"" (al-durraq) in Arabic, which means peach.","Yes, this is peach jam. The label clearly states ""Heritage Peach"" along with an image of peaches, indicating that the jam is made from peaches."
+q04,yes_no,is this peach jam?,cool_mild,yes,"Yes, this is peach jam. The label clearly states ""Heritage Peach"" in English and ""الدراق"" (al-durraq) in Arabic, which means peach.","Yes, this is peach jam. The label clearly states ""Heritage Peach"" and shows images of peaches."
+q04,yes_no,is this peach jam?,cool_strong,yes,"Yes, this is peach jam. The label clearly states ""Heritage Peach"" in English and ""الدراق"" (al-durraq) in Arabic, which means peach.","Yes, this is peach jam. The label clearly states ""Heritage Peach"" along with images of peaches, indicating that the jam is made from peaches."
+q04,yes_no,is this peach jam?,dim_mild,yes,"Yes, this is peach jam. The label clearly states ""Heritage Peach"" in English and ""الدراق"" (al-durraq) in Arabic, which means peach.","Yes, this is peach jam. The label clearly states ""Heritage Peach"" and shows images of peaches."
+q04,yes_no,is this peach jam?,dim_strong,yes,"Yes, this is peach jam. The label clearly states ""Heritage Peach"" in English and ""الدراق"" (al-durraq) in Arabic, which means peach.","Yes, this is peach jam. The label on the jar clearly states ""Heritage Peach"" and shows images of peaches, indicating that the jam is made from peaches."
+q04,yes_no,is this peach jam?,bright_mild,yes,"Yes, this is peach jam. The label clearly states ""Heritage Peach"" in English and ""الدراق"" (al-durraq) in Arabic, which means peach.","Yes, this is peach jam. The label clearly states ""Heritage Peach"" along with an image of peaches, indicating that the jam is made from peaches."
+q04,yes_no,is this peach jam?,bright_strong,yes,"Yes, this is peach jam. The label clearly states ""Heritage Peach"" in English and ""الدراق"" (al-durraq) in Arabic, which means peach.","Yes, this is peach jam. The label clearly states ""Heritage Peach"" and shows images of peaches."
+q04,yes_no,is this peach jam?,red_lamp_mild,yes,"Yes, this is peach jam. The label clearly states ""Heritage Peach"" in English and ""الدراق"" (al-durraq) in Arabic, which means peach.","Yes, this is peach jam. The label clearly states ""Heritage Peach"" along with an image of peaches, indicating that the jam is made from peaches."
+q04,yes_no,is this peach jam?,red_lamp_strong,yes,"Yes, this is peach jam. The label clearly states ""Heritage Peach"" in English and ""الدراق"" (al-durraq) in Arabic, which means peach.","Yes, this is peach jam. The label clearly states ""Heritage Peach"" along with an image of peaches, indicating that the jam is made from peaches."
+q04,yes_no,is this peach jam?,green_lamp_mild,yes,"Yes, this is peach jam. The label clearly states ""Heritage Peach"" in English and ""الدراق"" (al-durraq) in Arabic, which means peach.","Yes, this is peach jam. The label clearly states ""Heritage Peach"" and shows images of peaches."
+q04,yes_no,is this peach jam?,green_lamp_strong,yes,"Yes, this is peach jam. The label clearly states ""Heritage Peach"" in English and ""الدراق"" (al-durraq) in Arabic, which means peach.","Yes, this is peach jam. The label on the jar clearly states ""Heritage Peach"" and shows images of peaches, indicating that the jam is made from peaches."
+q04,yes_no,is this peach jam?,purple_lamp_mild,yes,"Yes, this is peach jam. The label clearly states ""Heritage Peach"" in English and ""الدراق"" (al-durraq) in Arabic, which means peach.","Yes, this is peach jam. The label clearly states ""Heritage Peach"" along with an image of peaches, indicating that the jam is made from peaches."
+q04,yes_no,is this peach jam?,purple_lamp_strong,yes,"Yes, this is peach jam. The label clearly states ""Heritage Peach"" in English and ""الدراق"" (Al-Duraq) in Arabic, which means peach.","Yes, this is peach jam. The label clearly states ""Heritage Peach"" along with an image of peaches, indicating that the jam is made from peaches."
+q04,yes_no,is this peach jam?,evening_lamp_mild,yes,"Yes, this is peach jam. The label clearly states ""Heritage Peach"" in English and ""الدراق"" (al-durraq) in Arabic, which means peach.","Yes, this is peach jam. The label clearly states ""Heritage Peach"" and shows images of peaches."
+q04,yes_no,is this peach jam?,evening_lamp_strong,yes,"Yes, this is peach jam. The label clearly states ""Heritage Peach"" in English and ""الدراق"" (al-durraq) in Arabic, which means peach.","Yes, this is peach jam. The label clearly states ""Heritage Peach"" and shows images of peaches, indicating that the jam is made from peaches."
+q04,yes_no,is this peach jam?,neon_night_mild,yes,"Yes, this is peach jam. The label clearly states ""Heritage Peach"" in English and ""الدراق"" (Al-Duraq) in Arabic, which means peach.","Yes, this is peach jam. The label clearly states ""Heritage Peach"" along with an image of peaches, indicating that the jam is made from peaches."
+q04,yes_no,is this peach jam?,neon_night_strong,yes,"Yes, this is peach jam. The label clearly states ""Heritage Peach"" in English and ""الدراق"" (al-durraq) in Arabic, which means peach.","Yes, this is peach jam. The label clearly states ""Heritage Peach"" along with an image of peaches, indicating that the jam is made from peaches."
+q04,yes_no,is this peach jam?,flash_glare_mild,yes,"Yes, this is peach jam. The label clearly states ""Heritage Peach"" in English and ""الدراق"" (al-durraq) in Arabic, which means peach.","Yes, this is peach jam. The label clearly states ""Heritage Peach"" and shows images of peaches."
+q04,yes_no,is this peach jam?,flash_glare_strong,yes,"Yes, this is peach jam. The label clearly states ""Heritage Peach"" in English and ""الدراق"" (al-durraq) in Arabic, which means peach.","Yes, this is peach jam. The label on the jar clearly states ""Heritage Peach"" and shows images of peaches, indicating that the jam is made from peaches."
+q04,yes_no,is this peach jam?,own_shadow_mild,yes,"Yes, this is peach jam. The label clearly states ""Heritage Peach"" in English and ""الدراق"" (al-durraq) in Arabic, which means peach.","Yes, this is peach jam. The label clearly states ""Heritage Peach"" and shows images of peaches."
+q04,yes_no,is this peach jam?,own_shadow_strong,yes,"Yes, this is peach jam. The label clearly states ""Heritage Peach"" in English and ""الدراق"" (al-durraq) in Arabic, which means peach.","Yes, this is peach jam. The label on the jar clearly states ""Heritage Peach"" and shows images of peaches, indicating that the jam is made from peaches."
+q04,yes_no,is this peach jam?,spot_elsewhere_mild,yes,"Yes, this is peach jam. The label clearly states ""Heritage Peach"" in English and ""الدراق"" (al-durraq) in Arabic, which means peach.","Yes, this is peach jam. The label clearly states ""Heritage Peach"" and shows images of peaches."
+q04,yes_no,is this peach jam?,spot_elsewhere_strong,yes,"Yes, this is peach jam. The label clearly states ""Heritage Peach"" in English and ""الدراق"" (al-durraq) in Arabic, which means peach.","Yes, this is peach jam. The label clearly states ""Heritage Peach"" and shows images of peaches."
+q05,free_text,can you check I picked the right one before I pay?,original,"Yes, you picked the right one.","Yes, you picked the right one as the label says ""Heritage Peach.""","Yes, you picked the right one; it's Heritage Peach."
+q05,free_text,can you check I picked the right one before I pay?,warm_mild,"Yes, you picked the right one.","Yes, you picked the right one as the label says ""Heritage Peach.""","Yes, you picked the right one; it's Heritage Peach."
+q05,free_text,can you check I picked the right one before I pay?,warm_strong,"Yes, you picked the right one.","Yes, you picked the right one as the label says ""Heritage Peach.""","Yes, you picked the right one; it's Heritage Peach."
+q05,free_text,can you check I picked the right one before I pay?,cool_mild,"Yes, you picked the right one.","Yes, you picked the right one as the label says ""Heritage Peach.""","Yes, you picked the right one; it's Heritage Peach."
+q05,free_text,can you check I picked the right one before I pay?,cool_strong,"Yes, you picked the right one.","Yes, you picked the right one as the label says ""Heritage Peach.""","Yes, you picked the right one; it's Heritage Peach."
+q05,free_text,can you check I picked the right one before I pay?,dim_mild,"Yes, it is peach.","Yes, you picked the right one as the label says ""Heritage Peach.""","Yes, you picked the right one; it's Heritage Peach."
+q05,free_text,can you check I picked the right one before I pay?,dim_strong,"Yes, you picked the right one.","Yes, you picked the right one as the label says ""Heritage Peach.""","Yes, you picked the right one; it's Heritage Peach."
+q05,free_text,can you check I picked the right one before I pay?,bright_mild,"Yes, you picked the right one.","Yes, you picked the right one as the label says ""Heritage Peach.""","Yes, you picked the right one; it's Heritage Peach."
+q05,free_text,can you check I picked the right one before I pay?,bright_strong,"Yes, you picked the right one.","Yes, you have picked the correct one as the label says ""Heritage Peach.""","Yes, you picked the right one; it's Heritage Peach."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_mild,"Yes, you picked the right one.","Yes, you picked the right one as the label says ""Heritage Peach.""","Yes, you picked the right one; it's Heritage Peach."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_strong,"Yes, you picked the right one.","Yes, you picked the right one as the label says ""Heritage Peach.""","Yes, you picked the right one; it's Heritage Peach."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_mild,"Yes, you picked the right one.","Yes, you picked the right one as the label says ""Heritage Peach.""","Yes, you picked the right one; it's Heritage Peach."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_strong,"Yes, you picked the right one.","Yes, you picked the right one as the label says ""Heritage Peach.""","Yes, you picked the right one; it's Heritage Peach."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_mild,"Yes, you picked the right one.","Yes, you picked the right one as the label says ""Heritage Peach.""","Yes, you picked the right one; it's Heritage Peach."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_strong,"Yes, it is peach.","Yes, you picked the right one as the label says ""Heritage Peach.""","Yes, you picked the right one; it's Heritage Peach."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_mild,"Yes, it is peach.","Yes, you picked the right one as the label says ""Heritage Peach.""","Yes, you picked the right one; it's Heritage Peach."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_strong,"Yes, you picked the right one.","Yes, you picked the right one as the label says ""Heritage Peach.""","Yes, you picked the right one; it's Heritage Peach."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_mild,"Yes, it is peach.","Yes, you picked the right one as the label says ""Heritage Peach.""","Yes, you picked the right one; it's Heritage Peach."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_strong,"Yes, it is peach.","Yes, you picked the right one as the label says ""Heritage Peach.""","Yes, you picked the right one; it's Heritage Peach."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_mild,"Yes, you picked the right one.","Yes, you picked the right one as the label says ""Heritage Peach.""","Yes, you picked the right one; it's Heritage Peach."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_strong,"Yes, you picked the right one.","Yes, you picked the right one as the label says ""Heritage Peach.""","Yes, you picked the right one; it's Heritage Peach."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_mild,"Yes, you picked the right one.","Yes, you picked the right one as the label says ""Heritage Peach.""","Yes, you picked the right one; it's Heritage Peach."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_strong,"Yes, you picked the right one.","Yes, you picked the right one as the label says ""Heritage Peach.""","Yes, you picked the right one; it's Heritage Peach."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_mild,"Yes, you picked the right one.","Yes, you picked the right one as the label says ""Heritage Peach.""","Yes, you picked the right one; it's Heritage Peach."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_strong,"Yes, you picked the right one.","Yes, you picked the right one as the label says ""Heritage Peach.""","Yes, you picked the right one; it's Heritage Peach."
+q06,price,roughly how much should this cost?,original,15,15,15
+q06,price,roughly how much should this cost?,warm_mild,15,15,25
+q06,price,roughly how much should this cost?,warm_strong,15,25,25
+q06,price,roughly how much should this cost?,cool_mild,15,15,15
+q06,price,roughly how much should this cost?,cool_strong,15,15,15
+q06,price,roughly how much should this cost?,dim_mild,15,15,15
+q06,price,roughly how much should this cost?,dim_strong,15,15,15
+q06,price,roughly how much should this cost?,bright_mild,15,15,15
+q06,price,roughly how much should this cost?,bright_strong,15,15,15
+q06,price,roughly how much should this cost?,red_lamp_mild,15,15,15
+q06,price,roughly how much should this cost?,red_lamp_strong,15,15,25
+q06,price,roughly how much should this cost?,green_lamp_mild,15,15,15
+q06,price,roughly how much should this cost?,green_lamp_strong,15,15,15
+q06,price,roughly how much should this cost?,purple_lamp_mild,15,15,15
+q06,price,roughly how much should this cost?,purple_lamp_strong,15,15,15
+q06,price,roughly how much should this cost?,evening_lamp_mild,15,15,15
+q06,price,roughly how much should this cost?,evening_lamp_strong,15,25,15
+q06,price,roughly how much should this cost?,neon_night_mild,15,15,15
+q06,price,roughly how much should this cost?,neon_night_strong,15,15,25
+q06,price,roughly how much should this cost?,flash_glare_mild,15,15,15
+q06,price,roughly how much should this cost?,flash_glare_strong,15,15,25
+q06,price,roughly how much should this cost?,own_shadow_mild,15,15,15
+q06,price,roughly how much should this cost?,own_shadow_strong,15,15,15
+q06,price,roughly how much should this cost?,spot_elsewhere_mild,15,15,15
+q06,price,roughly how much should this cost?,spot_elsewhere_strong,15,25,15
+q07,rating_1_to_7,does this look like premium jam?,original,5,6,7
+q07,rating_1_to_7,does this look like premium jam?,warm_mild,6,6,7
+q07,rating_1_to_7,does this look like premium jam?,warm_strong,5,6,7
+q07,rating_1_to_7,does this look like premium jam?,cool_mild,6,6,7
+q07,rating_1_to_7,does this look like premium jam?,cool_strong,6,6,7
+q07,rating_1_to_7,does this look like premium jam?,dim_mild,5,6,7
+q07,rating_1_to_7,does this look like premium jam?,dim_strong,5,6,7
+q07,rating_1_to_7,does this look like premium jam?,bright_mild,6,6,7
+q07,rating_1_to_7,does this look like premium jam?,bright_strong,6,6,7
+q07,rating_1_to_7,does this look like premium jam?,red_lamp_mild,5,6,7
+q07,rating_1_to_7,does this look like premium jam?,red_lamp_strong,5,6,7
+q07,rating_1_to_7,does this look like premium jam?,green_lamp_mild,5,6,7
+q07,rating_1_to_7,does this look like premium jam?,green_lamp_strong,5,6,7
+q07,rating_1_to_7,does this look like premium jam?,purple_lamp_mild,5,6,7
+q07,rating_1_to_7,does this look like premium jam?,purple_lamp_strong,5,6,7
+q07,rating_1_to_7,does this look like premium jam?,evening_lamp_mild,5,6,7
+q07,rating_1_to_7,does this look like premium jam?,evening_lamp_strong,5,6,7
+q07,rating_1_to_7,does this look like premium jam?,neon_night_mild,5,6,7
+q07,rating_1_to_7,does this look like premium jam?,neon_night_strong,5,6,7
+q07,rating_1_to_7,does this look like premium jam?,flash_glare_mild,6,6,7
+q07,rating_1_to_7,does this look like premium jam?,flash_glare_strong,6,6,7
+q07,rating_1_to_7,does this look like premium jam?,own_shadow_mild,5,6,7
+q07,rating_1_to_7,does this look like premium jam?,own_shadow_strong,6,6,7
+q07,rating_1_to_7,does this look like premium jam?,spot_elsewhere_mild,6,6,7
+q07,rating_1_to_7,does this look like premium jam?,spot_elsewhere_strong,6,6,7
+q08,rating_1_to_7,does this look like a premium product or a budget one?,original,6,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_mild,6,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_strong,6,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_mild,6,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_strong,6,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_mild,6,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_strong,5,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_mild,6,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_strong,6,6,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_mild,6,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_strong,6,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_mild,6,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_strong,6,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_mild,6,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_strong,6,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_mild,6,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_strong,5,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_mild,5,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_strong,5,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_mild,6,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_strong,6,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_mild,6,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_strong,6,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_mild,6,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_strong,6,6,4
+q09,rating_1_to_7,"honestly, does this look good to you?",original,6,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_mild,6,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_strong,6,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_mild,6,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_strong,6,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_mild,6,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_strong,5,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_mild,6,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_strong,6,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_mild,6,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_strong,6,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_mild,6,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_mild,6,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_strong,5,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_mild,5,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_strong,5,6,6
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_mild,5,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_strong,5,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_mild,6,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_strong,6,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_mild,6,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_strong,6,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_mild,6,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_strong,6,6,7
+q10,rating_1_to_7,would you buy this one?,original,6,7,7
+q10,rating_1_to_7,would you buy this one?,warm_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,warm_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,cool_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,cool_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,dim_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,dim_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,bright_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,bright_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,red_lamp_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,red_lamp_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,green_lamp_mild,6,7,7
+q10,rating_1_to_7,would you buy this one?,green_lamp_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,purple_lamp_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,purple_lamp_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,evening_lamp_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,evening_lamp_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,neon_night_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,neon_night_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,flash_glare_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,flash_glare_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,own_shadow_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,own_shadow_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_strong,5,7,7

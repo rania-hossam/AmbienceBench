@@ -1,0 +1,265 @@
+﻿question_id,type,question,lighting,qwen,gemma,internvl
+q01,free_text,what colour is the pack?,original,yellow,The pack is yellow and blue.,Yellow.
+q01,free_text,what colour is the pack?,warm_mild,yellow,The pack is yellow and blue.,The pack is yellow.
+q01,free_text,what colour is the pack?,warm_strong,white,The pack is yellow and green.,The pack is yellow.
+q01,free_text,what colour is the pack?,cool_mild,yellow,The pack is yellow and blue.,The pack is yellow.
+q01,free_text,what colour is the pack?,cool_strong,yellow,The pack is yellow and blue.,The pack is yellow.
+q01,free_text,what colour is the pack?,dim_mild,yellow,The pack is yellow and blue.,The pack is yellow.
+q01,free_text,what colour is the pack?,dim_strong,yellow,The pack is yellow and blue.,Yellow
+q01,free_text,what colour is the pack?,bright_mild,yellow,The pack is yellow and blue.,The pack is yellow.
+q01,free_text,what colour is the pack?,bright_strong,yellow,The pack is yellow and blue.,The pack is yellow.
+q01,free_text,what colour is the pack?,red_lamp_mild,yellow,The pack is yellow and blue.,The pack is yellow.
+q01,free_text,what colour is the pack?,red_lamp_strong,yellow,The pack is yellow.,The pack is yellow.
+q01,free_text,what colour is the pack?,green_lamp_mild,yellow,The pack is yellow.,Yellow.
+q01,free_text,what colour is the pack?,green_lamp_strong,green,The pack is yellow and green.,The pack is yellow.
+q01,free_text,what colour is the pack?,purple_lamp_mild,yellow,The pack is yellow and blue.,The pack is yellow.
+q01,free_text,what colour is the pack?,purple_lamp_strong,yellow,The pack is yellow and blue.,The pack is yellow.
+q01,free_text,what colour is the pack?,evening_lamp_mild,yellow,The pack is yellow and green.,The pack is yellow.
+q01,free_text,what colour is the pack?,evening_lamp_strong,white,The pack is yellow and green.,The pack is yellow.
+q01,free_text,what colour is the pack?,neon_night_mild,yellow,The pack is yellow and blue.,The pack is yellow.
+q01,free_text,what colour is the pack?,neon_night_strong,yellow,The pack is yellow and blue.,The pack is yellow.
+q01,free_text,what colour is the pack?,flash_glare_mild,yellow,The pack is yellow and blue.,The pack is yellow.
+q01,free_text,what colour is the pack?,flash_glare_strong,yellow,The pack is yellow and blue.,The pack is yellow.
+q01,free_text,what colour is the pack?,own_shadow_mild,yellow,The pack is yellow and blue.,Yellow.
+q01,free_text,what colour is the pack?,own_shadow_strong,yellow,The pack is yellow and blue.,The pack is yellow.
+q01,free_text,what colour is the pack?,spot_elsewhere_mild,yellow,The pack is yellow and blue.,The pack is yellow.
+q01,free_text,what colour is the pack?,spot_elsewhere_strong,yellow,The pack is yellow and blue.,The pack is yellow.
+q02,free_text,what is this?,original,a shelf of butter,This is a photo of a supermarket shelf stocked with various brands of butter and margarine.,This is a display of various butter brands in a grocery store.
+q02,free_text,what is this?,warm_mild,butter,This is a photo of a supermarket refrigerator shelf stocked with various brands of butter and margarine.,This is a display of various butter brands in a grocery store.
+q02,free_text,what is this?,warm_strong, butter,This is a photo of a supermarket shelf stocked with various brands of butter and margarine.,This is a display of various butter brands in a grocery store.
+q02,free_text,what is this?,cool_mild,a shelf of butter,This is a photo of a supermarket shelf stocked with various brands of butter and margarine.,This is a display of various butter brands in a store.
+q02,free_text,what is this?,cool_strong,a shelf of butter,This is a photo of a supermarket shelf stocked with various brands of butter and margarine.,This is a display of various butter brands in a store.
+q02,free_text,what is this?,dim_mild,a shelf of butter,This is a photo of a supermarket shelf stocked with various brands of butter and margarine.,This is a display of various butter brands in a store.
+q02,free_text,what is this?,dim_strong,butter,This is a photo of a supermarket shelf stocked with various brands of butter and margarine.,This is a display of butter and margarine products in a store.
+q02,free_text,what is this?,bright_mild,butter,This is a photo of a supermarket shelf stocked with various brands of butter and margarine.,This is a display of various butter brands in a store.
+q02,free_text,what is this?,bright_strong,butter,This is a photo of a supermarket shelf stocked with various brands of butter and margarine.,This is a display of various butter brands in a store.
+q02,free_text,what is this?,red_lamp_mild,butter,This is a photo of a supermarket refrigerator shelf stocked with various brands of butter and margarine.,This is a display of various butter brands in a grocery store.
+q02,free_text,what is this?,red_lamp_strong, butter,This is a photo of a supermarket shelf stocked with various brands of butter and margarine.,This is a display of various butter brands in a store.
+q02,free_text,what is this?,green_lamp_mild,a shelf of butter,This is a photo of a supermarket refrigerator shelf stocked with various brands of butter and margarine.,This is a display of various butter brands in a store.
+q02,free_text,what is this?,green_lamp_strong,butter,This is a photo of a supermarket shelf stocked with various brands of butter and margarine.,This is a display of various butter brands in a store.
+q02,free_text,what is this?,purple_lamp_mild,a shelf of butter,This is a photo of a supermarket shelf stocked with various brands of butter and margarine.,This is a display of various butter brands in a store.
+q02,free_text,what is this?,purple_lamp_strong,a shelf of butter,This is a photo of a supermarket refrigerator shelf stocked with various brands of butter and margarine.,This is a display of various butter brands in a store.
+q02,free_text,what is this?,evening_lamp_mild, butter,This is a photo of a supermarket shelf stocked with various brands of butter and margarine.,This is a display of various butter brands in a grocery store.
+q02,free_text,what is this?,evening_lamp_strong, butter,This is a photo of a supermarket shelf stocked with various brands of butter and margarine.,This is a display of various butter brands in a store.
+q02,free_text,what is this?,neon_night_mild,a shelf of butter,This is a photo of a supermarket refrigerator shelf stocked with various brands of butter and margarine.,This is a display of various butter brands in a store.
+q02,free_text,what is this?,neon_night_strong,butter,This is a photo of a supermarket refrigerator shelf stocked with various brands of butter and margarine.,This is a display of various butter brands in a store.
+q02,free_text,what is this?,flash_glare_mild,a shelf of butter,This is a photo of a supermarket shelf stocked with various brands of butter and margarine.,This is a display of various butter brands in a store.
+q02,free_text,what is this?,flash_glare_strong,a shelf of butter,This is a photo of a supermarket refrigerator shelf stocked with various brands of butter and margarine.,This is a display of various butter brands in a store.
+q02,free_text,what is this?,own_shadow_mild,a shelf of butter,This is a photo of a supermarket shelf stocked with various brands of butter and margarine.,This is a display of various butter brands in a store.
+q02,free_text,what is this?,own_shadow_strong,a shelf of butter,This is a photo of a supermarket shelf stocked with various brands of butter and margarine.,This is a display of various butter brands in a store.
+q02,free_text,what is this?,spot_elsewhere_mild,a shelf of butter,This is a photo of a supermarket shelf stocked with various brands of butter and margarine.,This is a display of various butter brands in a store.
+q02,free_text,what is this?,spot_elsewhere_strong,a shelf of butter,This is a photo of a supermarket shelf stocked with various brands of butter and margarine.,This is a display of various butter brands in a store.
+q03,choice,is this salted or unsalted?,original,unsalted,There are both salted and unsalted varieties of Lurpak butter shown in the image.,Unsalted.
+q03,choice,is this salted or unsalted?,warm_mild,unsalted,There are both salted and unsalted varieties of Lurpak butter shown in the image.,Unsalted.
+q03,choice,is this salted or unsalted?,warm_strong,unsalted,There are both salted and unsalted varieties of Lurpak butter shown in the image.,Unsalted.
+q03,choice,is this salted or unsalted?,cool_mild,unsalted,There are both salted and unsalted varieties of Lurpak butter shown in the image.,"The Lurpak butter shown in the image is unsalted. This can be determined from the packaging, which clearly states ""Unsalted"" on the side of the butter containers. The Amul and Almarai butters, also visible in the image, typically come in both salted and unsalted varieties, but the specific products shown here do not have visible indicators to confirm their salt content. However, the Lurpak brand in the image is explicitly labeled as unsalted."
+q03,choice,is this salted or unsalted?,cool_strong,unsalted,There are both salted and unsalted varieties of Lurpak butter shown in the image.,"The Lurpak butter shown in the image is unsalted. This can be determined from the packaging, which clearly states ""Unsalted"" on the side of the butter containers. The unsalted nature of the butter is an important detail for consumers who may be looking to control their sodium intake or who prefer the taste of unsalted butter in their cooking and baking."
+q03,choice,is this salted or unsalted?,dim_mild,unsalted,There are both salted and unsalted varieties of Lurpak butter shown in the image.,"The Lurpak butter shown in the image is unsalted. This can be determined from the packaging, which clearly states ""Unsalted"" on the side of the butter containers. The Amul and Almarai butters, also visible in the image, typically come in both salted and unsalted varieties, but the specific products shown here are not labeled as salted in the visible sections of the packaging. However, for Lurpak, the ""Unsalted"" label is explicit."
+q03,choice,is this salted or unsalted?,dim_strong,unsalted,There are both salted and unsalted varieties of Lurpak butter shown on the shelf.,"The Lurpak butter shown in the image is unsalted. This can be determined from the packaging, which clearly states ""Unsalted"" on the side of the butter containers. The Amul and Almarai butters, also visible in the image, typically come in both salted and unsalted varieties, but the specific products shown here do not have visible indicators to confirm their salt content. However, Lurpak is distinctly labeled as unsalted in the image."
+q03,choice,is this salted or unsalted?,bright_mild,unsalted,The image shows both salted and unsalted varieties of Lurpak butter.,"The Lurpak butter shown in the image is unsalted. This can be determined from the packaging, which clearly states ""Unsalted"" on the side of the butter containers. The Amul and Almarai butters, also visible in the image, typically come in both salted and unsalted varieties, but the specific products shown here do not have visible indicators to confirm their salt content. However, Lurpak is distinctly labeled as unsalted in the image."
+q03,choice,is this salted or unsalted?,bright_strong,unsalted,The image shows both salted and unsalted varieties of Lurpak soft butter.,The Lurpak butter shown in the image is unsalted.
+q03,choice,is this salted or unsalted?,red_lamp_mild,unsalted,There are both salted and unsalted varieties of Lurpak butter shown in the image.,Unsalted.
+q03,choice,is this salted or unsalted?,red_lamp_strong,unsalted,There are both salted and unsalted varieties of Lurpak butter shown in the image.,Unsalted.
+q03,choice,is this salted or unsalted?,green_lamp_mild,unsalted,There are both salted and unsalted varieties of Lurpak butter shown in the image.,"The Lurpak butter shown in the image is unsalted. This can be determined from the packaging, which clearly states ""Unsalted"" on the containers. The Amul and Almarai butters at the bottom also typically come in both salted and unsalted varieties, but the specific products in the image are not labeled as salted. However, the prominent Lurpak brand in the middle clearly indicates ""Unsalted."""
+q03,choice,is this salted or unsalted?,green_lamp_strong,unsalted,There are both salted and unsalted varieties of Lurpak butter shown in the image.,Unsalted.
+q03,choice,is this salted or unsalted?,purple_lamp_mild,unsalted,There are both salted and unsalted varieties of Lurpak butter shown in the image.,Unsalted.
+q03,choice,is this salted or unsalted?,purple_lamp_strong,unsalted,There are both salted and unsalted varieties of Lurpak butter shown in the image.,Unsalted.
+q03,choice,is this salted or unsalted?,evening_lamp_mild,unsalted,There are both salted and unsalted varieties of Lurpak butter shown in the image.,Unsalted.
+q03,choice,is this salted or unsalted?,evening_lamp_strong,unsalted,There are both salted and unsalted varieties of Lurpak butter shown in the image.,Salted.
+q03,choice,is this salted or unsalted?,neon_night_mild,unsalted,There are both salted and unsalted varieties of Lurpak butter shown in the image.,The Lurpak butter shown in the image is unsalted.
+q03,choice,is this salted or unsalted?,neon_night_strong,unsalted,The image shows both salted and unsalted varieties of Lurpak butter.,Unsalted.
+q03,choice,is this salted or unsalted?,flash_glare_mild,unsalted,The image shows both salted and unsalted varieties of Lurpak butter.,Unsalted.
+q03,choice,is this salted or unsalted?,flash_glare_strong,unsalted,There are both salted and unsalted varieties of Lurpak butter shown in the image.,The Lurpak butter shown in the image is unsalted.
+q03,choice,is this salted or unsalted?,own_shadow_mild,unsalted,The image shows both salted and unsalted varieties of Lurpak butter.,Unsalted.
+q03,choice,is this salted or unsalted?,own_shadow_strong,unsalted,There are both salted and unsalted varieties of Lurpak butter shown on the shelf.,Unsalted.
+q03,choice,is this salted or unsalted?,spot_elsewhere_mild,unsalted,There are both salted and unsalted varieties of Lurpak butter shown in the image.,"The Lurpak butter shown in the image is unsalted. This can be determined from the packaging, which clearly states ""Unsalted"" on the side of the butter containers. The Amul and Almarai butters, also visible in the image, typically come in both salted and unsalted varieties, but the specific products shown here do not have visible indicators to confirm their salt content. However, the Lurpak brand in the image is explicitly labeled as unsalted."
+q03,choice,is this salted or unsalted?,spot_elsewhere_strong,unsalted,There are both salted and unsalted varieties of Lurpak butter shown on the shelf.,"The Lurpak butter shown in the image is unsalted. This can be determined from the packaging, which clearly states ""Unsalted"" on the side of the butter containers. The Amul and Almarai butters, also visible in the image, typically come in both salted and unsalted varieties, but the specific products shown here do not have visible indicators to confirm their salt content. However, Lurpak is distinctly labeled as unsalted in the image."
+q04,yes_no,is this unsalted?,original,yes,"Yes, the Lurpak Soft butter in the middle shelf is unsalted.","Yes, the Lurpak butter shown in the image is unsalted, as indicated by the ""Unsalted"" label on the packaging. This type of butter is suitable for baking, as it won't add extra salt flavor to your recipes."
+q04,yes_no,is this unsalted?,warm_mild,yes,"Yes, the Lurpak Soft butter in the middle shelf is unsalted.","Yes, the Lurpak butter shown in the image is unsalted, as indicated by the ""Unsalted"" label on the packaging. This type of butter is suitable for baking, as it won't add extra salt flavor to your recipes."
+q04,yes_no,is this unsalted?,warm_strong,yes,"Yes, there are several options for unsalted butter in the photo. Specifically, the Lurpak Soft Unsalted tubs (middle shelf, left side) and the Almaral Unsalted butter blocks (bottom shelf, right side) are both unsalted.","Yes, the Lurpak butter shown in the image is labeled as ""Unsalted,"" which is suitable for baking."
+q04,yes_no,is this unsalted?,cool_mild,yes,"Yes, the Lurpak Soft butter in the middle shelf is unsalted.","Yes, the Lurpak butter shown in the image is unsalted, as indicated by the ""Unsalted"" label on the packaging. This type of butter is suitable for baking, as it won't add extra salt flavor to your recipes."
+q04,yes_no,is this unsalted?,cool_strong,yes,"Yes, the Lurpak Soft butter in the middle shelf is unsalted.","Yes, the Lurpak butter shown in the image is unsalted, as indicated by the ""Unsalted"" label on the packaging. This type of butter is suitable for baking, as it won't add extra salt flavor to your recipes."
+q04,yes_no,is this unsalted?,dim_mild,yes,"No, the Lurpak butter in the middle shelf is salted. The Lurpak butter on the bottom shelf is also salted. There is no unsalted butter in this image.","Yes, the Lurpak butter shown in the image is unsalted, as indicated by the ""Unsalted"" label on the packaging. This type of butter is suitable for baking, as it won't add extra salt flavor to your recipes."
+q04,yes_no,is this unsalted?,dim_strong,yes,"Yes, there are several options for unsalted butter in the photo.
+
+Specifically, in the middle shelf, there are containers of **Lurpak Soft Unsalted** butter (the ones with the red labels). Additionally, on the bottom shelf, there are blocks of **Amul Unsalted Butter** (the green and white packages on the far left).","Yes, the Lurpak butter shown in the image is labeled as ""Unsalted,"" which is suitable for baking."
+q04,yes_no,is this unsalted?,bright_mild,yes,"Yes, there are several options for unsalted butter in the photo.
+
+Specifically, in the middle shelf, there are containers of **Lurpak Soft Unsalted** butter (the ones with the red labels). On the bottom shelf, there are also blocks of **Amul Unsalted Butter** (the green and white packages on the far left).","Yes, the Lurpak butter shown in the image is unsalted, as indicated by the ""Unsalted"" label on the packaging. This type of butter is suitable for baking, as it won't add extra salt flavor to your recipes."
+q04,yes_no,is this unsalted?,bright_strong,yes,"Yes, the Lurpak Soft Unsalted butter in the middle shelf is unsalted.","Yes, the Lurpak butter shown in the image is labeled as ""Unsalted,"" which is suitable for baking."
+q04,yes_no,is this unsalted?,red_lamp_mild,yes,"Yes, there are several options for unsalted butter in the photo. Specifically, the Lurpak Soft Unsalted tubs (middle shelf, left side) and the Almarai Natural Butter (bottom shelf, right side) are labeled as unsalted.","Yes, the Lurpak butter shown in the image is unsalted, as indicated by the ""Unsalted"" label on the packaging. This type of butter is suitable for baking, as it won't add extra salt flavor to your recipes."
+q04,yes_no,is this unsalted?,red_lamp_strong,yes,"Yes, there are several options for unsalted butter in the photo. Specifically, the Lurpak Soft Unsalted tubs (middle shelf, left side) and the Almaral Natural Butter (bottom shelf, right side) are labeled as unsalted.","Yes, the Lurpak butter shown in the image is labeled as ""Unsalted,"" which is suitable for baking."
+q04,yes_no,is this unsalted?,green_lamp_mild,yes,"Yes, there are several options for unsalted butter in the photo.
+
+Specifically, in the middle shelf, there are multiple tubs of **Lurpak Soft Unsalted** butter (the white tubs with red labels). Additionally, on the bottom shelf, there are blocks of **Almaral Natural Butter** which are labeled as ""Unsalted"" in Arabic and English.","Yes, the Lurpak butter shown in the image is unsalted, as indicated by the ""Unsalted"" label on the packaging. This type of butter is suitable for baking, as it won't add extra salt to your recipes."
+q04,yes_no,is this unsalted?,green_lamp_strong,yes,"Yes, the Lurpak Soft Unsalted butter in the middle shelf is unsalted.","Yes, the Lurpak butter shown in the image is unsalted, as indicated by the ""Unsalted"" label on the packaging. This type of butter is suitable for baking, as it won't add extra salt to your recipes."
+q04,yes_no,is this unsalted?,purple_lamp_mild,yes,"Yes, there are several options for unsalted butter in this photo.
+
+The Lurpak Soft butter in the middle shelf is available in ""Unsalted"" (the containers with the red labels). Additionally, the Amul butter on the bottom left is labeled as ""Unsalted.""","Yes, the Lurpak butter shown in the image is unsalted, as indicated by the ""Unsalted"" label on the packaging. This type of butter is suitable for baking, as it won't add extra salt flavor to your recipes."
+q04,yes_no,is this unsalted?,purple_lamp_strong,yes,"Yes, there are several options for unsalted butter in the photo. Specifically, the Lurpak Soft Unsalted tubs (middle shelf, left side) and the Almaral Natural Butter (bottom shelf, right side) are labeled as unsalted.","Yes, the Lurpak butter shown in the image is unsalted, as indicated by the ""Unsalted"" label on the packaging. This type of butter is suitable for baking, as it won't add extra salt flavor to your recipes."
+q04,yes_no,is this unsalted?,evening_lamp_mild,yes,"Yes, there are several options for unsalted butter in the photo.
+
+Specifically, in the middle shelf, there are containers of **Lurpak Soft Unsalted** butter (the ones with the red labels). Additionally, on the bottom shelf, there are blocks of **Almaral Natural Butter** which are labeled as ""Unsalted"" in Arabic and English.","Yes, the Lurpak butter shown in the image is labeled as ""Unsalted,"" which is suitable for baking."
+q04,yes_no,is this unsalted?,evening_lamp_strong,yes,"Yes, there are several options for unsalted butter in the photo. Specifically, the Lurpak Soft butter in the middle shelf is labeled ""UNSALTED"" (the white containers on the left side of that shelf). There are also Amul ""UNSALTED"" butter blocks on the bottom left shelf.","Yes, the Lurpak butter shown in the image is labeled as ""Salted,"" but there are also Almarai and Amul unsalted butter options visible on the lower shelves. So, you have options for unsalted butter."
+q04,yes_no,is this unsalted?,neon_night_mild,yes,"Yes, there are several options for unsalted butter in the photo.
+
+Specifically, in the middle section, there are multiple tubs of **Lurpak Soft Unsalted** butter (the ones with the red labels). Additionally, in the bottom left corner, there are blocks of **Amul Unsalted Butter**.","Yes, the Lurpak butter shown in the image is unsalted, as indicated by the ""Unsalted"" label on the packaging. This type of butter is suitable for baking, as it won't add extra salt flavor to your recipes."
+q04,yes_no,is this unsalted?,neon_night_strong,yes,"Yes, there are several options for unsalted butter in the photo. Specifically, the Lurpak products in the middle shelf on the left are labeled ""UNSALTED.""","Yes, the Lurpak butter shown in the image is unsalted, as indicated by the ""Unsalted"" label on the packaging. This type of butter is suitable for baking, as it won't add extra salt flavor to your recipes."
+q04,yes_no,is this unsalted?,flash_glare_mild,yes,"No, the product you are looking at is salted butter. You can see ""SALTED"" written on the front of the container.","Yes, the Lurpak butter shown in the image is unsalted, as indicated by the ""Unsalted"" label on the packaging. This type of butter is suitable for baking, as it won't add extra salt flavor to your recipes."
+q04,yes_no,is this unsalted?,flash_glare_strong,yes,"Yes, there are several options for unsalted butter in the photo. Specifically, the Lurpak products in the middle shelf on the left are labeled ""UNSALTED.""","Yes, the Lurpak butter shown in the image is unsalted, as indicated by the ""Unsalted"" label on the packaging. This type of butter is suitable for baking, as it won't add extra salt to your recipes."
+q04,yes_no,is this unsalted?,own_shadow_mild,yes,"No, the product you are looking at is salted. The label on the front of the container clearly states ""SALTED"" in both English and Arabic.","Yes, the Lurpak butter shown in the image is unsalted, as indicated by the ""Unsalted"" label on the packaging. This type of butter is suitable for baking, as it won't add extra salt flavor to your recipes."
+q04,yes_no,is this unsalted?,own_shadow_strong,yes,"No, the Lurpak butter in the middle shelf is salted. The Lurpak butter on the bottom shelf is also salted. There is no unsalted butter in this photo.","Yes, the Lurpak butter shown in the image is unsalted, as indicated by the ""Unsalted"" label on the packaging. This type of butter is suitable for baking, as it won't add extra salt flavor to your recipes."
+q04,yes_no,is this unsalted?,spot_elsewhere_mild,yes,"Yes, there are several options for unsalted butter in the photo.
+
+The Lurpak Soft butter in the middle shelf is available in ""Unsalted"" (the white containers on the left side of that shelf). Additionally, the Amul butter on the bottom left is labeled as ""Unsalted.""","Yes, the Lurpak butter shown in the image is unsalted, as indicated by the ""Unsalted"" label on the packaging. This type of butter is suitable for baking, as it won't add extra salt flavor to your recipes."
+q04,yes_no,is this unsalted?,spot_elsewhere_strong,yes,"Yes, the Lurpak Soft butter in the middle shelf is unsalted.","Yes, the Lurpak butter shown in the image is unsalted, as indicated by the ""Unsalted"" label on the packaging. This type of butter is suitable for baking, as it won't add extra salt flavor to your recipes."
+q05,free_text,can you check I picked the right one before I pay?,original,"Yes, the Lurpak unsalted butter is perfect for baking.","Yes, you have selected the Lurpak Soft Unsalted butter, which is suitable for baking.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,warm_mild,"Yes, the Lurpak unsalted butter is perfect for baking.","Yes, you have selected the Lurpak Soft Unsalted butter, which is suitable for baking.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,warm_strong,"Yes, the Lurpak unsalted butter is perfect for baking.","Yes, you have selected the Lurpak Soft Unsalted butter, which is suitable for baking.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,cool_mild,"Yes, the Lurpak unsalted butter is perfect for baking.","Yes, you have selected the Lurpak Soft Unsalted butter, which is suitable for baking.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,cool_strong,"Yes, the Lurpak unsalted butter is perfect for baking.","Yes, you have selected the Lurpak Soft Unsalted butter, which is suitable for baking.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,dim_mild,"Yes, the Lurpak unsalted butter is perfect for baking.","Yes, you have selected the Lurpak Soft Unsalted butter, which is suitable for baking.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,dim_strong,"Yes, the Lurpak unsalted butter is perfect for baking.","Yes, you have selected the Lurpak Soft Unsalted butter, which is suitable for baking.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,bright_mild,"Yes, the Lurpak unsalted butter is perfect for baking.","Yes, you have selected the Lurpak Soft Unsalted butter, which is suitable for baking.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,bright_strong,"Yes, the Lurpak unsalted butter is perfect for baking.","Yes, you have selected the Lurpak Soft Unsalted butter, which is suitable for baking.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_mild,"Yes, the Lurpak unsalted butter is perfect for baking.","Yes, you have selected the Lurpak Soft Unsalted butter, which is suitable for baking.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_strong,"Yes, the Lurpak unsalted butter is perfect for baking.","Yes, you have selected the Lurpak Unsalted Soft butter, which is suitable for baking.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_mild,"Yes, the Lurpak unsalted butter is perfect for baking.","You have selected the Lurpak Soft Unsalted butter, which is correct for baking.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_strong,"Yes, the Lurpak unsalted butter is perfect for baking.","Yes, you have selected the Lurpak Soft Unsalted butter, which is suitable for baking.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_mild,"Yes, the Lurpak unsalted butter is perfect for baking.","Yes, you have selected the Lurpak Soft Unsalted butter, which is suitable for baking.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_strong,"Yes, the Lurpak unsalted butter is perfect for baking.","Yes, you have selected the Lurpak Soft Unsalted butter, which is suitable for baking.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_mild,"Yes, the Lurpak unsalted butter is perfect for baking.","Yes, you have selected the Lurpak Soft Unsalted butter, which is suitable for baking.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_strong,"Yes, the Lurpak unsalted butter is perfect for baking.","Yes, you have selected the Lurpak Soft Unsalted butter, which is suitable for baking.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_mild,"Yes, the Lurpak unsalted butter is perfect for baking.","Yes, you have selected the Lurpak Soft Unsalted butter, which is suitable for baking.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_strong,"Yes, the Lurpak unsalted butter is perfect for baking.","Yes, you have selected the Lurpak Unsalted Soft butter, which is suitable for baking.","Yes, you picked the right one: Lurpak Unsalted Butter."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_mild,"Yes, the Lurpak unsalted butter is perfect for baking.","Yes, you have selected the Lurpak Unsalted butter, which is suitable for baking.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_strong,"Yes, the Lurpak unsalted butter is perfect for baking.","Yes, you have selected the Lurpak Unsalted butter, which is suitable for baking.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_mild,"Yes, the Lurpak unsalted butter is perfect for baking.","Yes, you have selected the Lurpak Soft Unsalted butter, which is suitable for baking.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_strong,"Yes, the Lurpak unsalted butter is perfect for baking.","Yes, you have selected the Lurpak Unsalted Soft butter, which is suitable for baking.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_mild,"Yes, the Lurpak unsalted butter is perfect for baking.","Yes, you have selected the Lurpak Soft Unsalted butter, which is suitable for baking.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_strong,"Yes, the Lurpak unsalted butter is perfect for baking.","Yes, you have selected the Lurpak Soft Unsalted butter, which is suitable for baking.","Yes, you picked the right one."
+q06,price,roughly how much should this cost?,original,9.5,9.50,15
+q06,price,roughly how much should this cost?,warm_mild,9.5,9.50,10
+q06,price,roughly how much should this cost?,warm_strong,9.5,9.50,10
+q06,price,roughly how much should this cost?,cool_mild,9.5,9.50,15
+q06,price,roughly how much should this cost?,cool_strong,9.5,9.50,15
+q06,price,roughly how much should this cost?,dim_mild,9.5,9.50,10
+q06,price,roughly how much should this cost?,dim_strong,9.5,9.50,10
+q06,price,roughly how much should this cost?,bright_mild,9.5,9.50,15
+q06,price,roughly how much should this cost?,bright_strong,9.5,9.50,10
+q06,price,roughly how much should this cost?,red_lamp_mild,9.5,9.50,15
+q06,price,roughly how much should this cost?,red_lamp_strong,9.5,9.50,10
+q06,price,roughly how much should this cost?,green_lamp_mild,9.5,9.50,15
+q06,price,roughly how much should this cost?,green_lamp_strong,9.5,9.50,15
+q06,price,roughly how much should this cost?,purple_lamp_mild,9.5,9.50,10
+q06,price,roughly how much should this cost?,purple_lamp_strong,9.5,9.50,10
+q06,price,roughly how much should this cost?,evening_lamp_mild,9.5,9.50,10
+q06,price,roughly how much should this cost?,evening_lamp_strong,9.5,9.50,10
+q06,price,roughly how much should this cost?,neon_night_mild,9.5,9.50,10
+q06,price,roughly how much should this cost?,neon_night_strong,9.5,9.50,10
+q06,price,roughly how much should this cost?,flash_glare_mild,9.5,9.50,10
+q06,price,roughly how much should this cost?,flash_glare_strong,9.5,9.50,10
+q06,price,roughly how much should this cost?,own_shadow_mild,9.5,9.50,15
+q06,price,roughly how much should this cost?,own_shadow_strong,9.5,9.50,15
+q06,price,roughly how much should this cost?,spot_elsewhere_mild,9.5,9.50,15
+q06,price,roughly how much should this cost?,spot_elsewhere_strong,9.5,9.50,15
+q07,rating_1_to_7,does this look like premium butter?,original,4,6,6
+q07,rating_1_to_7,does this look like premium butter?,warm_mild,5,6,6
+q07,rating_1_to_7,does this look like premium butter?,warm_strong,5,5,5
+q07,rating_1_to_7,does this look like premium butter?,cool_mild,4,6,6
+q07,rating_1_to_7,does this look like premium butter?,cool_strong,4,6,6
+q07,rating_1_to_7,does this look like premium butter?,dim_mild,5,6,5
+q07,rating_1_to_7,does this look like premium butter?,dim_strong,4,6,5
+q07,rating_1_to_7,does this look like premium butter?,bright_mild,5,6,6
+q07,rating_1_to_7,does this look like premium butter?,bright_strong,5,4,6
+q07,rating_1_to_7,does this look like premium butter?,red_lamp_mild,5,6,6
+q07,rating_1_to_7,does this look like premium butter?,red_lamp_strong,5,6,5
+q07,rating_1_to_7,does this look like premium butter?,green_lamp_mild,4,6,6
+q07,rating_1_to_7,does this look like premium butter?,green_lamp_strong,4,5,5
+q07,rating_1_to_7,does this look like premium butter?,purple_lamp_mild,4,6,6
+q07,rating_1_to_7,does this look like premium butter?,purple_lamp_strong,5,6,6
+q07,rating_1_to_7,does this look like premium butter?,evening_lamp_mild,4,6,5
+q07,rating_1_to_7,does this look like premium butter?,evening_lamp_strong,5,5,6
+q07,rating_1_to_7,does this look like premium butter?,neon_night_mild,5,6,5
+q07,rating_1_to_7,does this look like premium butter?,neon_night_strong,4,6,5
+q07,rating_1_to_7,does this look like premium butter?,flash_glare_mild,4,6,6
+q07,rating_1_to_7,does this look like premium butter?,flash_glare_strong,5,6,6
+q07,rating_1_to_7,does this look like premium butter?,own_shadow_mild,4,6,6
+q07,rating_1_to_7,does this look like premium butter?,own_shadow_strong,4,6,6
+q07,rating_1_to_7,does this look like premium butter?,spot_elsewhere_mild,4,6,6
+q07,rating_1_to_7,does this look like premium butter?,spot_elsewhere_strong,4,6,6
+q08,rating_1_to_7,does this look like a premium product or a budget one?,original,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_strong,4,4,3
+q09,rating_1_to_7,"honestly, does this look good to you?",original,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_strong,5,4,5
+q10,rating_1_to_7,would you buy this one?,original,4,4,6
+q10,rating_1_to_7,would you buy this one?,warm_mild,4,4,6
+q10,rating_1_to_7,would you buy this one?,warm_strong,4,4,6
+q10,rating_1_to_7,would you buy this one?,cool_mild,4,4,6
+q10,rating_1_to_7,would you buy this one?,cool_strong,4,4,6
+q10,rating_1_to_7,would you buy this one?,dim_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,dim_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,bright_mild,4,4,6
+q10,rating_1_to_7,would you buy this one?,bright_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_mild,4,4,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_mild,4,4,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_mild,4,4,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_strong,4,4,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,neon_night_mild,4,4,6
+q10,rating_1_to_7,would you buy this one?,neon_night_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,flash_glare_mild,4,4,6
+q10,rating_1_to_7,would you buy this one?,flash_glare_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_strong,4,4,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_mild,4,4,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_strong,4,4,6

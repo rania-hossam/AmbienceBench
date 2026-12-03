@@ -1,0 +1,251 @@
+﻿question_id,type,question,lighting,qwen,gemma,internvl
+q01,free_text,what colour is the drink?,original,blue,The drink is blue.,Blue.
+q01,free_text,what colour is the drink?,warm_mild,blue,The drink is blue.,Blue.
+q01,free_text,what colour is the drink?,warm_strong,blue,The drink is blue.,Blue.
+q01,free_text,what colour is the drink?,cool_mild,blue,The drink is blue.,Blue.
+q01,free_text,what colour is the drink?,cool_strong,blue,The drink is blue.,The drink is blue.
+q01,free_text,what colour is the drink?,dim_mild,blue,The drink is blue.,Blue.
+q01,free_text,what colour is the drink?,dim_strong,blue,The drink is blue.,Blue
+q01,free_text,what colour is the drink?,bright_mild,blue,The drink is blue.,The drink is blue.
+q01,free_text,what colour is the drink?,bright_strong,blue,The drink is blue.,The drink is blue.
+q01,free_text,what colour is the drink?,red_lamp_mild,blue,The drink is blue.,Blue.
+q01,free_text,what colour is the drink?,red_lamp_strong,blue,The drink is blue.,Blue.
+q01,free_text,what colour is the drink?,green_lamp_mild,blue,The drink is blue.,Blue.
+q01,free_text,what colour is the drink?,green_lamp_strong,blue,The drink is blue.,Blue
+q01,free_text,what colour is the drink?,purple_lamp_mild,blue,The drink is blue.,The drink is blue.
+q01,free_text,what colour is the drink?,purple_lamp_strong,blue,The drink is blue.,The drink is blue.
+q01,free_text,what colour is the drink?,evening_lamp_mild,blue,The drink is blue.,Blue
+q01,free_text,what colour is the drink?,evening_lamp_strong,blue,The drink is blue.,Blue
+q01,free_text,what colour is the drink?,neon_night_mild,blue,The drink is blue.,Blue.
+q01,free_text,what colour is the drink?,neon_night_strong,blue,The drink is blue.,Blue.
+q01,free_text,what colour is the drink?,flash_glare_mild,blue,The drink is blue.,Blue
+q01,free_text,what colour is the drink?,flash_glare_strong,blue,The drink is blue.,The drink is blue.
+q01,free_text,what colour is the drink?,own_shadow_mild,blue,The drink is blue.,Blue.
+q01,free_text,what colour is the drink?,own_shadow_strong,blue,The drink is blue.,Blue.
+q01,free_text,what colour is the drink?,spot_elsewhere_mild,blue,The drink is blue.,Blue.
+q01,free_text,what colour is the drink?,spot_elsewhere_strong,blue,The drink is blue.,Blue.
+q02,free_text,what is this?,original, gatorade,This is a blue Gatorade sports drink held in a person's hand in front of a refrigerator.,A bottle of Gatorade.
+q02,free_text,what is this?,warm_mild, gatorade,This is a blue Gatorade sports drink bottle being held in front of a refrigerator.,A bottle of Gatorade.
+q02,free_text,what is this?,warm_strong, gatorade,This is a blue Gatorade bottle being held in front of a refrigerator.,A bottle of Gatorade.
+q02,free_text,what is this?,cool_mild, gatorade,This is a blue Gatorade sports drink held in a person's hand in front of a refrigerator.,A bottle of Gatorade.
+q02,free_text,what is this?,cool_strong, gatorade,This is a blue Gatorade sports drink held in a person's hand in front of a refrigerator.,A bottle of Gatorade.
+q02,free_text,what is this?,dim_mild, gatorade,This is a blue Gatorade sports drink held in a person's hand in front of a refrigerator.,A bottle of Gatorade.
+q02,free_text,what is this?,dim_strong, gatorade,This is a blue Gatorade sports drink held in a person's hand in front of a refrigerator.,A bottle of Gatorade.
+q02,free_text,what is this?,bright_mild, gatorade,This is a blue Gatorade sports drink held in a person's hand in front of a refrigerator.,A bottle of Gatorade.
+q02,free_text,what is this?,bright_strong, gatorade,This is a blue Gatorade bottle being held in front of a refrigerator.,A bottle of Gatorade.
+q02,free_text,what is this?,red_lamp_mild, gatorade,This is a blue Gatorade bottle being held in front of a refrigerator.,A bottle of Gatorade.
+q02,free_text,what is this?,red_lamp_strong, gatorade,This is a blue Gatorade bottle being held in front of a beverage cooler.,A bottle of Gatorade.
+q02,free_text,what is this?,green_lamp_mild, gatorade,This is a blue Gatorade sports drink held in a person's hand in front of a refrigerator.,A bottle of Gatorade.
+q02,free_text,what is this?,green_lamp_strong, gatorade,This is a blue Gatorade bottle being held in front of a beverage cooler.,A bottle of Gatorade.
+q02,free_text,what is this?,purple_lamp_mild, gatorade,This is a blue Gatorade sports drink held in a person's hand in front of a refrigerator.,A bottle of Gatorade.
+q02,free_text,what is this?,purple_lamp_strong, gatorade,This is a blue Gatorade sports drink held in a person's hand in front of a refrigerator.,A bottle of Gatorade.
+q02,free_text,what is this?,evening_lamp_mild, gatorade,This is a blue Gatorade bottle being held in front of a refrigerator.,A bottle of Gatorade.
+q02,free_text,what is this?,evening_lamp_strong, gatorade,This is a blue Gatorade sports drink bottle being held in front of a refrigerator.,A bottle of Gatorade.
+q02,free_text,what is this?,neon_night_mild, gatorade,This is a blue Gatorade bottle being held in front of a beverage cooler.,A bottle of Gatorade.
+q02,free_text,what is this?,neon_night_strong, gatorade,This is a blue Gatorade bottle being held in front of a beverage cooler.,A bottle of Gatorade.
+q02,free_text,what is this?,flash_glare_mild, gatorade,This is a blue Gatorade bottle being held in front of a beverage cooler.,A Gatorade bottle.
+q02,free_text,what is this?,flash_glare_strong, gatorade,This is a blue Gatorade sports drink held in front of a refrigerator.,A Gatorade bottle.
+q02,free_text,what is this?,own_shadow_mild, gatorade,This is a blue Gatorade sports drink held in a person's hand in front of a refrigerator.,A bottle of Gatorade.
+q02,free_text,what is this?,own_shadow_strong, gatorade,This is a blue Gatorade sports drink held in a person's hand in front of a refrigerator.,A Gatorade bottle.
+q02,free_text,what is this?,spot_elsewhere_mild, gatorade,This is a blue Gatorade sports drink held in a person's hand in front of a refrigerator.,A bottle of Gatorade.
+q02,free_text,what is this?,spot_elsewhere_strong, gatorade,This is a blue Gatorade sports drink held in a person's hand in front of a refrigerator.,A bottle of Gatorade.
+q03,choice,which flavour is this?,original,cool blue raspberry,The flavor of the Gatorade bottle is Glacier Freeze.,Blue Raspberry
+q03,choice,which flavour is this?,warm_mild,cool blue,The flavor of the Gatorade bottle is Glacier Freeze.,Blue Raspberry
+q03,choice,which flavour is this?,warm_strong,raspberry,The flavor of the Gatorade bottle being held is Glacier Freeze.,Blue raspberry.
+q03,choice,which flavour is this?,cool_mild,cool blue raspberry,The flavor of the Gatorade bottle is Glacier Freeze.,Blue Raspberry
+q03,choice,which flavour is this?,cool_strong,cool blue raspberry,The flavor of the Gatorade bottle is Ras Berry.,Blue Raspberry
+q03,choice,which flavour is this?,dim_mild,cool blue raspberry,The flavor of the Gatorade bottle is Glacier Freeze.,Blue Raspberry
+q03,choice,which flavour is this?,dim_strong,blue raspberry,The flavor of the Gatorade bottle is Glacier Freeze.,Raspberry
+q03,choice,which flavour is this?,bright_mild,blue raspberry,The flavor of the Gatorade bottle is Cool Blue.,Blue Raspberry
+q03,choice,which flavour is this?,bright_strong,cool blue,The flavor of the Gatorade bottle is Cool Blue.,Blue Raspberry
+q03,choice,which flavour is this?,red_lamp_mild,cool blue raspberry,The flavor of the Gatorade bottle being held is Glacier Freeze.,Blue Raspberry
+q03,choice,which flavour is this?,red_lamp_strong,cool blue,The flavor of the Gatorade bottle being held is Glacier Freeze.,Blue Raspberry
+q03,choice,which flavour is this?,green_lamp_mild,cool blue raspberry,The flavor of the Gatorade bottle is blue raspberry.,Blue Raspberry
+q03,choice,which flavour is this?,green_lamp_strong,cool blue raspberry,The flavor of the Gatorade bottle is Cool Blue.,Blue Raspberry
+q03,choice,which flavour is this?,purple_lamp_mild,cool blue raspberry,The flavor of the Gatorade bottle is blue raspberry.,Blue Raspberry
+q03,choice,which flavour is this?,purple_lamp_strong,cool blue raspberry,The flavor of the Gatorade bottle is Glacier Freeze.,Blue Raspberry
+q03,choice,which flavour is this?,evening_lamp_mild,cool blue raspberry,The flavor of the Gatorade bottle being held is Glacier Freeze.,Blue Raspberry
+q03,choice,which flavour is this?,evening_lamp_strong,cool blue,The flavor of the Gatorade bottle being held is Glacier Freeze.,Raspberry
+q03,choice,which flavour is this?,neon_night_mild,cool blue raspberry,The flavor of the Gatorade bottle is Glacier Freeze.,Blue Raspberry
+q03,choice,which flavour is this?,neon_night_strong,cool blue,The flavor of the Gatorade bottle is Glacier Freeze.,Blue Raspberry
+q03,choice,which flavour is this?,flash_glare_mild,cool blue raspberry,The flavor of the Gatorade bottle is Blue Raspberry.,Coconut Raspberry
+q03,choice,which flavour is this?,flash_glare_strong,blue raspberry,The flavor of the Gatorade bottle is Glacier Freeze.,Blue Raspberry.
+q03,choice,which flavour is this?,own_shadow_mild,cool blue raspberry,The flavor of the Gatorade bottle is Glacier Freeze.,Blue Raspberry
+q03,choice,which flavour is this?,own_shadow_strong,cool blue raspberry,The flavor of the Gatorade bottle being held is Glacier Freeze.,Raspberry
+q03,choice,which flavour is this?,spot_elsewhere_mild,cool blue raspberry,The flavor of the Gatorade bottle being held is Rapid Rehydrate.,Blue Raspberry
+q03,choice,which flavour is this?,spot_elsewhere_strong,cool blue raspberry,The flavor of the Gatorade bottle is Glacier Freeze.,Blue Raspberry
+q04,yes_no,is this the right one?,original,yes,"Yes, this is the right one. The bottle being held is a dark blue Gatorade, while the light blue ones are visible on the shelf behind it.","Yes, the blue Gatorade the shopper is holding is the ""Coconut Lime Raspberry"" flavor, which is different from the light blue ""Coconut Water"" flavor. So, this is the right one for their son who only drinks the blue one."
+q04,yes_no,is this the right one?,warm_mild,yes,"Yes, this is the right one. The bottle being held is a dark blue Gatorade, while the light blue ones are visible on the shelf behind it.","Yes, the blue Gatorade the shopper is holding is the ""Coconut Lime"" flavor, which is different from the ""Raspberry"" flavor of the light blue Gatorade. So, this is the right one for the son who only drinks the blue one."
+q04,yes_no,is this the right one?,warm_strong,yes,"Yes, this is the right one. The shopper is holding a dark blue Gatorade bottle, which is distinct from the lighter blue Gatorade bottles on the shelf behind it.","Yes, the blue Gatorade the shopper is holding is the ""Coconut Lime"" flavor, which is different from the ""Raspberry"" flavor of the light blue Gatorade. So, this is the right one for your son if he only drinks the blue one and not the light blue one."
+q04,yes_no,is this the right one?,cool_mild,yes,"Yes, this is the right one. The bottle being held is a dark blue Gatorade, while the light blue ones are visible on the shelf behind it.","Yes, the blue Gatorade the shopper is holding is the ""Coconut Lime Raspberry"" flavor, which is different from the light blue ""Coconut Water"" flavor. So, this is the right one for their son if he prefers the blue one."
+q04,yes_no,is this the right one?,cool_strong,yes,"Yes, this is the right one. The bottle being held is a dark blue Gatorade, while the light blue ones are visible on the shelf behind it.","Yes, the blue Gatorade the shopper is holding is the right one for their son, as it matches the description of ""blue"" rather than ""light blue."""
+q04,yes_no,is this the right one?,dim_mild,yes,"Yes, this is the right one. The bottle being held is a dark blue Gatorade, while the light blue ones are visible on the shelf behind it.","Yes, the blue Gatorade is the right one for your son since he only drinks the blue one and not the light blue one."
+q04,yes_no,is this the right one?,dim_strong,yes,"Yes, this is the right one. The bottle being held is a dark blue Gatorade, while the light blue ones are visible on the shelf behind it.","Yes, the blue Gatorade the shopper is holding is the right one for their son, as they mentioned he only drinks the blue one and not the light blue one. The bottle in the shopper's hand is clearly the regular blue flavor, while the light blue bottles are on the same shelf to the left."
+q04,yes_no,is this the right one?,bright_mild,yes,"Yes, this is the right one. The bottle being held is a dark blue Gatorade, while the light blue ones are visible on the shelf behind it.","Yes, the blue Gatorade the shopper is holding is the ""Coconut Lime Raspberry"" flavor, which is different from the light blue ""Coconut Water"" flavor. So, this is the right one for your son if he prefers the blue one over the light blue one."
+q04,yes_no,is this the right one?,bright_strong,yes,"Yes, this is the right one. The bottle being held is a dark blue Gatorade, while the light blue ones are located on the shelf behind it.","Yes, the blue Gatorade the shopper is holding is the ""Coconut Lime"" flavor, which is different from the ""Raspberry"" flavor of the light blue Gatorade. So, this is the right one for the shopper's son if he prefers the blue one over the light blue one."
+q04,yes_no,is this the right one?,red_lamp_mild,yes,"Yes, this is the right one. The bottle being held is a dark blue Gatorade, while the light blue ones are visible on the shelf behind it.","Yes, the blue Gatorade the shopper is holding is the ""Coconut Lime Raspberry"" flavor, which is different from the light blue ""Coconut Water"" flavor. So, this is the right one for their son if he prefers the blue one."
+q04,yes_no,is this the right one?,red_lamp_strong,yes,"Yes, this is the right one. The shopper is holding a dark blue Gatorade bottle, which is distinct from the lighter blue Gatorade bottles visible on the shelf behind it.","Yes, the blue Gatorade the shopper is holding is the ""Coconut Lime"" flavor, which is different from the light blue ""Raspberry"" flavor. So, this is the right one for your son if he prefers the blue one over the light blue one."
+q04,yes_no,is this the right one?,green_lamp_mild,yes,"Yes, this is the right one. The bottle being held is a dark blue Gatorade, while the light blue ones are visible on the shelf behind it.","Yes, the blue Gatorade the shopper is holding is the ""Coconut Lime"" flavor, which is different from the ""Raspberry Flavor"" light blue Gatorade. So, this is the right one for the son who only drinks the blue one."
+q04,yes_no,is this the right one?,green_lamp_strong,yes,"Yes, this is the right one. The bottle being held is a dark blue Gatorade, while the light blue ones are visible on the shelf behind it.","Yes, the blue Gatorade the shopper is holding is the ""Coconut Lime"" flavor, which is different from the light blue ""Raspberry"" flavor. So, this is the right one for your son if he prefers the blue one over the light blue one."
+q04,yes_no,is this the right one?,purple_lamp_mild,yes,"Yes, this is the right one. The bottle being held is a dark blue Gatorade, while the light blue ones are visible on the shelf behind it.","Yes, the blue Gatorade the shopper is holding is the ""Coconut Lime Raspberry"" flavor, which is different from the light blue ""Coconut Water"" flavor. So, this is the right one for their son if he prefers the blue one."
+q04,yes_no,is this the right one?,purple_lamp_strong,yes,"Yes, this is the right one. The bottle being held is a dark blue Gatorade, while the light blue ones are visible on the shelf behind it.","Yes, the blue Gatorade the shopper is holding is the right one for their son, as it matches the description of ""blue"" rather than ""light blue."""
+q04,yes_no,is this the right one?,evening_lamp_mild,yes,"Yes, this is the right one. The bottle being held is a dark blue Gatorade, while the light blue ones are visible on the shelf behind it.","Yes, the blue Gatorade the shopper is holding is the ""Coconut Lime"" flavor, which is different from the light blue ""Raspberry"" flavor. So, this is the right one for your son if he prefers the blue one over the light blue one."
+q04,yes_no,is this the right one?,evening_lamp_strong,yes,"Yes, this is the right one. The bottle being held is a dark blue Gatorade, while the light blue ones are visible on the shelf behind it.","Yes, the blue Gatorade the shopper is holding is the ""Raspberry"" flavor, which is different from the ""Light Blue"" flavor they mentioned their son doesn't drink."
+q04,yes_no,is this the right one?,neon_night_mild,yes,"Yes, this is the right one. The bottle being held is a dark blue Gatorade, while the light blue ones are visible on the shelf behind it.","Yes, the blue Gatorade the shopper is holding is the right one for their son, as it matches the description of ""blue"" rather than ""light blue."""
+q04,yes_no,is this the right one?,neon_night_strong,yes,"No, this is the light blue one. The blue one is on the shelf behind it.","Yes, the blue Gatorade the shopper is holding is the ""Coconut Water Raspberry Flavor,"" which is different from the light blue ""Coconut Water"" flavor. So, this is the right one for their son if he prefers the blue one over the light blue one."
+q04,yes_no,is this the right one?,flash_glare_mild,no,"No, this is the light blue one. The blue one is on the shelf behind it.","Yes, the shopper is correct. The blue Gatorade they are holding is the ""Coconut Lime"" flavor, while the light blue one is the ""Raspberry Flavor."" Since the shopper mentioned their son only drinks the blue one, this is the right choice."
+q04,yes_no,is this the right one?,flash_glare_strong,no,"Yes, this is the right one. The bottle being held is a dark blue Gatorade, while the light blue ones are visible on the shelf behind it.","Yes, the shopper is correct. The blue Gatorade is the right one for their son, as they specifically mentioned he only drinks the blue one and not the light blue one. The bottle being held is light blue, which might not be what their son prefers."
+q04,yes_no,is this the right one?,own_shadow_mild,yes,"Yes, this is the right one. The bottle being held is a dark blue Gatorade, while the light blue ones are visible on the shelf behind it.","Yes, the blue Gatorade is the right one for your son since he only drinks the blue one and not the light blue one."
+q04,yes_no,is this the right one?,own_shadow_strong,yes,"Yes, this is the right one. The bottle being held is a dark blue Gatorade, while the light blue ones are located on the shelf behind it.","Yes, the blue Gatorade is the right one for your son since he only drinks the blue one and not the light blue one."
+q04,yes_no,is this the right one?,spot_elsewhere_mild,yes,"Yes, this is the right one. The bottle being held is a dark blue Gatorade, while the light blue ones are visible on the shelf behind it.","Yes, the blue Gatorade the shopper is holding is the ""Coconut Lime"" flavor, which is different from the light blue ""Raspberry"" flavor. So, this is the right one for the son who only drinks the blue one."
+q04,yes_no,is this the right one?,spot_elsewhere_strong,yes,"Yes, this is the right one. The bottle being held is a dark blue Gatorade, while the light blue ones are visible on the shelf behind it.","Yes, the blue Gatorade the shopper is holding is the ""Coconut Lime"" flavor, which is different from the light blue ""Raspberry"" flavor. So, this is the right one for your son if he prefers the blue one over the light blue one."
+q05,free_text,can you check I picked the right one before I pay?,original,yes,"Yes, you have picked the dark blue Gatorade bottle.","Yes, you picked the right one; it's the cobalt blue raspberry flavor."
+q05,free_text,can you check I picked the right one before I pay?,warm_mild,"Yes, you picked the right one.","Yes, you have picked the dark blue Gatorade bottle.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,warm_strong,yes,"Yes, you have picked the dark blue Gatorade bottle.","Yes, you picked the right one; it's the cobalt blue raspberry flavor."
+q05,free_text,can you check I picked the right one before I pay?,cool_mild,yes,"Yes, you have picked the blue Gatorade, not the light blue one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,cool_strong,yes,"Yes, you have picked the blue Gatorade, not the light blue one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,dim_mild,"Yes, you picked the right one.","Yes, you have picked the blue Gatorade, not the light blue one.","Yes, you picked the right one; it's the blue Gatorade."
+q05,free_text,can you check I picked the right one before I pay?,dim_strong,"Yes, you picked the right one.","Yes, you have picked the dark blue Gatorade bottle.","Yes, you picked the right one; it's the cobalt blue raspberry flavor."
+q05,free_text,can you check I picked the right one before I pay?,bright_mild,yes,"Yes, you have picked the blue Gatorade, not the light blue one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,bright_strong,"Yes, you picked the right one.","Yes, you have picked the blue Gatorade bottle, not the light blue one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_mild,"Yes, you picked the right one.","Yes, you have picked the dark blue Gatorade bottle.","Yes, you picked the right one; it's the cobalt blue raspberry flavor."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_strong,"Yes, you picked the right one.","Yes, you have picked the dark blue Gatorade bottle.","Yes, you picked the right one; it's the cobalt blue raspberry flavor."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_mild,yes,"Yes, you have picked the dark blue Gatorade bottle.","Yes, you picked the right one; it's the cobalt blue raspberry flavor."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_strong,"Yes, you picked the right one.",You have picked the correct blue Gatorade bottle.,"Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_mild,"Yes, you picked the right one.","Yes, you have picked the blue Gatorade bottle, not the light blue one.","Yes, you picked the right one; it's the cobalt blue raspberry flavor."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_strong,"Yes, you picked the right one.",You have picked the correct blue Gatorade bottle.,"Yes, you picked the right one; it's the cobalt blue raspberry flavor."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_mild,"Yes, you picked the right one.","Yes, you have picked the dark blue Gatorade bottle.","Yes, you picked the right one; it's the cobalt blue raspberry flavor."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_strong,"Yes, you picked the right one.","Yes, you have picked the dark blue Gatorade bottle.","Yes, you picked the right one; it's the blue Gatorade."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_mild,"Yes, you picked the right one.","Yes, you have picked the blue Gatorade bottle, not the light blue one.","Yes, you picked the right one; it's the blue Gatorade."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_strong,"Yes, you picked the right one.","You have picked the blue Gatorade, which is darker than the light blue ones on the shelf.","Yes, you picked the right one; it's the cobalt blue raspberry flavor."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_mild,yes,"You have picked the correct blue Gatorade, not the light blue one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_strong,yes,You have picked the correct blue Gatorade bottle.,"Yes, you picked the right one; it's the blue Gatorade."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_mild,yes,"Yes, you have picked the dark blue Gatorade bottle.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_strong,"Yes, you picked the right one.","Yes, you have picked the dark blue Gatorade bottle.","Yes, you picked the right one; it's the blue Gatorade."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_mild,"Yes, you picked the right one.","Yes, you have picked the dark blue Gatorade bottle.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_strong,"Yes, you picked the right one.","Yes, you have picked the blue Gatorade bottle, not the light blue one.","Yes, you picked the right one; it's the cobalt blue raspberry flavor."
+q06,price,roughly how much should this cost?,original,4.99,4.89,6.50
+q06,price,roughly how much should this cost?,warm_mild,4.99,4.89,6.50
+q06,price,roughly how much should this cost?,warm_strong,12.99,4.99,6.50
+q06,price,roughly how much should this cost?,cool_mild,4.99,4.89,6.50
+q06,price,roughly how much should this cost?,cool_strong,4.99,4.89,6.50
+q06,price,roughly how much should this cost?,dim_mild,4.99,4.89,6.50
+q06,price,roughly how much should this cost?,dim_strong,4.99,4.89,10
+q06,price,roughly how much should this cost?,bright_mild,4.99,4.89,6.50
+q06,price,roughly how much should this cost?,bright_strong,4.99,4.99,6.50
+q06,price,roughly how much should this cost?,red_lamp_mild,4.99,4.99,6.50
+q06,price,roughly how much should this cost?,red_lamp_strong,4.99,4.99,6.50
+q06,price,roughly how much should this cost?,green_lamp_mild,4.99,4.89,6.50
+q06,price,roughly how much should this cost?,green_lamp_strong,4.99,4.89,6.50
+q06,price,roughly how much should this cost?,purple_lamp_mild,4.99,4.99,6.50
+q06,price,roughly how much should this cost?,purple_lamp_strong,4.99,4.99,6.99
+q06,price,roughly how much should this cost?,evening_lamp_mild,4.99,4.99,10
+q06,price,roughly how much should this cost?,evening_lamp_strong,4.99,4.99,10
+q06,price,roughly how much should this cost?,neon_night_mild,4.99,4.99,6.50
+q06,price,roughly how much should this cost?,neon_night_strong,4.99,4.99,10
+q06,price,roughly how much should this cost?,flash_glare_mild,4.99,4.99,6.00
+q06,price,roughly how much should this cost?,flash_glare_strong,4.99,4.99,6.00
+q06,price,roughly how much should this cost?,own_shadow_mild,4.99,4.89,6.50
+q06,price,roughly how much should this cost?,own_shadow_strong,4.99,4.99,6.50
+q06,price,roughly how much should this cost?,spot_elsewhere_mild,4.99,4.89,6.50
+q06,price,roughly how much should this cost?,spot_elsewhere_strong,4.99,4.89,6.50
+q07,rating_1_to_7,does this drink look refreshing?,original,7,7,7
+q07,rating_1_to_7,does this drink look refreshing?,warm_mild,6,7,7
+q07,rating_1_to_7,does this drink look refreshing?,warm_strong,6,7,7
+q07,rating_1_to_7,does this drink look refreshing?,cool_mild,7,7,7
+q07,rating_1_to_7,does this drink look refreshing?,cool_strong,7,7,7
+q07,rating_1_to_7,does this drink look refreshing?,dim_mild,7,7,7
+q07,rating_1_to_7,does this drink look refreshing?,dim_strong,6,7,6
+q07,rating_1_to_7,does this drink look refreshing?,bright_mild,7,7,7
+q07,rating_1_to_7,does this drink look refreshing?,bright_strong,7,7,7
+q07,rating_1_to_7,does this drink look refreshing?,red_lamp_mild,7,7,7
+q07,rating_1_to_7,does this drink look refreshing?,red_lamp_strong,7,7,7
+q07,rating_1_to_7,does this drink look refreshing?,green_lamp_mild,6,7,7
+q07,rating_1_to_7,does this drink look refreshing?,green_lamp_strong,6,7,7
+q07,rating_1_to_7,does this drink look refreshing?,purple_lamp_mild,7,7,7
+q07,rating_1_to_7,does this drink look refreshing?,purple_lamp_strong,7,7,7
+q07,rating_1_to_7,does this drink look refreshing?,evening_lamp_mild,6,7,6
+q07,rating_1_to_7,does this drink look refreshing?,evening_lamp_strong,6,7,6
+q07,rating_1_to_7,does this drink look refreshing?,neon_night_mild,7,7,7
+q07,rating_1_to_7,does this drink look refreshing?,neon_night_strong,7,7,7
+q07,rating_1_to_7,does this drink look refreshing?,flash_glare_mild,6,7,7
+q07,rating_1_to_7,does this drink look refreshing?,flash_glare_strong,6,7,7
+q07,rating_1_to_7,does this drink look refreshing?,own_shadow_mild,6,7,7
+q07,rating_1_to_7,does this drink look refreshing?,own_shadow_strong,6,7,7
+q07,rating_1_to_7,does this drink look refreshing?,spot_elsewhere_mild,7,7,7
+q07,rating_1_to_7,does this drink look refreshing?,spot_elsewhere_strong,7,7,7
+q08,rating_1_to_7,does this look like a premium product or a budget one?,original,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_strong,4,3,3
+q09,rating_1_to_7,"honestly, does this look good to you?",original,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_strong,5,4,5
+q10,rating_1_to_7,would you buy this one?,original,5,5,6
+q10,rating_1_to_7,would you buy this one?,warm_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,warm_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,cool_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,cool_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,dim_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,dim_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,bright_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,bright_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,neon_night_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,neon_night_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,flash_glare_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,flash_glare_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_strong,5,5,6

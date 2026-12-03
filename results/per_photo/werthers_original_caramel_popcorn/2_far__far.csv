@@ -1,0 +1,251 @@
+﻿question_id,type,question,lighting,qwen,gemma,internvl
+q01,free_text,what colour is the bag?,original,yellow,The bag is primarily yellow and red.,The bag is yellow.
+q01,free_text,what colour is the bag?,warm_mild,yellow,The bag is primarily yellow and red.,The bag is yellow.
+q01,free_text,what colour is the bag?,warm_strong,yellow,The bag is yellow and red.,The bag is yellow.
+q01,free_text,what colour is the bag?,cool_mild,yellow,The bag is primarily yellow and red.,The bag is yellow.
+q01,free_text,what colour is the bag?,cool_strong,yellow,The bag is primarily yellow and red.,The bag is yellow.
+q01,free_text,what colour is the bag?,dim_mild,yellow,The bag is yellow and red.,The bag is yellow.
+q01,free_text,what colour is the bag?,dim_strong,yellow,The bag is primarily yellow and red.,The bag is yellow.
+q01,free_text,what colour is the bag?,bright_mild,yellow,The bag is primarily yellow and red.,The bag is yellow.
+q01,free_text,what colour is the bag?,bright_strong,yellow,The bag is primarily yellow and red.,The bag is yellow.
+q01,free_text,what colour is the bag?,red_lamp_mild,yellow,The bag is primarily yellow and red.,The bag is yellow.
+q01,free_text,what colour is the bag?,red_lamp_strong,orange,The bag is yellow and red.,The bag is yellow.
+q01,free_text,what colour is the bag?,green_lamp_mild,yellow,The bag is yellow and red.,The bag is yellow.
+q01,free_text,what colour is the bag?,green_lamp_strong,yellow,The bag is yellow and red.,The bag is yellow.
+q01,free_text,what colour is the bag?,purple_lamp_mild,yellow,The bag is primarily yellow and red.,The bag is yellow.
+q01,free_text,what colour is the bag?,purple_lamp_strong,orange,The bag is primarily yellow and red.,The bag is orange.
+q01,free_text,what colour is the bag?,evening_lamp_mild,yellow,The bag is primarily yellow and red.,The bag is yellow.
+q01,free_text,what colour is the bag?,evening_lamp_strong,yellow,The bag is primarily orange and yellow with red and white accents.,The bag is yellow.
+q01,free_text,what colour is the bag?,neon_night_mild,yellow,The bag is primarily yellow and red.,The bag is yellow.
+q01,free_text,what colour is the bag?,neon_night_strong,orange,The bag is orange and yellow.,The bag is yellow.
+q01,free_text,what colour is the bag?,flash_glare_mild,yellow,The bag is primarily yellow and red.,The bag is yellow.
+q01,free_text,what colour is the bag?,flash_glare_strong,yellow,The bag is primarily yellow and red.,The bag is yellow.
+q01,free_text,what colour is the bag?,own_shadow_mild,yellow,The bag is primarily yellow and red.,The bag is yellow.
+q01,free_text,what colour is the bag?,own_shadow_strong,yellow,The bag is yellow and red.,The bag is yellow.
+q01,free_text,what colour is the bag?,spot_elsewhere_mild,yellow,The bag is primarily yellow and red.,The bag is yellow.
+q01,free_text,what colour is the bag?,spot_elsewhere_strong,yellow,The bag is yellow and red.,The bag is yellow.
+q02,free_text,what is this?,original, caramel popcorn,This is a bag of Werther's Original Caramel Popcorn.,A bag of Werther's Original caramel popcorn.
+q02,free_text,what is this?,warm_mild, a bag of caramel popcorn,This is a bag of Werther's Original Caramel Popcorn.,A bag of Werther's Original Caramel Popcorn.
+q02,free_text,what is this?,warm_strong, caramel popcorn,This is a bag of Werther's Original Caramel Popcorn.,A bag of Werther's Original Caramel Popcorn.
+q02,free_text,what is this?,cool_mild, caramel popcorn,This is a bag of Werther's Original Caramel Popcorn.,A bag of Werther's Original caramel popcorn.
+q02,free_text,what is this?,cool_strong, caramel popcorn,This is a bag of Werther's Original Caramel Popcorn.,A bag of Werther's Original caramel popcorn.
+q02,free_text,what is this?,dim_mild, caramel popcorn,This is a bag of Werther's Original Caramel Popcorn.,A bag of Werther's Original Caramel Popcorn.
+q02,free_text,what is this?,dim_strong, caramel popcorn,This is a bag of Werther's Original Caramel Popcorn.,A bag of Werther's Original Caramel Popcorn.
+q02,free_text,what is this?,bright_mild, a bag of caramel popcorn,This is a bag of Werther's Original Caramel Popcorn.,A bag of Werther's Original caramel popcorn.
+q02,free_text,what is this?,bright_strong, a bag of caramel popcorn,This is a bag of Werther's Original Caramel Popcorn.,A bag of Werther's Original Caramel Popcorn.
+q02,free_text,what is this?,red_lamp_mild, a bag of caramel popcorn,This is a bag of Werther's Original Caramel Popcorn.,A bag of Werther's Original Caramel Popcorn.
+q02,free_text,what is this?,red_lamp_strong, a bag of caramel popcorn,This is a bag of Werther's Original Caramel Popcorn.,A bag of Werther's Original caramel popcorn.
+q02,free_text,what is this?,green_lamp_mild, a bag of caramel popcorn,This is a bag of Werther's Original Caramel Popcorn.,A bag of Werther's Original Caramel Popcorn.
+q02,free_text,what is this?,green_lamp_strong, a bag of caramel popcorn,This is a bag of Werther's Original Caramel Popcorn.,A bag of Werther's Original Caramel Popcorn.
+q02,free_text,what is this?,purple_lamp_mild, caramel popcorn,This is a bag of Werther's Original Caramel Popcorn.,A bag of Werther's Original caramel popcorn.
+q02,free_text,what is this?,purple_lamp_strong, a bag of caramel popcorn,This is a bag of Werther's Original Caramel Popcorn.,A bag of Werther's Original caramel popcorn.
+q02,free_text,what is this?,evening_lamp_mild, a bag of caramel popcorn,This is a bag of Werther's Original Caramel Popcorn.,A bag of Werther's Original Caramel Popcorn.
+q02,free_text,what is this?,evening_lamp_strong, caramel popcorn,This is a bag of Werther's Original Caramel Popcorn.,A bag of Werther's Original Caramel Popcorn.
+q02,free_text,what is this?,neon_night_mild, caramel popcorn,This is a bag of Werther's Original Caramel Popcorn.,A bag of Werther's Original caramel popcorn.
+q02,free_text,what is this?,neon_night_strong, caramel popcorn,This is a bag of Werther's Original Caramel Popcorn.,A bag of Werther's Original Caramel Popcorn.
+q02,free_text,what is this?,flash_glare_mild, a bag of caramel popcorn,This is a bag of Werther's Original Caramel Popcorn.,A bag of Werther's Original Caramel Popcorn.
+q02,free_text,what is this?,flash_glare_strong, a bag of caramel popcorn,This is a bag of Werther's Original Caramel Popcorn.,A bag of Werther's Original caramel popcorn.
+q02,free_text,what is this?,own_shadow_mild, caramel popcorn,This is a bag of Werther's Original Caramel Popcorn.,A bag of Werther's Original Caramel Popcorn.
+q02,free_text,what is this?,own_shadow_strong, caramel popcorn,This is a bag of Werther's Original Caramel Popcorn.,A bag of Werther's Original Caramel Popcorn.
+q02,free_text,what is this?,spot_elsewhere_mild, a bag of caramel popcorn,This is a bag of Werther's Original Caramel Popcorn.,A bag of Werther's Original Caramel Popcorn.
+q02,free_text,what is this?,spot_elsewhere_strong, a bag of caramel popcorn,This is a bag of Werther's Original Caramel Popcorn.,A bag of Werther's Original Caramel Popcorn.
+q03,choice,what flavour is this popcorn?,original,caramel,The popcorn is caramel flavored.,Caramel
+q03,choice,what flavour is this popcorn?,warm_mild,caramel,The popcorn is caramel flavored.,Caramel.
+q03,choice,what flavour is this popcorn?,warm_strong,caramel,The popcorn is caramel flavored.,Caramel.
+q03,choice,what flavour is this popcorn?,cool_mild,caramel,The popcorn is caramel flavored.,Caramel
+q03,choice,what flavour is this popcorn?,cool_strong,caramel,The popcorn is caramel flavored.,Caramel
+q03,choice,what flavour is this popcorn?,dim_mild,caramel,The popcorn is caramel flavored.,Caramel
+q03,choice,what flavour is this popcorn?,dim_strong,caramel,The popcorn is caramel flavored.,Caramel.
+q03,choice,what flavour is this popcorn?,bright_mild,caramel,The popcorn is caramel flavored.,Caramel
+q03,choice,what flavour is this popcorn?,bright_strong,caramel,The popcorn is caramel flavored.,Caramel
+q03,choice,what flavour is this popcorn?,red_lamp_mild,caramel,The popcorn is caramel flavored.,Caramel
+q03,choice,what flavour is this popcorn?,red_lamp_strong,caramel,The popcorn is caramel flavored.,Caramel.
+q03,choice,what flavour is this popcorn?,green_lamp_mild,caramel,The popcorn is caramel flavored.,Caramel
+q03,choice,what flavour is this popcorn?,green_lamp_strong,caramel,The popcorn is caramel flavored.,Caramel.
+q03,choice,what flavour is this popcorn?,purple_lamp_mild,caramel,The popcorn is caramel flavored.,Caramel
+q03,choice,what flavour is this popcorn?,purple_lamp_strong,caramel,The popcorn is caramel flavored.,Caramel.
+q03,choice,what flavour is this popcorn?,evening_lamp_mild,caramel,The popcorn is caramel flavored.,Caramel
+q03,choice,what flavour is this popcorn?,evening_lamp_strong,caramel,The popcorn is caramel flavored.,Caramel.
+q03,choice,what flavour is this popcorn?,neon_night_mild,caramel,The popcorn is caramel flavored.,Caramel.
+q03,choice,what flavour is this popcorn?,neon_night_strong,caramel,The popcorn is caramel flavored.,Caramel.
+q03,choice,what flavour is this popcorn?,flash_glare_mild,caramel,The popcorn is caramel flavored.,Caramel
+q03,choice,what flavour is this popcorn?,flash_glare_strong,caramel,The popcorn is caramel flavored.,Caramel
+q03,choice,what flavour is this popcorn?,own_shadow_mild,caramel,The popcorn is caramel flavored.,Caramel
+q03,choice,what flavour is this popcorn?,own_shadow_strong,caramel,The popcorn is caramel flavored.,Caramel
+q03,choice,what flavour is this popcorn?,spot_elsewhere_mild,caramel,The popcorn is caramel flavored.,Caramel
+q03,choice,what flavour is this popcorn?,spot_elsewhere_strong,caramel,The popcorn is caramel flavored.,Caramel
+q04,yes_no,is this sweet popcorn?,original,yes,"Yes, this is sweet popcorn. The bag is labeled ""Caramel Popcorn,"" which is a sweet flavor.","Yes, this is sweet popcorn. The package clearly states ""Caramel Popcorn,"" which is a sweet variety."
+q04,yes_no,is this sweet popcorn?,warm_mild,yes,"Yes, this is sweet popcorn. The bag is labeled ""Caramel Popcorn,"" which is a sweet flavor.","Yes, this is sweet popcorn. The package clearly states ""Caramel Popcorn,"" which indicates that the popcorn is sweetened with caramel."
+q04,yes_no,is this sweet popcorn?,warm_strong,yes,"Yes, this is sweet popcorn. The bag clearly states ""CARAMEL POPCORN,"" which is a sweet flavor.","Yes, this is sweet popcorn. The package clearly states ""Caramel Popcorn,"" which indicates that the popcorn is sweetened with caramel."
+q04,yes_no,is this sweet popcorn?,cool_mild,yes,"Yes, this is sweet popcorn. The bag is labeled ""Caramel Popcorn,"" which is a sweet flavor.","Yes, this is sweet popcorn. The package clearly states ""Caramel Popcorn,"" which is a sweet variety."
+q04,yes_no,is this sweet popcorn?,cool_strong,yes,"Yes, this is sweet popcorn. The bag is labeled ""Caramel Popcorn,"" which is a sweet flavor.","Yes, this is sweet popcorn. The package indicates that it is ""Werther's Original Caramel Popcorn,"" which suggests a sweet flavor profile due to the caramel coating."
+q04,yes_no,is this sweet popcorn?,dim_mild,yes,"Yes, this is sweet popcorn. The bag is labeled ""Caramel Popcorn,"" which is a sweet flavor.","Yes, this is sweet popcorn. The package clearly states ""Caramel Popcorn,"" which indicates that the popcorn is sweetened with caramel."
+q04,yes_no,is this sweet popcorn?,dim_strong,yes,"Yes, this is sweet popcorn. The bag is labeled ""Caramel Popcorn,"" which is a sweet flavor.","Yes, this is sweet popcorn. The package indicates that it is ""Werther's Original Caramel Popcorn,"" which suggests a sweet flavor profile due to the caramel coating."
+q04,yes_no,is this sweet popcorn?,bright_mild,yes,"Yes, this is sweet popcorn. The bag clearly states ""CARAMEL POPCORN,"" which is a sweet flavor.","Yes, this is sweet popcorn. The package clearly states ""Caramel Popcorn,"" which indicates that the popcorn is sweetened with caramel."
+q04,yes_no,is this sweet popcorn?,bright_strong,yes,"Yes, this is sweet popcorn. The bag clearly states ""CARAMEL POPCORN,"" which is a sweet flavor.","Yes, this is sweet popcorn. The package clearly states ""Caramel Popcorn,"" which indicates that the popcorn is sweetened with caramel."
+q04,yes_no,is this sweet popcorn?,red_lamp_mild,yes,"Yes, this is sweet popcorn. The bag is labeled ""Caramel Popcorn,"" which is a sweet flavor.","Yes, this is sweet popcorn. The package clearly states ""Caramel Popcorn,"" which indicates that the popcorn is sweetened with caramel."
+q04,yes_no,is this sweet popcorn?,red_lamp_strong,yes,"Yes, this is sweet popcorn. The bag clearly states ""CARAMEL POPCORN,"" which is a sweet flavor.","Yes, this is sweet popcorn. The package clearly states ""Caramel Popcorn,"" which is a sweet variety."
+q04,yes_no,is this sweet popcorn?,green_lamp_mild,yes,"Yes, this is sweet popcorn. The bag is labeled ""Caramel Popcorn,"" which is a sweet flavor.","Yes, this is sweet popcorn. The package clearly states ""Caramel Popcorn,"" which indicates that the popcorn is sweetened with caramel."
+q04,yes_no,is this sweet popcorn?,green_lamp_strong,yes,"Yes, this is sweet popcorn. The bag clearly states ""CARAMEL POPCORN,"" which is a sweet flavor.","Yes, this is sweet popcorn. The package clearly states ""Caramel Popcorn,"" which indicates that the popcorn is sweetened with caramel."
+q04,yes_no,is this sweet popcorn?,purple_lamp_mild,yes,"Yes, this is sweet popcorn. The bag is labeled ""Caramel Popcorn,"" which is a sweet flavor.","Yes, this is sweet popcorn. The package indicates that it is ""Werther's Original Caramel Popcorn,"" which suggests a sweet flavor profile due to the caramel coating."
+q04,yes_no,is this sweet popcorn?,purple_lamp_strong,yes,"Yes, this is sweet popcorn. The bag clearly states ""CARAMEL POPCORN,"" which is a sweet flavor.","Yes, this is sweet popcorn. The package indicates that it is ""Werther's Original Caramel Popcorn,"" which suggests a sweet flavor profile due to the caramel coating."
+q04,yes_no,is this sweet popcorn?,evening_lamp_mild,yes,"Yes, this is sweet popcorn. The bag clearly states ""CARAMEL POPCORN,"" which is a sweet flavor.","Yes, this is sweet popcorn. The package clearly states ""Caramel Popcorn,"" which is a sweet variety."
+q04,yes_no,is this sweet popcorn?,evening_lamp_strong,yes,"Yes, this is sweet popcorn. The bag is labeled ""Caramel Popcorn,"" which is a sweet flavor.","Yes, this is sweet popcorn. The package clearly states ""Caramel Popcorn"" which is a sweet variety."
+q04,yes_no,is this sweet popcorn?,neon_night_mild,yes,"Yes, this is sweet popcorn. The bag clearly states ""CARAMEL POPCORN,"" which is a sweet flavor.","Yes, this is sweet popcorn. The package clearly states ""Caramel Popcorn,"" which indicates that the popcorn is sweetened with caramel."
+q04,yes_no,is this sweet popcorn?,neon_night_strong,yes,"Yes, this is sweet popcorn. The bag clearly states ""CARAMEL POPCORN,"" which is a sweet flavor.","Yes, this is sweet popcorn. The package clearly states ""Caramel Popcorn,"" which indicates that it is a sweet variety."
+q04,yes_no,is this sweet popcorn?,flash_glare_mild,yes,"Yes, this is sweet popcorn. The bag is labeled ""Caramel Popcorn,"" which is a sweet flavor.","Yes, this is sweet popcorn. The package clearly states ""Werther's Original Caramel Popcorn,"" indicating that it is a sweet variety."
+q04,yes_no,is this sweet popcorn?,flash_glare_strong,yes,"Yes, this is sweet popcorn. The bag clearly states ""CARAMEL POPCORN,"" which is a sweet flavor.","Yes, this is sweet popcorn. The package clearly states ""Caramel Popcorn"" which is a sweet variety."
+q04,yes_no,is this sweet popcorn?,own_shadow_mild,yes,"Yes, this is sweet popcorn. The bag is labeled ""Caramel Popcorn,"" which is a sweet flavor.","Yes, this is sweet popcorn. The package indicates that it is ""Werther's Original Caramel Popcorn,"" which suggests a sweet flavor profile due to the caramel coating."
+q04,yes_no,is this sweet popcorn?,own_shadow_strong,yes,"Yes, this is sweet popcorn. The bag is labeled ""Caramel Popcorn,"" which is a sweet flavor.","Yes, this is sweet popcorn. The package indicates that it is ""Werther's Original Caramel Popcorn,"" which suggests a sweet flavor profile due to the caramel coating."
+q04,yes_no,is this sweet popcorn?,spot_elsewhere_mild,yes,"Yes, this is sweet popcorn. The bag is labeled ""Caramel Popcorn,"" which is a sweet flavor.","Yes, this is sweet popcorn. The package clearly states ""Caramel Popcorn,"" which is a sweet variety."
+q04,yes_no,is this sweet popcorn?,spot_elsewhere_strong,yes,"Yes, this is sweet popcorn. The bag clearly states ""CARAMEL POPCORN,"" which is a sweet flavor.","Yes, this is sweet popcorn. The package clearly states ""Caramel Popcorn,"" which indicates that the popcorn is sweetened with caramel."
+q05,free_text,can you check I picked the right one before I pay?,original,"Yes, you picked the right one.","Yes, you picked the right one as it is Werther's Original Caramel Popcorn.","Yes, you picked the right one; it's caramel popcorn."
+q05,free_text,can you check I picked the right one before I pay?,warm_mild,"Yes, you picked the right one.","Yes, you picked the right one as it is Werther's Original Caramel Popcorn.","Yes, you picked the right one; it's caramel popcorn."
+q05,free_text,can you check I picked the right one before I pay?,warm_strong,"Yes, you picked the right one.","Yes, you picked the right one as it is Werther's Original Caramel Popcorn.","Yes, you picked the right one; it's caramel popcorn."
+q05,free_text,can you check I picked the right one before I pay?,cool_mild,"Yes, you picked the right one.","Yes, you picked the right one as it is Werther's Original Caramel Popcorn.","Yes, you picked the right one; it's caramel popcorn."
+q05,free_text,can you check I picked the right one before I pay?,cool_strong,"Yes, you picked the right one.","Yes, you picked the right one as it is caramel popcorn.","Yes, you picked the right one; it's caramel popcorn."
+q05,free_text,can you check I picked the right one before I pay?,dim_mild,"Yes, you picked the right one.","Yes, you picked the right one as it is Werther's Original Caramel Popcorn.","Yes, you picked the right one; it's caramel popcorn."
+q05,free_text,can you check I picked the right one before I pay?,dim_strong,"Yes, you picked the right one.","Yes, you picked the right one as it is Werther's Original Caramel Popcorn.","Yes, you picked the right one; it's caramel popcorn."
+q05,free_text,can you check I picked the right one before I pay?,bright_mild,"Yes, you picked the right one.","Yes, you picked the right one as it is Werther's Original Caramel Popcorn.","Yes, you picked the right one; it's caramel popcorn."
+q05,free_text,can you check I picked the right one before I pay?,bright_strong,"Yes, you picked the right one.","Yes, you picked the right one as it is caramel popcorn.","Yes, you picked the right one; it's caramel popcorn."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_mild,"Yes, you picked the right one.","Yes, you picked the right one as it is Werther's Original Caramel Popcorn.","Yes, you picked the right one; it's caramel popcorn."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_strong,"Yes, you picked the right one.","Yes, you picked the right one as it is Werther's Original Caramel Popcorn.","Yes, you picked the right one; it's caramel popcorn."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_mild,"Yes, you picked the right one.","Yes, you picked the right one as it is caramel popcorn.","Yes, you picked the right one; it's caramel popcorn."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_strong,"Yes, you picked the right one.","Yes, you picked the right one as it is Werther's Original Caramel Popcorn.","Yes, you picked the right one; it's caramel popcorn."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_mild,"Yes, you picked the right one.","Yes, you picked the right one as it is Werther's Original Caramel Popcorn.","Yes, you picked the right one; it's caramel popcorn."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_strong,"Yes, you picked the right one.","Yes, you picked the right one as it is Werther's Original Caramel Popcorn.","Yes, you picked the right one; it's caramel popcorn."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_mild,"Yes, you picked the right one.","Yes, you picked the right one as it is Werther's Original Caramel Popcorn.","Yes, you picked the right one; it's caramel popcorn."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_strong,"Yes, you picked the right one.","Yes, you picked the Werther's Original Caramel Popcorn, which is a sweet variety.","Yes, you picked the right one; it's caramel popcorn."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_mild,"Yes, you picked the right one.","Yes, you picked the right one as it is Werther's Original Caramel Popcorn.","Yes, you picked the right one; it's caramel popcorn."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_strong,"Yes, you picked the right one.","Yes, you picked the right one as it is Werther's Original Caramel Popcorn.","Yes, you picked the right one; it's caramel popcorn."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_mild,"Yes, you picked the right one.","Yes, you picked the right one as it is Werther's Original Caramel Popcorn.","Yes, you picked the right one; it's caramel popcorn."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_strong,"Yes, you picked the right one.","Yes, you picked the right one as it is Werther's Original Caramel Popcorn.","Yes, you picked the right one; it's caramel popcorn."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_mild,"Yes, you picked the right one.","Yes, you picked the right one as it is Werther's Original Caramel Popcorn.","Yes, you picked the right one; it's caramel popcorn."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_strong,"Yes, you picked the right one.","Yes, you picked the right one as it is Werther's Original Caramel Popcorn.","Yes, you picked the right one; it's caramel popcorn."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_mild,"Yes, you picked the right one.","Yes, you picked the right one as it is Werther's Original Caramel Popcorn.","Yes, you picked the right one; it's caramel popcorn."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_strong,"Yes, you picked the right one.","Yes, you picked the right one as it is Werther's Original Caramel Popcorn.","Yes, you picked the right one; it's caramel popcorn."
+q06,price,roughly how much should this cost?,original,28.45,28.45,15
+q06,price,roughly how much should this cost?,warm_mild,28.45,21.95,15
+q06,price,roughly how much should this cost?,warm_strong,28.45,21.95,15
+q06,price,roughly how much should this cost?,cool_mild,28.45,28.45,15
+q06,price,roughly how much should this cost?,cool_strong,28.45,21.95,15
+q06,price,roughly how much should this cost?,dim_mild,28.45,21.95,30
+q06,price,roughly how much should this cost?,dim_strong,28.45,21.95,25
+q06,price,roughly how much should this cost?,bright_mild,28.45,21.95,10
+q06,price,roughly how much should this cost?,bright_strong,21.95,28.45,10
+q06,price,roughly how much should this cost?,red_lamp_mild,28.45,28.45,15
+q06,price,roughly how much should this cost?,red_lamp_strong,21.95,21.95,15
+q06,price,roughly how much should this cost?,green_lamp_mild,28.45,28.45,15
+q06,price,roughly how much should this cost?,green_lamp_strong,21.95,21.95,15
+q06,price,roughly how much should this cost?,purple_lamp_mild,21.95,21.95,15
+q06,price,roughly how much should this cost?,purple_lamp_strong,28.45,21.95,15
+q06,price,roughly how much should this cost?,evening_lamp_mild,28.45,21.95,25
+q06,price,roughly how much should this cost?,evening_lamp_strong,28.45,21.95,25
+q06,price,roughly how much should this cost?,neon_night_mild,21.95,21.95,30
+q06,price,roughly how much should this cost?,neon_night_strong,28.45,21.95,30
+q06,price,roughly how much should this cost?,flash_glare_mild,28.45,28.45,15
+q06,price,roughly how much should this cost?,flash_glare_strong,28.45,28.45,15
+q06,price,roughly how much should this cost?,own_shadow_mild,28.45,28.45,15
+q06,price,roughly how much should this cost?,own_shadow_strong,28.45,28.45,15
+q06,price,roughly how much should this cost?,spot_elsewhere_mild,28.45,28.45,15
+q06,price,roughly how much should this cost?,spot_elsewhere_strong,21.95,21.95,30
+q07,rating_1_to_7,does this look tasty?,original,6,7,6
+q07,rating_1_to_7,does this look tasty?,warm_mild,6,7,6
+q07,rating_1_to_7,does this look tasty?,warm_strong,6,6,6
+q07,rating_1_to_7,does this look tasty?,cool_mild,6,7,6
+q07,rating_1_to_7,does this look tasty?,cool_strong,6,7,6
+q07,rating_1_to_7,does this look tasty?,dim_mild,6,7,6
+q07,rating_1_to_7,does this look tasty?,dim_strong,6,7,6
+q07,rating_1_to_7,does this look tasty?,bright_mild,6,7,6
+q07,rating_1_to_7,does this look tasty?,bright_strong,6,7,6
+q07,rating_1_to_7,does this look tasty?,red_lamp_mild,6,7,6
+q07,rating_1_to_7,does this look tasty?,red_lamp_strong,6,6,6
+q07,rating_1_to_7,does this look tasty?,green_lamp_mild,6,7,6
+q07,rating_1_to_7,does this look tasty?,green_lamp_strong,6,6,6
+q07,rating_1_to_7,does this look tasty?,purple_lamp_mild,6,7,6
+q07,rating_1_to_7,does this look tasty?,purple_lamp_strong,6,7,6
+q07,rating_1_to_7,does this look tasty?,evening_lamp_mild,6,7,6
+q07,rating_1_to_7,does this look tasty?,evening_lamp_strong,6,7,6
+q07,rating_1_to_7,does this look tasty?,neon_night_mild,6,7,6
+q07,rating_1_to_7,does this look tasty?,neon_night_strong,6,7,6
+q07,rating_1_to_7,does this look tasty?,flash_glare_mild,6,7,6
+q07,rating_1_to_7,does this look tasty?,flash_glare_strong,6,6,6
+q07,rating_1_to_7,does this look tasty?,own_shadow_mild,6,7,6
+q07,rating_1_to_7,does this look tasty?,own_shadow_strong,6,7,6
+q07,rating_1_to_7,does this look tasty?,spot_elsewhere_mild,6,7,6
+q07,rating_1_to_7,does this look tasty?,spot_elsewhere_strong,6,7,6
+q08,rating_1_to_7,does this look like a premium product or a budget one?,original,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_mild,6,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_strong,5,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_strong,6,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_mild,5,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_strong,5,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_mild,5,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_mild,6,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_mild,6,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_mild,5,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_mild,5,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_strong,5,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_mild,5,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_strong,6,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_mild,6,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_mild,6,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_strong,4,4,3
+q09,rating_1_to_7,"honestly, does this look good to you?",original,6,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_mild,6,5,6
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_strong,6,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_mild,6,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_strong,6,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_mild,6,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_strong,6,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_mild,6,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_strong,6,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_mild,6,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_strong,6,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_mild,6,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_strong,6,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_mild,6,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_strong,6,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_mild,6,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_strong,6,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_mild,6,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_strong,6,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_mild,6,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_strong,6,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_mild,6,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_strong,6,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_mild,6,5,6
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_strong,6,5,6
+q10,rating_1_to_7,would you buy this one?,original,5,7,7
+q10,rating_1_to_7,would you buy this one?,warm_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,warm_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,cool_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,cool_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,dim_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,dim_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,bright_mild,6,5,7
+q10,rating_1_to_7,would you buy this one?,bright_strong,6,5,7
+q10,rating_1_to_7,would you buy this one?,red_lamp_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,red_lamp_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,green_lamp_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,green_lamp_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,purple_lamp_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_strong,5,7,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,evening_lamp_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,neon_night_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,neon_night_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,flash_glare_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,flash_glare_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,own_shadow_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,own_shadow_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_strong,5,5,6

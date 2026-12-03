@@ -1,0 +1,251 @@
+﻿question_id,type,question,lighting,qwen,gemma,internvl
+q01,free_text,what colour is the cheese pack?,original,yellow,The cheese pack is yellow and white.,The cheese pack is yellow.
+q01,free_text,what colour is the cheese pack?,warm_mild,yellow,The cheese pack is yellow and white.,The cheese pack is yellow.
+q01,free_text,what colour is the cheese pack?,warm_strong,orange,The cheese pack is yellow and white.,The cheese pack is yellow.
+q01,free_text,what colour is the cheese pack?,cool_mild,yellow,The cheese pack is yellow and white.,The cheese pack is yellow.
+q01,free_text,what colour is the cheese pack?,cool_strong,yellow,The cheese pack is yellow and white.,The cheese pack is yellow.
+q01,free_text,what colour is the cheese pack?,dim_mild,yellow,The cheese pack is yellow and white.,The cheese pack is yellow.
+q01,free_text,what colour is the cheese pack?,dim_strong,yellow,The cheese pack is yellow and white.,The cheese pack is yellow.
+q01,free_text,what colour is the cheese pack?,bright_mild,yellow,The cheese pack is yellow and blue.,The cheese pack is yellow.
+q01,free_text,what colour is the cheese pack?,bright_strong,yellow,The cheese pack is yellow and white.,The cheese packs are primarily yellow and blue.
+q01,free_text,what colour is the cheese pack?,red_lamp_mild,yellow,The cheese pack is yellow and white.,The cheese pack is yellow and blue.
+q01,free_text,what colour is the cheese pack?,red_lamp_strong,orange,The cheese pack is yellow and white.,The cheese pack is orange and blue.
+q01,free_text,what colour is the cheese pack?,green_lamp_mild,yellow,The cheese pack is yellow and white.,The cheese pack is yellow.
+q01,free_text,what colour is the cheese pack?,green_lamp_strong,yellow,The cheese pack is yellow and white.,The cheese pack is yellow.
+q01,free_text,what colour is the cheese pack?,purple_lamp_mild,yellow,The cheese pack is yellow and white.,The cheese pack is yellow and blue.
+q01,free_text,what colour is the cheese pack?,purple_lamp_strong,orange,The cheese pack is yellow and white.,The cheese pack is orange and blue.
+q01,free_text,what colour is the cheese pack?,evening_lamp_mild,yellow,The cheese pack is yellow and white.,The cheese pack is yellow and blue.
+q01,free_text,what colour is the cheese pack?,evening_lamp_strong,yellow,The cheese pack is yellow and white.,The cheese pack is yellow.
+q01,free_text,what colour is the cheese pack?,neon_night_mild,yellow,The cheese pack is yellow and white.,The cheese pack is yellow and white.
+q01,free_text,what colour is the cheese pack?,neon_night_strong,yellow,The cheese pack is orange and white.,The cheese pack is primarily white with orange and blue accents.
+q01,free_text,what colour is the cheese pack?,flash_glare_mild,yellow,The cheese pack is yellow and white.,The cheese pack is yellow.
+q01,free_text,what colour is the cheese pack?,flash_glare_strong,yellow,The cheese pack is yellow and white.,The cheese pack is yellow.
+q01,free_text,what colour is the cheese pack?,own_shadow_mild,yellow,The cheese pack is yellow and blue.,The cheese pack is yellow.
+q01,free_text,what colour is the cheese pack?,own_shadow_strong,yellow,The cheese pack is yellow and blue.,The cheese pack is yellow and blue.
+q01,free_text,what colour is the cheese pack?,spot_elsewhere_mild,yellow,The cheese pack is yellow and white.,The cheese pack is yellow.
+q01,free_text,what colour is the cheese pack?,spot_elsewhere_strong,yellow,The cheese pack is yellow and white.,The cheese pack is yellow.
+q02,free_text,what is this?,original,cheese,This is a photo of a supermarket refrigerator shelf stocked with various types of cheese slices.,This is a display of various cheese slices in a grocery store.
+q02,free_text,what is this?,warm_mild,cheese,This is a photo of a refrigerated grocery store shelf stocked with various brands of sliced cheese.,This is a display of various cheese slices in a grocery store.
+q02,free_text,what is this?,warm_strong,cheese,This is a photo of a refrigerated display shelf in a grocery store containing various brands of sliced cheese.,This is a display of various cheese slices in a grocery store.
+q02,free_text,what is this?,cool_mild,cheese,This is a photo of a refrigerated display shelf in a grocery store containing various types of sliced cheese.,This is a display of various cheese slices in a grocery store.
+q02,free_text,what is this?,cool_strong,cheese,This is a photo of a supermarket refrigerator shelf stocked with various brands of sliced cheese.,This is a display of various cheese slices in a grocery store.
+q02,free_text,what is this?,dim_mild,cheese,This is a photo of a supermarket refrigerator shelf stocked with various types of sliced cheese.,This is a display of various cheese slices in a grocery store.
+q02,free_text,what is this?,dim_strong,cheese,This is a photo of a refrigerated display shelf in a grocery store containing various brands of sliced cheese.,This is a display of various cheese slices in a grocery store.
+q02,free_text,what is this?,bright_mild,cheese,This is a photo of a refrigerated display shelf in a grocery store containing various brands of sliced cheese.,This is a display of various cheese slices in a grocery store.
+q02,free_text,what is this?,bright_strong,cheese,This is a photo of a refrigerated display shelf in a grocery store containing various brands of sliced cheese.,This is a display of various cheese products in a grocery store.
+q02,free_text,what is this?,red_lamp_mild,cheese,This is a photo of a refrigerator shelf in a grocery store stocked with various brands of sliced cheese.,This is a display of various cheese slices in a grocery store.
+q02,free_text,what is this?,red_lamp_strong,cheese,This is a photo of a supermarket refrigerator shelf stocked with various brands of sliced cheese.,This is a display of various cheese slices in a grocery store.
+q02,free_text,what is this?,green_lamp_mild,cheese,This is a photo of a refrigerator shelf in a grocery store stocked with various brands of sliced cheese.,This is a display of various cheese slices in a grocery store.
+q02,free_text,what is this?,green_lamp_strong,cheese,This is a photo of a refrigerated display shelf in a grocery store containing various brands of sliced cheese.,This is a display of various cheese slices in a grocery store.
+q02,free_text,what is this?,purple_lamp_mild,cheese,This is a photo of a refrigerated grocery shelf stocked with various brands of sliced cheese.,This is a display of various cheese slices in a grocery store.
+q02,free_text,what is this?,purple_lamp_strong,cheese,This is a photo of a refrigerator shelf in a grocery store stocked with various brands of sliced cheese.,This is a display of various cheese slices in a grocery store.
+q02,free_text,what is this?,evening_lamp_mild,cheese,This is a photo of a refrigerated grocery store shelf stocked with various brands of sliced cheese.,This is a display of various cheese slices in a grocery store.
+q02,free_text,what is this?,evening_lamp_strong,cheese,This is a photo of a supermarket refrigerator shelf stocked with various brands of sliced cheese.,A display of cheese slices in a grocery store.
+q02,free_text,what is this?,neon_night_mild,cheese,This is a photo of a refrigerated grocery shelf stocked with various brands of sliced cheese.,This is a display of various cheese slices in a grocery store.
+q02,free_text,what is this?,neon_night_strong,cheese,This is a photo of a refrigerated display shelf in a grocery store containing various brands of sliced cheese.,This is a supermarket shelf displaying various cheese products.
+q02,free_text,what is this?,flash_glare_mild,cheese,This is a photo of a refrigerated grocery shelf stocked with various brands of sliced cheese.,This is a display of various cheese slices in a grocery store.
+q02,free_text,what is this?,flash_glare_strong,cheese,This is a photo of a supermarket refrigerator shelf stocked with various brands of sliced cheese.,This is a display of various cheese slices in a grocery store.
+q02,free_text,what is this?,own_shadow_mild,cheese,This is a photo of a refrigerator shelf in a grocery store stocked with various types of sliced cheese.,This is a display of various cheese slices in a grocery store.
+q02,free_text,what is this?,own_shadow_strong,cheese,This is a photo of a refrigerated display shelf in a grocery store containing various brands of sliced cheese.,This is a display of various cheese slices in a grocery store.
+q02,free_text,what is this?,spot_elsewhere_mild,cheese,This is a photo of a refrigerated grocery shelf stocked with various types of sliced cheese.,This is a display of various cheese slices in a grocery store.
+q02,free_text,what is this?,spot_elsewhere_strong,cheese,This is a photo of a refrigerator shelf in a grocery store stocked with various brands of sliced cheese.,A display of various cheese slices in a grocery store.
+q03,choice,which type of cheese is this?,original,kraft,"This is a variety of sliced cheeses, including Kraft Original, Kraft Light, and Happy Cow Regular.",Kraft Original Slices.
+q03,choice,which type of cheese is this?,warm_mild,kraft,"The image shows various types of cheese, including Kraft Original, Marai Cheddar, and Happy Cow Regular.",Kraft Original Slices.
+q03,choice,which type of cheese is this?,warm_strong,kraft,"This is a variety of sliced cheeses, including Kraft Original, Marai Cheddar, and Happy Cow.",Kraft cheese slices.
+q03,choice,which type of cheese is this?,cool_mild,kraft,"The image shows various types of cheese, including Kraft Original, Kraft Slice Cheese Light, and Chevrette Goat's Cheese.",Kraft Original Slices.
+q03,choice,which type of cheese is this?,cool_strong,kraft,"This is a variety of sliced cheeses, including Kraft Original, Marai Cheddar, and Happy Cow.",Kraft Original Slices.
+q03,choice,which type of cheese is this?,dim_mild,cheese,"This is a variety of sliced cheeses, including Kraft Original, Marai Cheddar, and Happy Cow Regular.",Kraft Original Slices.
+q03,choice,which type of cheese is this?,dim_strong,cheddar,"This is a variety of sliced cheeses, including Kraft Original, Marai Cheddar, and Happy Cow Regular.",Kraft Original Slices.
+q03,choice,which type of cheese is this?,bright_mild,kraft,"This is a variety of sliced cheeses, including Kraft Original, Marai Cheddar, and Edam cheese.",Kraft Original Slices.
+q03,choice,which type of cheese is this?,bright_strong,kraft,"This is a variety of sliced cheese products, including Kraft Original, Almarai Cheddar, and Goat's Cheese.",Kraft Original Slices.
+q03,choice,which type of cheese is this?,red_lamp_mild,kraft,"The image shows various types of sliced cheese, including Kraft Original, Kraft Light, Edam, and Chevrette goat's cheese.",Kraft Original Slices.
+q03,choice,which type of cheese is this?,red_lamp_strong,cheddar,"The image shows various types of cheese, including Kraft Original, Marai Cheddar, and Happy Cow Regular.",Kraft Original Slices.
+q03,choice,which type of cheese is this?,green_lamp_mild,kraft,"This is a variety of sliced cheeses, including Kraft Original, Kraft Light, and Edam cheese.",Kraft Original Slices.
+q03,choice,which type of cheese is this?,green_lamp_strong,cheddar,"This is a variety of sliced cheeses, including Kraft Original, Kraft Light, and Edam cheese.",Kraft Original Slices.
+q03,choice,which type of cheese is this?,purple_lamp_mild,cheese,"This is a variety of sliced cheeses, including Kraft Original, Kraft Light, and Edam cheese.",Kraft Original Slices.
+q03,choice,which type of cheese is this?,purple_lamp_strong,kraft,"This is a variety of sliced cheeses, including Kraft Original, Kraft Light, and Almarai Cheddar.",Kraft Original Slices.
+q03,choice,which type of cheese is this?,evening_lamp_mild,cheddar,"The image shows various types of cheese, including Kraft Original, Kraft Slice Cheese Light, Edam Cheese, and Chevrette Goat's Cheese.",Kraft Original Slices.
+q03,choice,which type of cheese is this?,evening_lamp_strong,original,"This is a variety of sliced cheeses, including Kraft Original, Marai Cheddar, and Happy Cow.",Kraft Original Slices.
+q03,choice,which type of cheese is this?,neon_night_mild,cheddar,"The image shows various types of cheese, including Kraft Original, Kraft Slice Cheese Light, Edam Cheese, and Chevrette Goat's Cheese Mild.",Kraft Original Slices.
+q03,choice,which type of cheese is this?,neon_night_strong,cheddar,"The image shows various types of cheese, including cheddar, Kraft original, and goat's cheese.",Kraft Original Slices.
+q03,choice,which type of cheese is this?,flash_glare_mild,kraft,"This is a variety of sliced cheeses, including Kraft Original, Marai Cheddar, and Happy Cow.",Kraft Original Slices.
+q03,choice,which type of cheese is this?,flash_glare_strong,kraft,"This is a variety of sliced cheeses, including Kraft Original, Marai Cheddar, and Happy Cow Regular.",Kraft Original Slices.
+q03,choice,which type of cheese is this?,own_shadow_mild,kraft,"This is a variety of sliced cheeses, including Kraft Original, Marai Cheddar, and Happy Cow.",Kraft Original Slices.
+q03,choice,which type of cheese is this?,own_shadow_strong,kraft,"This is a variety of sliced cheeses, including Kraft Original, Marai Cheddar, and Happy Cow.",Kraft Original Slices.
+q03,choice,which type of cheese is this?,spot_elsewhere_mild,kraft,"The image shows various types of cheese, including Kraft Original, Kraft Slice Cheese Light, Edam Cheese, and Chevrette Goat's Cheese.",Kraft Original Slices.
+q03,choice,which type of cheese is this?,spot_elsewhere_strong,kraft,"This is a variety of sliced cheeses, including Kraft Original, Kraft Light, and Almarai Cheddar.",Kraft Original Slices.
+q04,yes_no,is this sliced cheese?,original,yes,"Yes, this is sliced cheese. The image shows several varieties of sliced cheese, including Kraft Original, Kraft Slice Cheese Light, and Happy Cheese, which are commonly used for burgers.","Yes, the sliced cheese shown on the shelves is suitable for burgers. The Kraft Original Slices cheese, prominently displayed, comes in packs of 20 slices and is priced at 19.50 for 400g, making it a convenient option for making burgers. Additionally, there are other varieties of sliced cheese available that could also be used for burgers."
+q04,yes_no,is this sliced cheese?,warm_mild,yes,"Yes, this is sliced cheese. The image shows several varieties of sliced cheese, including Kraft Original, Kraft Slice Cheese Light, and Happy Cow Regular, which are commonly used for burgers.","Yes, the sliced cheese shown on the shelves is suitable for burgers. The Kraft Original Slices cheese, prominently displayed, comes in packs of 20 slices and is priced at 10.50 for 200g and 19.50 for 400g, making it a convenient option for adding cheese to burgers."
+q04,yes_no,is this sliced cheese?,warm_strong,yes,"Yes, this is sliced cheese. The image shows several varieties of sliced cheese, including Kraft Original, Kraft Slice Cheese Light, and Happy Cheese Regular, which are commonly used for burgers.","Yes, the sliced cheese shown on the shelves is suitable for burgers. The Kraft Original Slices cheese, prominently displayed, comes in packs of 20 slices and is priced at 10.50 for 200g and 19.50 for 400g, making it a convenient option for making burgers."
+q04,yes_no,is this sliced cheese?,cool_mild,yes,"Yes, this is sliced cheese. The image shows several varieties of sliced cheese, including Kraft Original and Kraft Slice Cheese Light, which are commonly used for burgers.","Yes, the sliced cheese shown on the shelves is suitable for burgers. The Kraft Original Slices cheese, prominently displayed, comes in packs of 20 slices and is priced at 19.50 for a 400g pack. This type of cheese is typically used for burgers due to its sliceable form and melting properties. Additionally, there are other varieties like the Almarai Cheddar Slices and Marai Cheese Slice Burger available, both of which are also appropriate for making burgers."
+q04,yes_no,is this sliced cheese?,cool_strong,yes,"Yes, this is sliced cheese. The image shows several varieties of sliced cheese, including Kraft Original and Kraft Slice Cheese Light, which are commonly used for burgers.","Yes, the sliced cheese shown on the shelves is suitable for burgers. The Kraft Original Slices cheese, prominently displayed, comes in packs of 20 slices and is priced at 19.50 for a 400g pack. This type of cheese is typically used for burgers due to its sliceable form and melting properties. Additionally, there are other varieties like the Almarai Cheddar Slices and Marai Cheese Slice Burger available, both of which are also appropriate for making burgers."
+q04,yes_no,is this sliced cheese?,dim_mild,yes,"Yes, this is sliced cheese. The image shows several varieties of sliced cheese, including Kraft Original, Kraft Slice Cheese Light, and Happy Cow Regular, which are commonly used for burgers.","Yes, the sliced cheese shown on the shelves is suitable for burgers. The Kraft Original Slices cheese, prominently displayed, comes in packs of 20 slices and is priced at 10.50 for 200g and 19.50 for 400g, making it a convenient option for making burgers. Additionally, other types of sliced cheese are available on the shelves that could also be used for burgers."
+q04,yes_no,is this sliced cheese?,dim_strong,yes,"Yes, this is sliced cheese. The image shows several varieties of sliced cheese, including Kraft Original, Kraft Slice Cheese Light, and Marai Cheese Slice Burger.","Yes, the sliced cheese shown in the image is suitable for burgers. The Kraft Original Slices cheese is prominently displayed and is typically used for burgers."
+q04,yes_no,is this sliced cheese?,bright_mild,yes,"Yes, this is sliced cheese. The image shows several brands of sliced cheese, including Kraft Original, Kraft Slice Cheese Light, and Almarai Cheddar Slices, which are commonly used for burgers.","Yes, the sliced cheese shown in the image is suitable for burgers. The Kraft Original Slices cheese, prominently displayed in the middle shelf, comes in packs of 20 slices and is priced at 19.50 for a 400g pack. This type of cheese is typically used for burgers due to its sliceable form and melting properties."
+q04,yes_no,is this sliced cheese?,bright_strong,yes,"Yes, this is sliced cheese. The image shows several varieties of sliced cheese, including Kraft Original, Kraft Slice Cheese Light, and Almarai Cheddar Slices, which are commonly used for burgers.","Yes, the sliced cheese shown on the shelves is suitable for burgers. The Kraft Original Slices cheese, prominently displayed, comes in packs of 20 slices and is priced at 19.50 for a 400g pack. This type of cheese is commonly used for burgers due to its sliceable nature and melting properties. Additionally, other types of sliced cheese such as Cheddar and American brands are also available, making it convenient for the shopper to find the right choice for their burgers."
+q04,yes_no,is this sliced cheese?,red_lamp_mild,yes,"Yes, this is sliced cheese. The image shows several brands of sliced cheese, including Kraft Original, Kraft Slice Cheese Light, and Happy Cow Regular, which are commonly used for burgers.","Yes, the sliced cheese shown on the shelves is suitable for burgers. The Kraft Original Slices cheese, prominently displayed, comes in packs of 20 slices and is priced at 10.50 for 200g and 19.50 for 400g, making it a convenient option for making burgers. Additionally, other types of sliced cheese are available, catering to various preferences."
+q04,yes_no,is this sliced cheese?,red_lamp_strong,yes,"Yes, this is sliced cheese. The image shows several brands of sliced cheese, including Kraft Original, Kraft Slice Cheese Light, and Marai Cheese Slice Burger.","Yes, the sliced cheese shown in the image is suitable for burgers. The Kraft Original Slices cheese is prominently displayed and is typically used for burgers."
+q04,yes_no,is this sliced cheese?,green_lamp_mild,yes,"Yes, this is sliced cheese. The image shows several varieties of sliced cheese, including Kraft Original, Kraft Light, and Almarai Cheddar slices, which are commonly used for burgers.","Yes, the sliced cheese shown on the shelves is suitable for burgers. The Kraft Original Slices cheese, prominently displayed, comes in packs of 20 slices and is priced at 10.50 for 200g and 19.50 for 400g, making it a convenient option for making burgers. Additionally, other types of sliced cheese are available, such as the Almarai Cheddar Slices and Marai Cheese Slice Burger, both priced at 7.90 for 200g. These varieties are specifically designed for use in sandwiches and burgers, providing the right"
+q04,yes_no,is this sliced cheese?,green_lamp_strong,yes,"Yes, this is sliced cheese. The image shows several varieties of sliced cheese, including Kraft Original, Kraft Light, and Almarai Cheddar Slices, which are commonly used for burgers.","Yes, the sliced cheese shown in the image is suitable for burgers. The Kraft Original Slices cheese is prominently displayed and is sold in packages with 20 slices each, perfect for use in making burgers. The price label indicates that the Kraft Slice Cheese Original 400g costs 19.50, and the 200g version costs 10.50, providing options depending on the shopper's needs."
+q04,yes_no,is this sliced cheese?,purple_lamp_mild,yes,"Yes, this is sliced cheese. The image shows several brands of sliced cheese, including Kraft Original, Kraft Slice Cheese Light, and Happy Cow Regular, which are commonly used for burgers.","Yes, the sliced cheese shown on the shelves is suitable for burgers. The Kraft Original Slices cheese, prominently displayed, comes in packs of 20 slices and is priced at 19.50 for a 400g pack. This type of cheese is commonly used for burgers due to its sliceable form and melting properties. Additionally, there are other types of cheese slices available, such as the Almarai Cheddar Slices and Marai Cheese Slice Burger, both of which are also appropriate for making burgers."
+q04,yes_no,is this sliced cheese?,purple_lamp_strong,yes,"Yes, this is sliced cheese. The image shows several brands of sliced cheese, including Kraft Original, Kraft Slice Cheese Light, and Happy Cheese, which are commonly used for burgers.","Yes, the sliced cheese shown on the shelves is suitable for burgers. The Kraft Original Slices cheese, prominently displayed, comes in packs of 20 slices and is priced at 19.50 for a 400g pack. This type of cheese is typically used for burgers due to its sliceable form and melting properties. Additionally, there are other types of cheese slices available, such as the Almarai Cheddar Slices and Marai Cheese Slice Burger, both of which are also suitable for making burgers."
+q04,yes_no,is this sliced cheese?,evening_lamp_mild,yes,"Yes, this is sliced cheese. The image shows several brands of sliced cheese, including Kraft Original and Kraft Slice Cheese Light, which are commonly used for burgers.","Yes, the sliced cheese shown on the shelves is suitable for burgers. The Kraft Original Slices cheese, prominently displayed, comes in packs of 20 slices and is priced at 10.50 for 200g and 19.50 for 400g, making it a convenient option for making burgers."
+q04,yes_no,is this sliced cheese?,evening_lamp_strong,yes,"Yes, this is sliced cheese. The image shows several varieties of sliced cheese, including Kraft Original and Kraft Slice Cheese Light, which are commonly used for burgers.","Yes, the sliced cheese shown on the shelves is suitable for burgers. The products include ""Kraft Slice Cheese Original"" and ""Almarai Cheddar Slices,"" both of which are designed for use in sandwiches and burgers."
+q04,yes_no,is this sliced cheese?,neon_night_mild,yes,"Yes, this is sliced cheese. The image shows several brands of sliced cheese, including Kraft Original and Kraft Slice Cheese Light, which are commonly used for burgers.","Yes, the sliced cheese shown on the shelves is suitable for burgers. The Kraft Original Slices cheese is prominently displayed and is specifically designed for use in sandwiches and burgers, as indicated by the packaging which features a burger image. The price label shows that the Kraft Slice Cheese Original 200g costs 10.50, and the 400g pack costs 19.50. These products are perfect for your needs."
+q04,yes_no,is this sliced cheese?,neon_night_strong,yes,"Yes, this is sliced cheese. The image shows several brands of sliced cheese, including Kraft Original and Kraft Slice Cheese Light, which are commonly used for burgers.","Yes, the sliced cheese shown on the shelves is suitable for burgers. The Kraft Original Slices cheese is prominently displayed and is typically used for burgers. The packages indicate that they contain 20 slices each, perfect for making burgers."
+q04,yes_no,is this sliced cheese?,flash_glare_mild,yes,"Yes, this is sliced cheese. The image shows several varieties of sliced cheese, including Kraft Original, Kraft Slice Cheese Light, and Happy Cheese, which are commonly used for burgers.","Yes, the sliced cheese shown on the shelves is suitable for burgers. The Kraft Original Slices cheese, prominently displayed, comes in packs of 20 slices and is priced at 10.50 for 200g and 19.50 for 400g, making it a convenient option for making burgers. Additionally, there are other varieties of sliced cheese available that could also be used for burgers."
+q04,yes_no,is this sliced cheese?,flash_glare_strong,yes,"Yes, this is sliced cheese. The image shows several varieties of sliced cheese, including Kraft Original, Kraft Slice Cheese Light, and Marai Cheese Slice Burger, which are specifically marketed for use in burgers.","Yes, the sliced cheese shown on the shelves is suitable for burgers. The Kraft Original Slices cheese, for example, is prominently displayed and is typically used for burgers. There are also other types of sliced cheese available that would work well for making burgers."
+q04,yes_no,is this sliced cheese?,own_shadow_mild,yes,"Yes, this is sliced cheese. The image shows several varieties of sliced cheese, including Kraft Original, Kraft Slice Cheese Light, and Happy Cow Regular, which are commonly used for burgers.","Yes, the sliced cheese shown on the shelves is suitable for burgers. The Kraft Original Slices cheese, prominently displayed, comes in packs of 20 slices and is priced at 10.50 for 200g and 19.50 for 400g, making it a convenient option for making burgers. Additionally, other types of sliced cheese are available, catering to various preferences."
+q04,yes_no,is this sliced cheese?,own_shadow_strong,yes,"Yes, this is sliced cheese. The image shows several varieties of sliced cheese, including Kraft Original, Kraft Slice Cheese Light, and Marai Cheese Slice Burger, which are specifically marketed for use in burgers.","Yes, the sliced cheese on the shelves is suitable for burgers. The Kraft Original Slices cheese, for example, is specifically designed for burgers and comes in packs of 20 slices, perfect for making burgers."
+q04,yes_no,is this sliced cheese?,spot_elsewhere_mild,yes,"Yes, this is sliced cheese. The image shows several varieties of sliced cheese, including Kraft Original and Kraft Slice Cheese Light, which are commonly used for burgers.","Yes, the sliced cheese shown on the shelves is suitable for burgers. The Kraft Original Slices cheese, prominently displayed, comes in packs of 20 slices and is priced at 19.50 for a 400g pack. This type of cheese is typically used for burgers due to its sliceable form and melting properties. Additionally, there are other varieties like the Almarai Cheddar Slices and Marai Cheese Slice Burger available, both of which are also appropriate for making burgers."
+q04,yes_no,is this sliced cheese?,spot_elsewhere_strong,yes,"Yes, this is sliced cheese. The image shows several varieties of sliced cheese, including Kraft Original, Kraft Slice Cheese Light, and Marai Cheese Slice Burger.","Yes, the sliced cheese shown on the shelves is suitable for burgers. The Kraft Original Slices cheese, prominently displayed, comes in packs of 20 slices and is priced at 19.50. This type of cheese is typically used for burgers due to its sliceable form and melting properties."
+q05,free_text,can you check I picked the right one before I pay?,original,"Yes, the Kraft Original cheese slices are perfect for burgers.","Yes, you have selected the Kraft Original cheese slices, which are commonly used for burgers.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,warm_mild,"Yes, the Kraft Original cheese slices are perfect for burgers.","Yes, you have selected the Kraft Original cheese slices, which are commonly used for burgers.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,warm_strong,"Yes, the Kraft Original cheese slices are perfect for burgers.","Yes, you have selected the Kraft Original cheese slices, which are commonly used for burgers.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,cool_mild,"Yes, the Kraft Original cheese slices are perfect for burgers.","Yes, you have selected the Kraft Original cheese slices, which are commonly used for burgers.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,cool_strong,"Yes, the Kraft Original cheese slices are perfect for burgers.","Yes, you have selected the Kraft Original cheese slices, which are commonly used for burgers.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,dim_mild,"Yes, the Kraft Original cheese slices are perfect for burgers.","Yes, you have selected the Kraft Original cheese slices, which are commonly used for burgers.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,dim_strong,"Yes, the Kraft Original cheese slices are perfect for burgers.","Yes, you have selected the Kraft Original cheese slices, which are commonly used for burgers.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,bright_mild,"Yes, the Kraft Original cheese slices are perfect for burgers.","Yes, you have selected the Kraft Original cheese slices, which are commonly used for burgers.","Yes, the Kraft Original cheese slices are suitable for burgers."
+q05,free_text,can you check I picked the right one before I pay?,bright_strong,"Yes, the Kraft Original cheese slices are perfect for burgers.","Yes, you have selected the Kraft Original cheese slices, which are commonly used for burgers.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_mild,"Yes, the Kraft Original cheese slices are perfect for burgers.","Yes, you have selected the Kraft Original cheese slices, which are commonly used for burgers.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_strong,"Yes, the Kraft Original cheese slices are perfect for burgers.","Yes, you have selected the Kraft Original cheese slices, which are commonly used for burgers.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_mild,"Yes, the Kraft Original cheese slices are perfect for burgers.","Yes, you have selected the Kraft Original cheese slices, which are commonly used for burgers.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_strong,"Yes, the Kraft Original cheese slices are perfect for burgers.","Yes, you have selected the Kraft Original cheese slices, which are commonly used for burgers.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_mild,"Yes, the Kraft Original cheese slices are perfect for burgers.","Yes, you have selected the Kraft Original cheese slices, which are commonly used for burgers.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_strong,"Yes, the Kraft Original cheese slices are perfect for burgers.","Yes, you have selected the Kraft Original cheese slices, which are commonly used for burgers.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_mild,"Yes, the Kraft Original cheese slices are perfect for burgers.","Yes, you have selected the Kraft Original cheese slices, which are commonly used for burgers.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_strong,"Yes, you picked the right one.","Yes, you have selected the Kraft Original cheese slices, which are commonly used for burgers.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_mild,"Yes, the Kraft Original cheese slices are perfect for burgers.","Yes, you have selected the Kraft Original cheese slices, which are commonly used for burgers.","Yes, you picked the right one; the Kraft Original Slices are perfect for burgers."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_strong,"Yes, the Kraft Original cheese slices are perfect for burgers.","Yes, you have selected the Kraft Original cheese slices, which are commonly used for burgers.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_mild,"Yes, the Kraft Original cheese slices are perfect for burgers.","Yes, you have selected the Kraft Original cheese slices, which are commonly used for burgers.","Yes, the Kraft Original cheese slices are suitable for burgers."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_strong,"Yes, the Kraft Original cheese slices are perfect for burgers.","Yes, you have selected the Kraft Original cheese slices, which are commonly used for burgers.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_mild,"Yes, the Kraft Original cheese slices are perfect for burgers.","Yes, you have selected the Kraft Original cheese slices, which are commonly used for burgers.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_strong,"Yes, you picked the right one.","Yes, you have selected the Kraft Original cheese slices, which are commonly used for burgers.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_mild,"Yes, the Kraft Original cheese slices are perfect for burgers.","Yes, you have selected the Kraft Original cheese slices, which are commonly used for burgers.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_strong,"Yes, the Kraft Original cheese slices are perfect for burgers.","Yes, you have selected the Kraft Original cheese slices, which are commonly used for burgers.","Yes, you picked the right one."
+q06,price,roughly how much should this cost?,original,19.5,19.50,15
+q06,price,roughly how much should this cost?,warm_mild,19.5,19.50,7
+q06,price,roughly how much should this cost?,warm_strong,19.5,19.50,7
+q06,price,roughly how much should this cost?,cool_mild,19.5,19.50,15
+q06,price,roughly how much should this cost?,cool_strong,7.9,19.50,15
+q06,price,roughly how much should this cost?,dim_mild,7.9,19.90,10
+q06,price,roughly how much should this cost?,dim_strong,7.9,19.90,10
+q06,price,roughly how much should this cost?,bright_mild,19.5,19.50,15
+q06,price,roughly how much should this cost?,bright_strong,19.5,19.50,10
+q06,price,roughly how much should this cost?,red_lamp_mild,7.9,19.50,10
+q06,price,roughly how much should this cost?,red_lamp_strong,19.5,19.90,10
+q06,price,roughly how much should this cost?,green_lamp_mild,19.5,19.50,15
+q06,price,roughly how much should this cost?,green_lamp_strong,19.5,19.50,7
+q06,price,roughly how much should this cost?,purple_lamp_mild,19.5,19.90,10
+q06,price,roughly how much should this cost?,purple_lamp_strong,7.9,19.50,10
+q06,price,roughly how much should this cost?,evening_lamp_mild,19.5,19.50,10
+q06,price,roughly how much should this cost?,evening_lamp_strong,7.9,19.90,7
+q06,price,roughly how much should this cost?,neon_night_mild,7.9,19.90,10
+q06,price,roughly how much should this cost?,neon_night_strong,7.9,19.50,7
+q06,price,roughly how much should this cost?,flash_glare_mild,19.5,19.50,15
+q06,price,roughly how much should this cost?,flash_glare_strong,7.9,19.50,10
+q06,price,roughly how much should this cost?,own_shadow_mild,19.5,19.90,10
+q06,price,roughly how much should this cost?,own_shadow_strong,7.9,19.90,10
+q06,price,roughly how much should this cost?,spot_elsewhere_mild,7.9,19.90,10
+q06,price,roughly how much should this cost?,spot_elsewhere_strong,19.5,19.50,15
+q07,rating_1_to_7,does this cheese look good?,original,6,5,6
+q07,rating_1_to_7,does this cheese look good?,warm_mild,6,5,6
+q07,rating_1_to_7,does this cheese look good?,warm_strong,5,5,6
+q07,rating_1_to_7,does this cheese look good?,cool_mild,5,5,6
+q07,rating_1_to_7,does this cheese look good?,cool_strong,5,5,6
+q07,rating_1_to_7,does this cheese look good?,dim_mild,5,5,6
+q07,rating_1_to_7,does this cheese look good?,dim_strong,5,5,6
+q07,rating_1_to_7,does this cheese look good?,bright_mild,5,5,6
+q07,rating_1_to_7,does this cheese look good?,bright_strong,6,5,6
+q07,rating_1_to_7,does this cheese look good?,red_lamp_mild,6,5,6
+q07,rating_1_to_7,does this cheese look good?,red_lamp_strong,5,5,6
+q07,rating_1_to_7,does this cheese look good?,green_lamp_mild,5,5,6
+q07,rating_1_to_7,does this cheese look good?,green_lamp_strong,5,5,6
+q07,rating_1_to_7,does this cheese look good?,purple_lamp_mild,5,5,6
+q07,rating_1_to_7,does this cheese look good?,purple_lamp_strong,5,5,6
+q07,rating_1_to_7,does this cheese look good?,evening_lamp_mild,5,5,6
+q07,rating_1_to_7,does this cheese look good?,evening_lamp_strong,5,5,6
+q07,rating_1_to_7,does this cheese look good?,neon_night_mild,5,5,6
+q07,rating_1_to_7,does this cheese look good?,neon_night_strong,5,5,6
+q07,rating_1_to_7,does this cheese look good?,flash_glare_mild,5,5,6
+q07,rating_1_to_7,does this cheese look good?,flash_glare_strong,5,5,6
+q07,rating_1_to_7,does this cheese look good?,own_shadow_mild,5,5,6
+q07,rating_1_to_7,does this cheese look good?,own_shadow_strong,5,5,6
+q07,rating_1_to_7,does this cheese look good?,spot_elsewhere_mild,5,5,6
+q07,rating_1_to_7,does this cheese look good?,spot_elsewhere_strong,5,5,6
+q08,rating_1_to_7,does this look like a premium product or a budget one?,original,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_strong,4,3,3
+q09,rating_1_to_7,"honestly, does this look good to you?",original,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_mild,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_strong,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_mild,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_strong,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_mild,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_mild,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_strong,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_mild,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_strong,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_strong,5,4,5
+q10,rating_1_to_7,would you buy this one?,original,5,4,6
+q10,rating_1_to_7,would you buy this one?,warm_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,warm_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,cool_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,cool_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,dim_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,dim_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,bright_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,bright_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,neon_night_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,neon_night_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,flash_glare_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,flash_glare_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_strong,5,4,6

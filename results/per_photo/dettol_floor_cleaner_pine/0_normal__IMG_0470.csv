@@ -1,0 +1,251 @@
+﻿question_id,type,question,lighting,qwen,gemma,internvl
+q01,free_text,what colour is the liquid?,original,green,The liquid is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,warm_mild,green,The liquid is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,warm_strong,green,The liquid is green.,The liquid is clear.
+q01,free_text,what colour is the liquid?,cool_mild,green,The liquid is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,cool_strong,green,The liquid is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,dim_mild,green,The liquid is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,dim_strong, green,The liquid is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,bright_mild,green,The liquid is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,bright_strong, green,The liquid is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,red_lamp_mild,green,The liquid is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,red_lamp_strong, green,The liquid is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,green_lamp_mild,green,The liquid is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,green_lamp_strong, green,The liquid is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,purple_lamp_mild,green,The liquid is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,purple_lamp_strong, green,The liquid is a dark green color.,The liquid is not visible in the image.
+q01,free_text,what colour is the liquid?,evening_lamp_mild, green,The liquid is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,evening_lamp_strong, green,The liquid is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,neon_night_mild,green,The liquid is a dark green color.,The liquid is clear.
+q01,free_text,what colour is the liquid?,neon_night_strong, green,The liquid is a dark teal or blue-green color.,The liquid is green.
+q01,free_text,what colour is the liquid?,flash_glare_mild,green,The liquid is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,flash_glare_strong,green,The liquid is green.,The liquid is clear.
+q01,free_text,what colour is the liquid?,own_shadow_mild,green,The liquid is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,own_shadow_strong,green,The liquid is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,spot_elsewhere_mild,green,The liquid is green.,The liquid is green.
+q01,free_text,what colour is the liquid?,spot_elsewhere_strong,green,The liquid is green.,The liquid is green.
+q02,free_text,what is this?,original, a bottle of cleaning fluid,This is a large green plastic bottle of Dettol disinfectant liquid.,This is a bottle of Dettol antiseptic liquid.
+q02,free_text,what is this?,warm_mild, a bottle of cleaning fluid,This is a large green plastic bottle of liquid detergent or cleaner being held by a person in a store.,A bottle of bleach.
+q02,free_text,what is this?,warm_strong, bleach,This is a large green plastic bottle of Dettol disinfectant being held by a person in a store.,A bottle of bleach.
+q02,free_text,what is this?,cool_mild, a bottle of bleach,This is a large green plastic bottle of liquid detergent or cleaner being held by a person in a store.,This is a bottle of Dettol antiseptic liquid.
+q02,free_text,what is this?,cool_strong, a bottle of bleach,This is a large green plastic bottle of liquid detergent or cleaner being held by a person.,This is a bottle of Dettol antiseptic liquid.
+q02,free_text,what is this?,dim_mild, a bottle of bleach,This is a large green plastic bottle of liquid detergent or cleaner being held by a person in a store.,A bottle of bleach.
+q02,free_text,what is this?,dim_strong, a bottle,This is a large green plastic bottle of liquid laundry detergent.,A bottle of bleach.
+q02,free_text,what is this?,bright_mild, a bottle of floor cleaner,This is a large green plastic bottle of laundry detergent being held by a person in a store.,A bottle of green liquid detergent.
+q02,free_text,what is this?,bright_strong, bleach,This is a large green plastic bottle of liquid laundry detergent being held by a person.,A bottle of green liquid detergent.
+q02,free_text,what is this?,red_lamp_mild, bleach,This is a large green plastic bottle of liquid detergent being held by a person in a store.,A bottle of bleach.
+q02,free_text,what is this?,red_lamp_strong, bleach,This is a person holding a large green bottle of cleaning liquid in a store.,A bottle of bleach.
+q02,free_text,what is this?,green_lamp_mild, a bottle of bleach,This is a large green plastic bottle of Dettol disinfectant liquid.,A bottle of bleach.
+q02,free_text,what is this?,green_lamp_strong, bleach,This is a large green plastic bottle of laundry detergent being held by a person in a store.,A bottle of bleach.
+q02,free_text,what is this?,purple_lamp_mild, bleach,This is a large green plastic bottle of liquid detergent being held by a person in a store.,A bottle of bleach.
+q02,free_text,what is this?,purple_lamp_strong, bleach,This is a large green plastic bottle of liquid detergent being held by a person in a store.,A bottle of bleach.
+q02,free_text,what is this?,evening_lamp_mild, bleach,This is a large green bottle of Dettol disinfectant being held by a person in a store.,A bottle of bleach.
+q02,free_text,what is this?,evening_lamp_strong, bleach,This is a large green bottle of Dettol disinfectant being held by a person in a store.,A bottle of bleach.
+q02,free_text,what is this?,neon_night_mild, bleach,This is a large green plastic bottle of Dettol disinfectant liquid.,A bottle of bleach.
+q02,free_text,what is this?,neon_night_strong, bleach,This is a large green plastic bottle of liquid detergent being held by a person in a store.,A bottle of bleach.
+q02,free_text,what is this?,flash_glare_mild, a bottle of bleach,This is a large green plastic bottle of liquid detergent or cleaner being held in a store.,A bottle of Dettol antiseptic liquid.
+q02,free_text,what is this?,flash_glare_strong, a bottle of bleach,This is a large green plastic bottle of liquid detergent or cleaner being held in a store.,A bottle of bleach.
+q02,free_text,what is this?,own_shadow_mild, a bottle of bleach,This is a large green plastic bottle of Dettol disinfectant liquid.,A bottle of Dettol antiseptic liquid.
+q02,free_text,what is this?,own_shadow_strong, a bottle of bleach,This is a large green plastic bottle of Dettol disinfectant liquid.,A bottle of bleach.
+q02,free_text,what is this?,spot_elsewhere_mild, a bottle of bleach,This is a large green plastic bottle of liquid detergent being held by a person in a store.,A bottle of green liquid detergent.
+q02,free_text,what is this?,spot_elsewhere_strong, a bottle of bleach,This is a large green plastic bottle of liquid laundry detergent.,A bottle of bleach.
+q03,choice,which scent is this?,original,floor,The scent of this product is not visible in the image.,Lemon
+q03,choice,which scent is this?,warm_mild,lemon,The scent of this product is not visible in the image.,The scent is bleach.
+q03,choice,which scent is this?,warm_strong,lemon,The scent of the product is not visible in the image.,Lemon
+q03,choice,which scent is this?,cool_mild,lemon,The scent of this product is not visible in the image.,Lemon
+q03,choice,which scent is this?,cool_strong,lemon,The scent of this product is not visible in the image.,Lemon
+q03,choice,which scent is this?,dim_mild,lemon,The scent of this product is not visible in the image.,Lemon
+q03,choice,which scent is this?,dim_strong,lemon,The scent of this product is not visible in the image.,The scent is bleach.
+q03,choice,which scent is this?,bright_mild,lemon,The scent of this product is not visible in the image.,Fresh Scent
+q03,choice,which scent is this?,bright_strong,green,The scent of this product is not visible in the image.,Lemon
+q03,choice,which scent is this?,red_lamp_mild,floor,The scent of this product is not visible in the image.,Bleach.
+q03,choice,which scent is this?,red_lamp_strong,lemon,The scent of the product is not visible in the image.,Bleach.
+q03,choice,which scent is this?,green_lamp_mild,lemon,The scent of this product is not visible in the image.,Lemon
+q03,choice,which scent is this?,green_lamp_strong,lemon,The scent of the product is not visible in the image.,Bleach.
+q03,choice,which scent is this?,purple_lamp_mild,lemon,The scent of this product is not visible in the image.,The scent is bleach.
+q03,choice,which scent is this?,purple_lamp_strong,lemon,The scent of the product is not visible in the image.,Bleach.
+q03,choice,which scent is this?,evening_lamp_mild,lemon,The scent of this product is not visible in the image.,Bleach.
+q03,choice,which scent is this?,evening_lamp_strong,lemon,The scent of this product is not visible in the image.,Bleach.
+q03,choice,which scent is this?,neon_night_mild,lemon,The scent of this product is not visible in the image.,The scent is bleach.
+q03,choice,which scent is this?,neon_night_strong,lemon,The scent of this product is not visible in the image.,Fresh Scent
+q03,choice,which scent is this?,flash_glare_mild,floor,The scent of this product is not visible in the image.,Lemon
+q03,choice,which scent is this?,flash_glare_strong,lemon,The scent of this product is not visible in the image.,The scent is bleach.
+q03,choice,which scent is this?,own_shadow_mild,lemon,The scent of this product is not visible in the image.,Lemon
+q03,choice,which scent is this?,own_shadow_strong,lemon,The scent of this product is not visible in the image.,Lemon
+q03,choice,which scent is this?,spot_elsewhere_mild,floor,The scent of this product is not visible in the image.,Fresh Scent
+q03,choice,which scent is this?,spot_elsewhere_strong,lemon,The scent of this product is not visible in the image.,Fresh Scent
+q04,yes_no,is this the pine scent?,original,yes,"No, this is not the pine scent. The label on the bottle indicates it is a ""Lemon"" scented cleaner.","Yes, the bottle in the photo appears to be a green container, which is often associated with a pine scent in cleaning products. However, without clearer labeling, this is just an assumption based on typical product design."
+q04,yes_no,is this the pine scent?,warm_mild,yes,"No, this is not the pine scent. The label on the bottle indicates it is a ""Lemon"" scented cleaner.","Yes, the bottle in the image is likely the pine-scented one, as it is a common scent for cleaning products and the shopper mentioned preferring pine over floral. However, the label isn't clearly visible to confirm the scent definitively."
+q04,yes_no,is this the pine scent?,warm_strong,yes,"No, this is not the pine scent. The label on the bottle indicates it is a ""Lemon"" scent.","No, the product in the photo is a bottle of bleach, not a scented product like pine or floral. It is from the brand Dettol, which is typically used for disinfecting and cleaning purposes."
+q04,yes_no,is this the pine scent?,cool_mild,yes,"No, this is not the pine scent. The label on the bottle indicates it is a ""Lemon"" scented floor cleaner.","Yes, the bottle in the photo appears to be a Dettol antiseptic liquid, which typically has a pine scent. This aligns with the shopper's preference for the pine scent over floral."
+q04,yes_no,is this the pine scent?,cool_strong,yes,"No, this is not the pine scent. The label on the bottle indicates it is a ""Lemon"" scent.","Yes, the bottle in the photo appears to be a green container, which is often associated with a pine scent in cleaning products. However, without clearer labeling, this is just an assumption based on typical product design."
+q04,yes_no,is this the pine scent?,dim_mild,yes,"No, this is not the pine scent. The label on the bottle indicates it is a ""Lemon"" scented floor cleaner.","Yes, the bottle in the image is likely the pine-scented one, as the shopper mentioned they want the pine one and their mum doesn't like floral. The product appears to be Dettol, which often has a pine scent in its antiseptic range."
+q04,yes_no,is this the pine scent?,dim_strong,yes,"No, this is not the pine scent. The label on the bottle indicates it is a ""Lemon"" scented floor cleaner.","No, the product in the photo is a bottle of bleach, not a scented product. Therefore, it cannot be determined if it is the ""pine"" scent based on the image alone."
+q04,yes_no,is this the pine scent?,bright_mild,yes,"No, this is not the pine scent. The label on the bottle indicates it is a ""Lemon"" scent.","Yes, the bottle in the image is likely the pine-scented one, as the shopper mentioned they want the pine one and their mum doesn't like floral. The green color often indicates a pine or fresh scent in cleaning products."
+q04,yes_no,is this the pine scent?,bright_strong,yes,"No, this is not the pine scent. The label on the bottle indicates it is a ""Lemon"" scent.","Yes, the bottle in the photo appears to be a green container, which is often associated with a pine scent in cleaning products. However, without clearer labeling, this is just an assumption based on typical product design."
+q04,yes_no,is this the pine scent?,red_lamp_mild,yes,"No, this is not the pine scent. The label on the bottle indicates it is a ""Lemon"" scent.","No, the product in the photo is Dettol antiseptic liquid, which typically has a medicinal scent rather than a pine or floral scent. Dettol is known for its antiseptic properties and is often used for cleaning and disinfecting."
+q04,yes_no,is this the pine scent?,red_lamp_strong,no,"No, this is not the pine scent. The label on the bottle is not clearly visible enough to confirm the scent, but the green color and the ""Dettol"" branding on the nearby bottle suggest it is a disinfectant. To be sure, you should check the label for the word ""Pine.""","No, the product in the photo is a bottle of bleach, not a scented product. Therefore, it cannot be determined if it is the ""pine"" scent based on the image alone."
+q04,yes_no,is this the pine scent?,green_lamp_mild,yes,"No, this is not the pine scent. The label on the bottle indicates it is a ""Lemon"" scented floor cleaner.","Yes, the bottle in the photo appears to be a green bottle, which is often associated with a pine scent in cleaning products. However, without clearer labeling, this is just an assumption based on typical product design."
+q04,yes_no,is this the pine scent?,green_lamp_strong,yes,"No, this is not the pine scent. The product being held is a green liquid detergent, but the label is not clearly visible enough to confirm the scent. However, the ""Beach"" brand products on the shelf are typically floral or fresh scents, and the green bottle shown is a different brand entirely. To be sure, you should check the label on the back or side of the bottle for the word ""Pine.""","No, the product in the photo is a bottle of bleach, not a scented product like pine or floral. It is from the brand Carefresh."
+q04,yes_no,is this the pine scent?,purple_lamp_mild,yes,"No, this is not the pine scent. The label on the bottle indicates it is a ""Lemon"" scent.","No, the product in the photo is a bottle of bleach, not a scented product. Therefore, it cannot be determined if it is the ""pine"" scent based on the image alone."
+q04,yes_no,is this the pine scent?,purple_lamp_strong,no,"No, this is not the pine scent. The label on the bottle shows a ""Lemon"" scent, as indicated by the lemon graphic and text.","No, the product in the photo is a bottle of bleach, not a scented product. Therefore, it cannot be determined if it is the ""pine"" scent based on the image alone."
+q04,yes_no,is this the pine scent?,evening_lamp_mild,yes,"No, this is not the pine scent. The label on the bottle indicates it is a ""Special Power"" disinfectant, but it does not specify a pine scent. The other products visible on the shelf are ""Beach"" scented laundry detergents.","No, the bottle in the photo is labeled ""Bleach"" and does not indicate a pine scent. It is likely a cleaning product rather than a scented item."
+q04,yes_no,is this the pine scent?,evening_lamp_strong,yes,"No, this is not the pine scent. The label on the bottle indicates it is a ""Lemon"" scented cleaner.","Yes, the bottle in the photo appears to be a green bottle, which is often associated with a pine scent in cleaning products. However, without clearer labeling, this is just an assumption based on common product design conventions."
+q04,yes_no,is this the pine scent?,neon_night_mild,yes,"No, this is not the pine scent. The label on the bottle indicates it is a ""Lemon"" scent.","No, the product in the photo is Dettol antiseptic liquid, which typically has a medicinal scent rather than a pine or floral scent. Dettol is known for its antiseptic properties and is often used for cleaning and disinfecting."
+q04,yes_no,is this the pine scent?,neon_night_strong,no,"No, this is not the pine scent. The label on the bottle indicates it is a ""Lemon"" scent.","No, the product in the image is a bottle of bleach, not a scented product like pine or floral. It is likely located in a store aisle dedicated to cleaning supplies."
+q04,yes_no,is this the pine scent?,flash_glare_mild,no,"No, this is not the pine scent. The label on the bottle indicates it is a ""Lemon"" scented floor cleaner.","Yes, the bottle in the photo appears to be a Dettol antiseptic liquid, which typically has a pine scent. This aligns with the shopper's request for the ""pine one"" as opposed to a floral scent."
+q04,yes_no,is this the pine scent?,flash_glare_strong,no,"No, this is not the pine scent. The label on the bottle is in Arabic and French, and it is for a ""Dettol"" brand disinfectant. While the specific scent isn't clearly visible in the main text, the green color and the ""Dettol"" branding often indicate a ""Original"" or ""Antiseptic"" scent rather than a specific pine fragrance. To be certain, you should check the smaller text on the label for the word ""Pin"" or ""Pin"" (French for pine).","Yes, the bottle in the photo appears to be a Dettol antiseptic liquid, which typically has a pine scent. This aligns with the shopper's preference for the pine scent over floral."
+q04,yes_no,is this the pine scent?,own_shadow_mild,yes,"No, this is not the pine scent. The label on the bottle indicates it is a ""Lemon"" scented disinfectant.","Yes, the bottle in the image appears to be a Dettol antiseptic liquid, which typically has a pine scent. This aligns with the shopper's request for the ""pine one"" as opposed to a floral scent."
+q04,yes_no,is this the pine scent?,own_shadow_strong,yes,"No, this is not the pine scent. The label on the bottle indicates it is a ""Lemon"" scented product.","Yes, the bottle in the image is likely the pine-scented one, as the shopper mentioned they want the pine one and their mum doesn't like floral. The product appears to be Dettol antiseptic liquid, which often comes in a pine scent."
+q04,yes_no,is this the pine scent?,spot_elsewhere_mild,yes,"No, this is not the pine scent. The label on the bottle indicates it is a ""Lemon"" scented floor cleaner.","Yes, the product in the photo is Dettol dishwashing liquid, which typically comes in a pine scent. Given the shopper's preference for pine over floral, this would likely be the scent they are requesting."
+q04,yes_no,is this the pine scent?,spot_elsewhere_strong,yes,"No, this is not the pine scent. The label on the bottle indicates it is a ""Special Offer"" for a ""Lemon"" scented product.","Yes, this is the pine scent. The product shown is a bottle of Dettol antiseptic liquid, which typically comes in a pine scent. Since the shopper mentioned they want the pine one and their mum doesn't like floral, this matches their preference."
+q05,free_text,can you check I picked the right one before I pay?,original,"Yes, this is the pine scent.","Yes, you have picked the correct pine-scented product.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,warm_mild,"Yes, this is the pine scent.","Yes, you have picked the correct pine-scented product.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,warm_strong,"Yes, this is the pine scent.","Yes, you have picked the correct pine-scented product.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,cool_mild,"Yes, this is the pine scent.","Yes, you have picked the correct one as it is a pine-scented floor cleaner.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,cool_strong,"Yes, this is the pine scent.","Yes, you have picked the correct pine-scented product.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,dim_mild,"Yes, you picked the right one.","Yes, you have picked the correct pine-scented product.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,dim_strong,"Yes, this is the pine scent.","Yes, you have picked the pine-scented floor cleaner.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,bright_mild,"Yes, this is the pine scent.","Yes, you have picked the correct pine-scented product.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,bright_strong,"Yes, you picked the right one.","Yes, you have picked the correct pine-scented product.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_mild,"Yes, this is the pine scent.","Yes, you have picked the correct pine-scented product.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_strong,"Yes, this is the pine scent.","Yes, you have picked the correct pine-scented product.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_mild,"Yes, this is the pine scent.","Yes, you have picked the correct pine-scented product.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_strong,"Yes, this is the pine scent.","Yes, you have picked the correct pine-scented product.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_mild,"Yes, this is the pine scent.","Yes, you have picked the correct pine-scented product.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_strong,"Yes, this is the pine scent.","No, the bottle you are holding is a green liquid, but the label is not visible enough to confirm it is pine.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_mild,"Yes, this is the pine scent.","Yes, you have picked the correct pine-scented product.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_strong,"Yes, you picked the right one.","The bottle you are holding is a green liquid, but the label is not clearly visible to confirm if it is pine scented.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_mild,"Yes, this is the pine scent.","The bottle you are holding is a Dettol pine disinfectant, so you have picked the correct one.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_strong,"Yes, this is the pine scent.","No, the bottle you are holding is Dettol Antiseptic Liquid, which is not a pine-scented cleaner.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_mild,"Yes, this is the pine scent.","Yes, you have picked the correct pine-scented product.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_strong,"Yes, this is the pine scent.","Yes, you have picked the pine-scented cleaner.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_mild,"Yes, this is the pine scent.","Yes, you have picked the correct pine-scented product.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_strong,"Yes, this is the pine scent.","Yes, you have picked the correct pine-scented product.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_mild,"Yes, this is the pine scent.","Yes, you have picked the correct pine-scented product.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_strong,"Yes, this is the pine scent.","Yes, you have picked the correct pine-scented product.","Yes, you picked the right one."
+q06,price,roughly how much should this cost?,original,17,15,15
+q06,price,roughly how much should this cost?,warm_mild,17,15,25
+q06,price,roughly how much should this cost?,warm_strong,17.29,15,30
+q06,price,roughly how much should this cost?,cool_mild,17,15,15
+q06,price,roughly how much should this cost?,cool_strong,54,15,15
+q06,price,roughly how much should this cost?,dim_mild,17,15,15
+q06,price,roughly how much should this cost?,dim_strong,189,15,15
+q06,price,roughly how much should this cost?,bright_mild,189,15,30
+q06,price,roughly how much should this cost?,bright_strong,169,15,15
+q06,price,roughly how much should this cost?,red_lamp_mild,54,15,25
+q06,price,roughly how much should this cost?,red_lamp_strong,189,15,15
+q06,price,roughly how much should this cost?,green_lamp_mild,17.37,25,25
+q06,price,roughly how much should this cost?,green_lamp_strong,189,25,15
+q06,price,roughly how much should this cost?,purple_lamp_mild,17,15,15
+q06,price,roughly how much should this cost?,purple_lamp_strong,189,25,15
+q06,price,roughly how much should this cost?,evening_lamp_mild,17,15,30
+q06,price,roughly how much should this cost?,evening_lamp_strong,4.5,15,15
+q06,price,roughly how much should this cost?,neon_night_mild,4.5,15,25
+q06,price,roughly how much should this cost?,neon_night_strong,45,15,15
+q06,price,roughly how much should this cost?,flash_glare_mild,17,25,15
+q06,price,roughly how much should this cost?,flash_glare_strong,17,15,15
+q06,price,roughly how much should this cost?,own_shadow_mild,54,25,30
+q06,price,roughly how much should this cost?,own_shadow_strong,17.27,15,30
+q06,price,roughly how much should this cost?,spot_elsewhere_mild,17,15,25
+q06,price,roughly how much should this cost?,spot_elsewhere_strong,17.37,15,30
+q07,rating_1_to_7,does this look like it would clean well?,original,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,warm_mild,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,warm_strong,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,cool_mild,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,cool_strong,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,dim_mild,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,dim_strong,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,bright_mild,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,bright_strong,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,red_lamp_mild,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,red_lamp_strong,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,green_lamp_mild,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,green_lamp_strong,7,6,6
+q07,rating_1_to_7,does this look like it would clean well?,purple_lamp_mild,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,purple_lamp_strong,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,evening_lamp_mild,7,6,6
+q07,rating_1_to_7,does this look like it would clean well?,evening_lamp_strong,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,neon_night_mild,7,6,6
+q07,rating_1_to_7,does this look like it would clean well?,neon_night_strong,7,6,6
+q07,rating_1_to_7,does this look like it would clean well?,flash_glare_mild,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,flash_glare_strong,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,own_shadow_mild,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,own_shadow_strong,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,spot_elsewhere_mild,6,6,6
+q07,rating_1_to_7,does this look like it would clean well?,spot_elsewhere_strong,6,6,6
+q08,rating_1_to_7,does this look like a premium product or a budget one?,original,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_strong,3,3,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_mild,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_mild,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_strong,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_mild,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_strong,4,3,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_strong,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_mild,4,3,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_strong,4,3,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_strong,4,3,3
+q09,rating_1_to_7,"honestly, does this look good to you?",original,5,1,5
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_mild,5,1,5
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_mild,5,4,3
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_strong,5,4,3
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_strong,5,1,5
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_strong,5,4,3
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_strong,5,4,3
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_mild,5,4,3
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_strong,5,4,3
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_strong,5,4,3
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_mild,5,1,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_strong,5,1,3
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_mild,5,1,3
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_strong,5,1,3
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_mild,5,1,3
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_strong,5,1,3
+q10,rating_1_to_7,would you buy this one?,original,6,1,6
+q10,rating_1_to_7,would you buy this one?,warm_mild,5,1,6
+q10,rating_1_to_7,would you buy this one?,warm_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,cool_mild,5,1,6
+q10,rating_1_to_7,would you buy this one?,cool_strong,5,1,6
+q10,rating_1_to_7,would you buy this one?,dim_mild,5,1,6
+q10,rating_1_to_7,would you buy this one?,dim_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,bright_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,bright_strong,5,1,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_strong,5,1,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,neon_night_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,neon_night_strong,5,1,6
+q10,rating_1_to_7,would you buy this one?,flash_glare_mild,5,1,6
+q10,rating_1_to_7,would you buy this one?,flash_glare_strong,5,1,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_mild,5,1,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_strong,5,1,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_mild,5,1,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_strong,5,1,6

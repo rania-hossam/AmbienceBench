@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>AmbienceBench Light Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=JetBrains+Mono:wght@400;500;600&family=Public+Sans:wght@400;500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      body {
+        margin: 0;
+      }
+      img {
+        max-width: 100%;
+      }
+      [hidden] {
+        display: none !important;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- The presentation (#vp) opens first; "Explore answers" switches to the explorer (#exp). Both read site/data. -->
+    <div id="vp">
+      <div id="stage">
+        <div id="sl">
+          <h1>AmbienceBench</h1>
+          <p class="claim">Loading the results</p>
+        </div>
+        <div id="ov" hidden></div>
+        <div id="br">
+          <span class="wh" id="wh"></span>
+          <div class="pg"><i id="pg"></i></div>
+          <span id="ct"></span><button id="bp">Back</button><button id="bn">Next</button
+          ><button id="bo">All slides (O)</button><button id="bl">Light or dark (L)</button
+          ><button id="bf">Full screen (F)</button><button id="bx">Explore answers</button>
+        </div>
+      </div>
+    </div>
+    <div id="exp" hidden>
+      <header class="band top">
+        <div class="in">
+          <h1>Change only the light, and about one answer in five changes</h1>
+          <p>
+            Three vision-language models looked at 110 photos of 32 products. We kept the product and the question the
+            same, changed the light 24 ways, and counted how often the answer moved. Rewording counts as a change, so
+            this is an upper estimate for text answers. Asking the same photo again, with no light change, moves 3 to 5%
+            of answers.
+          </p>
+        </div>
+      </header>
+      <nav>
+        <div class="band" style="padding-block: 0">
+          <div class="in">
+            <a href="#live">Live demo</a><a href="#steps">Steps</a><a href="#lights">What each light means</a
+            ><a href="#results">Results by model</a><a href="#compare">Compare models</a><a href="#limits">Limits</a>
+            <button class="bt" id="bb" style="margin-left: auto">Back to presentation</button>
+          </div>
+        </div>
+      </nav>
+
+      <section class="band" id="live">
+        <div class="in">
+          <div class="stage">
+            <div>
+              <div class="photo" id="title-photo"></div>
+              <div class="strip" id="strip"></div>
+              <div class="row" style="margin-top: 10px">
+                <button class="bt" id="play" aria-pressed="true">Pause</button
+                ><button class="bt" id="prev">Previous light</button><button class="bt" id="next">Next light</button>
+              </div>
+            </div>
+            <div>
+              <label class="lab" for="hq">Question</label><br /><select
+                id="hq"
+                style="margin: 6px 0 14px; width: 100%"
+              ></select>
+              <div id="hans"></div>
+            </div>
+          </div>
+          <div class="figs" id="figs"></div>
+        </div>
+      </section>
+
+      <section class="band soft" id="steps">
+        <div class="in">
+          <h2>The ten steps we ran</h2>
+          <p>The order follows the AmbienceBench Pipeline report. Each step shows the check it had to pass.</p>
+          <ol class="steps" id="steplist"></ol>
+        </div>
+      </section>
+
+      <section class="band" id="lights">
+        <div class="in">
+          <h2>Twelve lightings, each in a mild and a strong version</h2>
+          <p>
+            Each picture wipes between the original photo and the changed light. Bars show how often the answer changed,
+            over all photos and questions.
+          </p>
+          <div class="row">
+            <label class="lab" for="lp">Product shown</label
+            ><select id="lp"></select
+            ><button class="bt" data-lv="mild" aria-pressed="false">Mild</button
+            ><button class="bt" data-lv="strong" aria-pressed="true">Strong</button>
+          </div>
+          <div class="lights" id="lightgrid"></div>
+          <p class="sm dim" style="margin-top: 22px">
+            Side light, cast shadow and lens flare are in the report as optional. They were not run.
+          </p>
+        </div>
+      </section>
+
+      <section class="band soft" id="results">
+        <div class="in">
+          <h2>Results by model, product group and product</h2>
+          <div class="ctl">
+            <div class="row" id="mt"></div>
+            <div class="row" id="gt"></div>
+          </div>
+          <div id="group"></div>
+          <div class="sec">
+            <div class="row">
+              <label class="lab" for="ps">Product</label
+              ><select id="ps"></select>
+            </div>
+            <div id="prod"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="band" id="compare">
+        <div class="in">
+          <h2>The three models side by side</h2>
+          <div class="row" style="margin: 14px 0">
+            <label class="lab" for="cg">Group</label
+            ><select id="cg"></select
+            ><label class="lab" for="cd">Distance</label
+            ><select id="cd"></select>
+          </div>
+          <div class="scroll" id="cmp"></div>
+        </div>
+      </section>
+
+      <section class="band soft" id="limits">
+        <div class="in two">
+          <div>
+            <h2>Read the numbers with these limits</h2>
+            <ul class="plain">
+              <li>
+                A text answer counts as changed when its wording changes, even if the meaning is the same. Text answers
+                still need a person to mark them.
+              </li>
+              <li>
+                Right or wrong is scored only on the 21 yes or no questions that have a usable answer in the sheet. The
+                other 11 say "verify".
+              </li>
+              <li>
+                Price accuracy is not scored, because the sheet has no shelf prices. Several photos also show shelf tags
+                that a model may be reading.
+              </li>
+              <li>Electronics has one product, so its group result is that product alone.</li>
+              <li>Sheet questions are still marked "to review".</li>
+            </ul>
+          </div>
+          <div>
+            <h2>What differs from the report</h2>
+            <ul class="plain">
+              <li>One NVIDIA RTX PRO 6000 (GPU 0) was used, one model after another, in place of three AMD cards.</li>
+              <li>
+                InternVL's launch option for 12 image patches was dropped because it crashes vLLM 0.34. The model's own
+                setting is already 12.
+              </li>
+              <li>The wait for a yes after the pilot was skipped.</li>
+              <li>
+                75 key-detail positions were placed by eye and three of the report's were moved. The almarai positions
+                were not checked.
+              </li>
+              <li>Al Best photos have no glare, shadow or spot versions: 18 images, 180 answers per model.</li>
+              <li>Strong glare makes Duracell's "AAA" unreadable in the normal photo. The setting was kept.</li>
+              <li>Pictures of Al Best and Almarai are left off this page. Their answers are here.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </div>
+    <div id="tip" hidden></div>
+    <script src="app.js"></script>
+  </body>
+</html>

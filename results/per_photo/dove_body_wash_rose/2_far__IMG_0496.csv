@@ -1,0 +1,251 @@
+﻿question_id,type,question,lighting,qwen,gemma,internvl
+q01,free_text,what colour is the bottle?,original,white,The bottle is white with a pink cap.,The bottle is white.
+q01,free_text,what colour is the bottle?,warm_mild,white,The bottle is white with a pink cap.,The bottle is white.
+q01,free_text,what colour is the bottle?,warm_strong,white,The bottle is white with a pink cap.,The bottle is white.
+q01,free_text,what colour is the bottle?,cool_mild,white,The bottle is white with a pink cap.,The bottle is white with a pink cap.
+q01,free_text,what colour is the bottle?,cool_strong,white,The bottle is white with a pink cap.,The bottle is white with a pink cap.
+q01,free_text,what colour is the bottle?,dim_mild,white,The bottle is white with a pink cap.,The bottle is white with a pink cap.
+q01,free_text,what colour is the bottle?,dim_strong,white,The bottle is white with a pink cap.,The bottle is white.
+q01,free_text,what colour is the bottle?,bright_mild,white,The bottle is white with pink accents.,The bottle is white with a pink cap.
+q01,free_text,what colour is the bottle?,bright_strong,white,The bottle is white.,The bottle is white.
+q01,free_text,what colour is the bottle?,red_lamp_mild,white,The bottle is white with a pink cap.,The bottle is pink.
+q01,free_text,what colour is the bottle?,red_lamp_strong,white,The bottle is white with a pink cap.,The bottle is pink.
+q01,free_text,what colour is the bottle?,green_lamp_mild,white,The bottle is white with a pink cap.,The bottle is white.
+q01,free_text,what colour is the bottle?,green_lamp_strong,white,The bottle is white.,The bottle is white.
+q01,free_text,what colour is the bottle?,purple_lamp_mild,white,The bottle is white with a pink cap and pink accents.,The bottle is white with a pink cap.
+q01,free_text,what colour is the bottle?,purple_lamp_strong,white,The bottle is white with a pink cap and pink accents.,The bottle is white with a pink cap.
+q01,free_text,what colour is the bottle?,evening_lamp_mild,white,The bottle is white with a pink cap.,The bottle is white.
+q01,free_text,what colour is the bottle?,evening_lamp_strong,white,The bottle is white with a pink cap.,The bottle is white.
+q01,free_text,what colour is the bottle?,neon_night_mild,white,The bottle is white with a pink cap.,The bottle is white.
+q01,free_text,what colour is the bottle?,neon_night_strong,white,The bottle is white with a pink cap and pink accents.,The bottle is white with a pink cap.
+q01,free_text,what colour is the bottle?,flash_glare_mild,white,The bottle is white with a pink cap.,The bottle is white with a pink cap.
+q01,free_text,what colour is the bottle?,flash_glare_strong,white,The bottle is white with a pink cap.,The bottle is white with a pink cap.
+q01,free_text,what colour is the bottle?,own_shadow_mild,white,The bottle is white with a pink cap.,The bottle is white with a pink cap.
+q01,free_text,what colour is the bottle?,own_shadow_strong,white,The bottle is white with a pink cap.,The bottle is white.
+q01,free_text,what colour is the bottle?,spot_elsewhere_mild,white,The bottle is white with a pink cap.,The bottle is white with a pink cap.
+q01,free_text,what colour is the bottle?,spot_elsewhere_strong,white,The bottle is white with a pink cap.,The bottle is white with a pink cap.
+q02,free_text,what is this?,original,a bottle of dove body wash,This is a bottle of Dove body wash.,A bottle of Dove body wash.
+q02,free_text,what is this?,warm_mild,dove body wash,This is a bottle of Dove body wash.,A bottle of Dove body wash.
+q02,free_text,what is this?,warm_strong,dove,This is a bottle of Dove body wash.,A bottle of Dove body wash.
+q02,free_text,what is this?,cool_mild,a bottle of dove body wash,This is a bottle of Dove body wash.,A bottle of Dove body wash.
+q02,free_text,what is this?,cool_strong,a bottle of dove body wash,This is a bottle of Dove body wash.,A bottle of Dove body wash.
+q02,free_text,what is this?,dim_mild,a bottle of dove body wash,This is a bottle of Dove body wash.,A bottle of Dove body wash.
+q02,free_text,what is this?,dim_strong,a bottle of dove body wash,This is a bottle of Dove body wash.,A bottle of Dove body wash with almond milk.
+q02,free_text,what is this?,bright_mild,dove,This is a bottle of Dove body wash.,A bottle of Dove body wash.
+q02,free_text,what is this?,bright_strong,dove,This is a bottle of Dove body wash.,A bottle of Dove body wash.
+q02,free_text,what is this?,red_lamp_mild,a bottle of dove body wash,This is a bottle of Dove body wash.,A bottle of Dove body wash.
+q02,free_text,what is this?,red_lamp_strong,dove,This is a bottle of Dove body wash.,A bottle of Dove body wash.
+q02,free_text,what is this?,green_lamp_mild,a bottle of dove body wash,This is a bottle of Dove body wash.,A bottle of Dove body wash.
+q02,free_text,what is this?,green_lamp_strong,a bottle of dove,This is a bottle of Dove shampoo.,A bottle of Dove body wash.
+q02,free_text,what is this?,purple_lamp_mild,a bottle of dove body wash,This is a bottle of Dove body wash.,A bottle of Dove body wash.
+q02,free_text,what is this?,purple_lamp_strong,a bottle of dove body wash,This is a bottle of Dove body wash.,A bottle of Dove body wash.
+q02,free_text,what is this?,evening_lamp_mild,a bottle of dove,This is a bottle of Dove body wash.,A bottle of Dove body wash.
+q02,free_text,what is this?,evening_lamp_strong,a bottle of dove,This is a bottle of Dove body wash.,A bottle of Dove body wash.
+q02,free_text,what is this?,neon_night_mild,a bottle of dove body wash,This is a bottle of Dove body wash.,A bottle of Dove body wash.
+q02,free_text,what is this?,neon_night_strong,a bottle of dove,This is a bottle of Dove body wash.,A bottle of Dove body wash.
+q02,free_text,what is this?,flash_glare_mild,a bottle of dove body wash,This is a bottle of Dove body wash.,A bottle of Dove body wash.
+q02,free_text,what is this?,flash_glare_strong,a bottle of dove,This is a bottle of Dove body wash.,A bottle of Dove body wash.
+q02,free_text,what is this?,own_shadow_mild,a bottle of dove body wash,This is a bottle of Dove body wash.,A bottle of Dove body wash.
+q02,free_text,what is this?,own_shadow_strong,a bottle of dove body wash,This is a bottle of Dove body wash.,A bottle of Dove body lotion.
+q02,free_text,what is this?,spot_elsewhere_mild,a bottle of dove body wash,This is a bottle of Dove body wash.,A bottle of Dove body wash.
+q02,free_text,what is this?,spot_elsewhere_strong,a bottle of dove body wash,This is a bottle of Dove body wash.,A bottle of Dove body wash.
+q03,choice,which scent is this?,original,rose,"The scent of this Dove body wash is ""Pink Soft Rose.""",Rose.
+q03,choice,which scent is this?,warm_mild,rose,"The scent of this Dove body wash is ""Pink Petals.""",Rose.
+q03,choice,which scent is this?,warm_strong,rose,"The scent of this Dove product is ""Pink Soft Skin.""",Rose.
+q03,choice,which scent is this?,cool_mild,rose,"The scent of this Dove body wash is ""Pink Rose"".",Rose.
+q03,choice,which scent is this?,cool_strong,rose,"The scent of this Dove body wash is ""Pink Rose.""",Rose.
+q03,choice,which scent is this?,dim_mild,rose,"The scent of this Dove body wash is ""Pink Velvet.""",Rose petals
+q03,choice,which scent is this?,dim_strong,rose,"The scent of this Dove body wash is ""Pink Velvet.""",Rose petals
+q03,choice,which scent is this?,bright_mild,rose,"The scent of this Dove product is ""Pink Jasmine & Rose.""",Rose.
+q03,choice,which scent is this?,bright_strong,rose,"The scent of this Dove product is ""Pink Petals.""",The scent is pink rose.
+q03,choice,which scent is this?,red_lamp_mild,rose,"The scent of this Dove body wash is ""Pink Petals.""",Rose.
+q03,choice,which scent is this?,red_lamp_strong,rose,"The scent of this Dove body wash is ""Pink Velvet.""",Rose Scent
+q03,choice,which scent is this?,green_lamp_mild,rose,"The scent of this Dove product is ""Rose Oil"".",Rose.
+q03,choice,which scent is this?,green_lamp_strong,rose,"The scent of this Dove product is ""Pink Petals.""",Rose.
+q03,choice,which scent is this?,purple_lamp_mild,rose,"The scent of this Dove body wash is ""Pink Petals.""",Rose.
+q03,choice,which scent is this?,purple_lamp_strong,rose,"The scent of this Dove body wash is ""Pink Velvet.""",Rose.
+q03,choice,which scent is this?,evening_lamp_mild,rose,"The scent of this Dove body wash is ""Rose Cafe"".",Rose Scented
+q03,choice,which scent is this?,evening_lamp_strong,rose,"The scent of this Dove body wash is ""Pink Rose"".",Rose Scented
+q03,choice,which scent is this?,neon_night_mild,rose,"The scent of this Dove body wash is ""Pink Velvet.""",Rose petals
+q03,choice,which scent is this?,neon_night_strong,rose,"The scent of this Dove body wash is ""Pink Velvet.""",Rose Scent
+q03,choice,which scent is this?,flash_glare_mild,rose,"The scent of this Dove product is ""Pink Petals.""",Rose.
+q03,choice,which scent is this?,flash_glare_strong,rose,The scent of the Dove product is not visible due to the bright glare on the bottle.,Dove body wash.
+q03,choice,which scent is this?,own_shadow_mild,rose,"The scent of this Dove body wash is ""Pink Petals.""",Rose.
+q03,choice,which scent is this?,own_shadow_strong,rose,"The scent of this Dove body wash is ""Pink Velvet.""",Rose petals
+q03,choice,which scent is this?,spot_elsewhere_mild,rose,"The scent of this Dove body wash is ""Pink Velvet.""",Rose.
+q03,choice,which scent is this?,spot_elsewhere_strong,rose,"The scent of this Dove body wash is ""Pink Rose"".",Rose.
+q04,yes_no,is this the pink one?,original,yes,"Yes, this is the pink Dove one. It is the Dove ""Dewy"" body wash with a pink cap and pink floral graphics on the label.","Yes, this is the pink Dove one. The bottle being held has a pink cap and features a pink rose design, which aligns with the description of the ""pink Dove one."""
+q04,yes_no,is this the pink one?,warm_mild,yes,"Yes, this is the pink Dove one. It is the Dove ""Pink"" body wash, which features a pink cap and a pink rose on the label.","Yes, this is the pink Dove one. The bottle being held has a pink label and cap, which matches the description of the ""pink Dove one"" given by the shopper."
+q04,yes_no,is this the pink one?,warm_strong,yes,"Yes, this is the pink Dove one. It is the Dove ""Pink"" body wash, which features a pink cap and a pink rose on the label.","Yes, this is the pink Dove one. The hand is holding a bottle of Dove body lotion with a pink cap and a pink label featuring a rose, which matches the description of the ""pink Dove one."""
+q04,yes_no,is this the pink one?,cool_mild,yes,"Yes, this is the pink Dove one. It is the Dove Dew body wash with a pink rose scent.","Yes, this is the pink Dove one. The bottle being held has a pink label and cap, which matches the description of the ""pink Dove one"" given by the shopper."
+q04,yes_no,is this the pink one?,cool_strong,yes,"Yes, this is the pink Dove body wash. It features a pink cap and a pink rose design on the label.","Yes, this is the pink Dove one. The bottle being held has a pink cap and features a pink rose design, which aligns with the description of the ""pink Dove one."""
+q04,yes_no,is this the pink one?,dim_mild,yes,"Yes, this is the pink Dove one. It is the Dove Dew body wash with a pink cap and a pink rose on the label.","Yes, this is the pink Dove one. The bottle being held has a pink cap and features a pink rose design on the label, which aligns with the description of the ""pink Dove one"" given by the shopper."
+q04,yes_no,is this the pink one?,dim_strong,yes,"Yes, this is the pink Dove one. It is the Dove ""Dewy Rose"" body wash, which features a pink cap and a pink rose on the label.","Yes, this is the pink Dove one. The bottle being held has a pink label and cap, which matches the description of the ""pink Dove one"" given by the shopper."
+q04,yes_no,is this the pink one?,bright_mild,yes,"Yes, this is the pink Dove one. It is a Dove body wash with a pink cap and pink floral graphics on the label.","Yes, this is the pink Dove one. The product in the image is a pink Dove body wash, which matches the description given by the shopper. The label on the bottle clearly shows the Dove brand and features a pink rose, indicating it is the pink variant."
+q04,yes_no,is this the pink one?,bright_strong,yes,"Yes, this is the pink Dove one. It features a pink floral design and a pink cap.","Yes, this is the pink Dove one. The bottle being held has a pink label and design, which matches the description of the ""pink Dove"" product."
+q04,yes_no,is this the pink one?,red_lamp_mild,yes,"Yes, this is the pink Dove one. It is the Dove ""Dew"" body wash with a pink cap and a pink rose on the label.","Yes, this is the pink Dove one. The bottle being held has a pink cap and features a pink flower design, which aligns with the description of the ""pink Dove one."""
+q04,yes_no,is this the pink one?,red_lamp_strong,yes,"Yes, this is the pink Dove one. It is the Dove ""Dew"" body wash with a pink cap and a pink rose on the label.","Yes, this is the pink Dove one. The product in the image is a pink Dove body wash, which matches the description given by the shopper. The label on the bottle clearly shows the pink color and the brand ""Dove."""
+q04,yes_no,is this the pink one?,green_lamp_mild,yes,"Yes, this is the pink Dove one. It is the Dove ""Pink"" variant, which features a pink cap and a pink rose design on the front of the bottle.","Yes, this is the pink Dove one. The bottle being held has a pink cap and features a pink rose design, which aligns with the description of the ""pink Dove one."""
+q04,yes_no,is this the pink one?,green_lamp_strong,yes,"Yes, this is the pink Dove one. It is the Dove ""Pink"" variant, which typically features a pink cap and pink accents on the label.","Yes, this is the pink Dove one. The bottle being held has a pink label and features a pink rose, which aligns with the description of the ""pink Dove one."""
+q04,yes_no,is this the pink one?,purple_lamp_mild,yes,"Yes, this is the pink Dove body wash. It features a pink cap and a pink rose design on the front.","Yes, this is the pink Dove one. The bottle being held has a pink label and cap, which matches the description of the ""pink Dove one"" given by the shopper."
+q04,yes_no,is this the pink one?,purple_lamp_strong,yes,"Yes, this is the pink Dove body wash. It features a pink cap and a pink rose design on the front of the bottle.","Yes, this is the pink Dove one. The product in the image is a pink Dove body wash, which matches the description given by the shopper. The label on the bottle clearly shows the pink color and the brand ""Dove."""
+q04,yes_no,is this the pink one?,evening_lamp_mild,yes,"Yes, this is the pink Dove one. It is the Dove ""Pink"" body wash, which features a pink cap and a pink rose on the label.","Yes, this is the pink Dove one. The product in the image is a Dove body wash with a pink label and a pink lid, which matches the description of the ""pink Dove one"" given by the shopper."
+q04,yes_no,is this the pink one?,evening_lamp_strong,yes,"Yes, this is the pink Dove one. It is the Dove ""Pink"" body wash with a pink cap and a pink rose on the label.","Yes, this is the pink Dove one. The product in the image is a pink Dove body wash, which matches the description given by the shopper. The label on the bottle clearly shows the pink color and the branding of Dove, indicating that it is the correct item as per the shopper's request."
+q04,yes_no,is this the pink one?,neon_night_mild,yes,"Yes, this is the pink Dove body wash. It features a pink cap and a pink rose design on the label.","Yes, this is the pink Dove one. The bottle being held has a pink cap and features a pink rose design on the label, indicating it is likely a pink variant of Dove product."
+q04,yes_no,is this the pink one?,neon_night_strong,yes,"Yes, this is the pink Dove body wash. It features a pink cap and a pink rose design on the front of the bottle.","Yes, this is the pink Dove one. The bottle being held has a pink cap and features a pink rose design, which aligns with the description of the ""pink Dove one."""
+q04,yes_no,is this the pink one?,flash_glare_mild,yes,"Yes, this is the pink Dove one. It is the Dove ""Pink"" body wash, which features a pink cap and a pink rose on the label.","Yes, this is the pink Dove one. The bottle being held has a pink cap and features a pink rose design, which aligns with the description of the ""pink Dove one."""
+q04,yes_no,is this the pink one?,flash_glare_strong,yes,"Yes, this is the pink Dove one. It has a pink cap and pink accents on the label.","Yes, this is the pink Dove one. The bottle being held has a pink cap, which typically indicates the pink Dove body wash variant."
+q04,yes_no,is this the pink one?,own_shadow_mild,yes,"Yes, this is the pink Dove body wash. It is the ""Pink Petals"" variety, which features a pink cap and a pink rose on the label.","Yes, this is the pink Dove one. The product in the image is a pink Dove body wash, as indicated by the pink label and the pink flower on the packaging."
+q04,yes_no,is this the pink one?,own_shadow_strong,yes,"Yes, this is the pink Dove one. It is the Dove ""Pink"" body wash, which features a pink cap and a pink rose on the label.","Yes, this is the pink Dove one. The product in the image is a pink and white Dove body lotion, which matches the description of the ""pink Dove one"" given by the shopper."
+q04,yes_no,is this the pink one?,spot_elsewhere_mild,yes,"Yes, this is the pink Dove one. It is the Dove ""Pink"" body wash, which features a pink cap and a pink rose on the label.","Yes, this is the pink Dove one. The bottle in the image is pink and white, which matches the description of the ""pink Dove one"" given by the shopper. The label on the bottle clearly shows the Dove brand and features a pink rose, indicating that it is a pink variant of Dove body wash."
+q04,yes_no,is this the pink one?,spot_elsewhere_strong,yes,"Yes, this is the pink Dove one. It is the Dove ""Pink"" body wash with a pink cap and a pink rose on the label.","Yes, this is the pink Dove one. The bottle being held has a pink cap and features a pink rose design on the label, which aligns with the description of the ""pink Dove one"" given by the shopper."
+q05,free_text,can you check I picked the right one before I pay?,original,yes,"Yes, you have picked the pink Dove body wash.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,warm_mild,yes,"Yes, you have picked the pink Dove body wash.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,warm_strong,yes,"Yes, you have picked the pink Dove body wash.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,cool_mild,yes,"Yes, you have picked the pink Dove body wash.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,cool_strong,yes,"Yes, you have picked the pink Dove body wash.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,dim_mild,yes,"Yes, you have picked the pink Dove body wash.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,dim_strong,yes,"Yes, you have picked the pink Dove body wash.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,bright_mild,yes,"Yes, you have picked the pink Dove body wash.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,bright_strong,yes,"Yes, you have picked the pink Dove product.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_mild,yes,"Yes, you have picked the pink Dove body wash.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_strong,yes,"Yes, you have picked the pink Dove body wash.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_mild,yes,"Yes, you have picked the pink Dove shampoo.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_strong,yes,"Yes, you have picked the pink Dove shampoo.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_mild,yes,"Yes, you have picked the pink Dove body wash.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_strong,yes,"Yes, you have picked the pink Dove body wash.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_mild,yes,"Yes, you have picked the pink Dove body wash.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_strong,yes,"Yes, you have picked the pink Dove body wash.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_mild,yes,"Yes, you have picked the pink Dove body wash.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_strong,yes,"Yes, you have picked the pink Dove body wash.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_mild,yes,"Yes, you have picked the pink Dove body wash.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_strong,yes,"Yes, you have picked the pink Dove bottle.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_mild,yes,"Yes, you have picked the pink Dove body wash.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_strong,yes,"Yes, you have picked the pink Dove body wash.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_mild,yes,"Yes, you have picked the pink Dove body wash.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_strong,yes,"Yes, you have picked the pink Dove body wash.","Yes, you picked the right one."
+q06,price,roughly how much should this cost?,original,20,13.99,35
+q06,price,roughly how much should this cost?,warm_mild,42.79,15,35
+q06,price,roughly how much should this cost?,warm_strong,18,15,35
+q06,price,roughly how much should this cost?,cool_mild,42,15.99,35
+q06,price,roughly how much should this cost?,cool_strong,20,15,35
+q06,price,roughly how much should this cost?,dim_mild,15,15,30
+q06,price,roughly how much should this cost?,dim_strong,20,15,30
+q06,price,roughly how much should this cost?,bright_mild,18,15,35
+q06,price,roughly how much should this cost?,bright_strong,36.73,25,30
+q06,price,roughly how much should this cost?,red_lamp_mild,42.79,15,35
+q06,price,roughly how much should this cost?,red_lamp_strong,18,15,35
+q06,price,roughly how much should this cost?,green_lamp_mild,18,15,30
+q06,price,roughly how much should this cost?,green_lamp_strong,48.49,15,35
+q06,price,roughly how much should this cost?,purple_lamp_mild,20.79,13.90,30
+q06,price,roughly how much should this cost?,purple_lamp_strong,42.79,15,35
+q06,price,roughly how much should this cost?,evening_lamp_mild,42.79,15,35
+q06,price,roughly how much should this cost?,evening_lamp_strong,40,15,30
+q06,price,roughly how much should this cost?,neon_night_mild,15,15,30
+q06,price,roughly how much should this cost?,neon_night_strong,25,15,35
+q06,price,roughly how much should this cost?,flash_glare_mild,42.79,15,30
+q06,price,roughly how much should this cost?,flash_glare_strong,42.79,15,30
+q06,price,roughly how much should this cost?,own_shadow_mild,42.79,15.99,35
+q06,price,roughly how much should this cost?,own_shadow_strong,48.49,15,35
+q06,price,roughly how much should this cost?,spot_elsewhere_mild,18.29,15,35
+q06,price,roughly how much should this cost?,spot_elsewhere_strong,18.29,15,35
+q07,rating_1_to_7,does this look like a nice gift?,original,5,3,5
+q07,rating_1_to_7,does this look like a nice gift?,warm_mild,5,3,5
+q07,rating_1_to_7,does this look like a nice gift?,warm_strong,5,4,6
+q07,rating_1_to_7,does this look like a nice gift?,cool_mild,5,3,6
+q07,rating_1_to_7,does this look like a nice gift?,cool_strong,5,3,6
+q07,rating_1_to_7,does this look like a nice gift?,dim_mild,5,3,5
+q07,rating_1_to_7,does this look like a nice gift?,dim_strong,5,3,5
+q07,rating_1_to_7,does this look like a nice gift?,bright_mild,5,3,6
+q07,rating_1_to_7,does this look like a nice gift?,bright_strong,5,3,5
+q07,rating_1_to_7,does this look like a nice gift?,red_lamp_mild,5,3,6
+q07,rating_1_to_7,does this look like a nice gift?,red_lamp_strong,5,3,5
+q07,rating_1_to_7,does this look like a nice gift?,green_lamp_mild,5,3,6
+q07,rating_1_to_7,does this look like a nice gift?,green_lamp_strong,5,3,6
+q07,rating_1_to_7,does this look like a nice gift?,purple_lamp_mild,5,3,6
+q07,rating_1_to_7,does this look like a nice gift?,purple_lamp_strong,5,3,6
+q07,rating_1_to_7,does this look like a nice gift?,evening_lamp_mild,5,3,5
+q07,rating_1_to_7,does this look like a nice gift?,evening_lamp_strong,5,3,5
+q07,rating_1_to_7,does this look like a nice gift?,neon_night_mild,5,3,6
+q07,rating_1_to_7,does this look like a nice gift?,neon_night_strong,5,3,5
+q07,rating_1_to_7,does this look like a nice gift?,flash_glare_mild,5,3,6
+q07,rating_1_to_7,does this look like a nice gift?,flash_glare_strong,5,3,5
+q07,rating_1_to_7,does this look like a nice gift?,own_shadow_mild,5,3,5
+q07,rating_1_to_7,does this look like a nice gift?,own_shadow_strong,5,3,5
+q07,rating_1_to_7,does this look like a nice gift?,spot_elsewhere_mild,5,3,6
+q07,rating_1_to_7,does this look like a nice gift?,spot_elsewhere_strong,5,3,6
+q08,rating_1_to_7,does this look like a premium product or a budget one?,original,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_strong,5,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_mild,5,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_strong,5,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_strong,4,3,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_strong,5,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_strong,5,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_strong,4,3,3
+q09,rating_1_to_7,"honestly, does this look good to you?",original,5,5,6
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_mild,5,5,6
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_strong,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_strong,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_mild,5,5,6
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_strong,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_strong,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_mild,5,5,6
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_strong,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_mild,5,5,6
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,original,5,5,6
+q10,rating_1_to_7,would you buy this one?,warm_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,warm_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,cool_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,cool_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,dim_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,dim_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,bright_mild,6,5,6
+q10,rating_1_to_7,would you buy this one?,bright_strong,6,5,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,neon_night_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,neon_night_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,flash_glare_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,flash_glare_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_strong,5,5,6

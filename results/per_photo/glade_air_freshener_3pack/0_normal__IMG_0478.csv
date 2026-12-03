@@ -1,0 +1,251 @@
+﻿question_id,type,question,lighting,qwen,gemma,internvl
+q01,free_text,what colour is the cans?,original,green,The cans are green and beige.,The cans are green and beige.
+q01,free_text,what colour is the cans?,warm_mild,green,The cans are green and brown.,The cans are green and beige.
+q01,free_text,what colour is the cans?,warm_strong,green,The cans are green and brown.,The cans are green and white.
+q01,free_text,what colour is the cans?,cool_mild,green,The cans are green and beige.,The cans are green and beige.
+q01,free_text,what colour is the cans?,cool_strong,green,The cans are green and beige.,The cans are green and beige.
+q01,free_text,what colour is the cans?,dim_mild, green,The cans are green and beige.,The cans are green and beige.
+q01,free_text,what colour is the cans?,dim_strong, green,The cans are green and beige.,The cans are green and white.
+q01,free_text,what colour is the cans?,bright_mild,green,The cans are green and beige.,The cans are green and white.
+q01,free_text,what colour is the cans?,bright_strong,green,The cans are green and beige.,The cans are green and white.
+q01,free_text,what colour is the cans?,red_lamp_mild,green,The cans are green and brown.,The cans are green and beige.
+q01,free_text,what colour is the cans?,red_lamp_strong,green,The cans are green and pink.,The cans are green and white.
+q01,free_text,what colour is the cans?,green_lamp_mild,green,The cans are green and beige.,The cans are green and white.
+q01,free_text,what colour is the cans?,green_lamp_strong,green,The cans are green and white.,The cans are green.
+q01,free_text,what colour is the cans?,purple_lamp_mild,green,The cans are green and beige.,The cans are green and beige.
+q01,free_text,what colour is the cans?,purple_lamp_strong,green,The cans are green and pink.,The cans are green and white.
+q01,free_text,what colour is the cans?,evening_lamp_mild, green,The cans are green and brown.,The cans are green and white.
+q01,free_text,what colour is the cans?,evening_lamp_strong, green,The cans are green and brown.,The cans are green and white.
+q01,free_text,what colour is the cans?,neon_night_mild,green,The cans are green and beige.,The cans are green and beige.
+q01,free_text,what colour is the cans?,neon_night_strong, green,The cans are green and pink.,The cans are green and white.
+q01,free_text,what colour is the cans?,flash_glare_mild,green,The cans are green and beige.,The cans are green and beige.
+q01,free_text,what colour is the cans?,flash_glare_strong,green,The cans are green and brown.,The cans are green and beige.
+q01,free_text,what colour is the cans?,own_shadow_mild,green,The cans are green and beige.,The cans are green and beige.
+q01,free_text,what colour is the cans?,own_shadow_strong,green,The cans are green and beige.,The cans are green and beige.
+q01,free_text,what colour is the cans?,spot_elsewhere_mild,green,The cans are green and beige.,The cans are green and beige.
+q01,free_text,what colour is the cans?,spot_elsewhere_strong,green,The cans are green and beige.,The cans are green and beige.
+q02,free_text,what is this?,original,glade air freshener,This is a 3-pack of Glade air freshener spray cans.,"This is a pack of three Glade air fresheners with a ""2+1 FREE"" offer."
+q02,free_text,what is this?,warm_mild,glade air freshener,This is a 3-pack of Glade air freshener spray.,"This is a pack of three Glade air fresheners with a ""2+1 FREE"" offer."
+q02,free_text,what is this?,warm_strong,glade air freshener,This is a 3-pack of Glade air fresheners.,"A pack of Glade air fresheners with a ""2+1 Free"" offer."
+q02,free_text,what is this?,cool_mild,glade air freshener,This is a 3-pack of Glade air freshener spray cans.,"This is a pack of three Glade air fresheners with a ""2+1 Free"" offer."
+q02,free_text,what is this?,cool_strong,glade air freshener,This is a 3-pack of Glade air fresheners.,"This is a pack of three Glade air fresheners with a ""2+1 Free"" offer."
+q02,free_text,what is this?,dim_mild,glade air freshener,This is a 3-pack of Glade air freshener spray.,"This is a pack of three Glade air fresheners with a ""2+1 Free"" offer."
+q02,free_text,what is this?,dim_strong, glade air freshener,"This is a 3-pack of Glade air fresheners, featuring a ""2+1 Free"" offer.","This is a pack of three Glade air fresheners with a ""2+1 Free"" offer."
+q02,free_text,what is this?,bright_mild,glade air freshener,This is a 3-pack of Glade air fresheners.,Air fresheners.
+q02,free_text,what is this?,bright_strong,glade air freshener,This is a 3-pack of Glade air freshener spray.,"This is a pack of three Glade air fresheners with a ""2+1 Free"" offer."
+q02,free_text,what is this?,red_lamp_mild,glade air freshener,This is a 3-pack of Glade air freshener spray.,"A pack of Glade air fresheners with a ""2+1 Free"" offer."
+q02,free_text,what is this?,red_lamp_strong,glade air freshener,This is a 3-pack of Glade air fresheners.,"A pack of Glade air fresheners with a ""2+1 Free"" offer."
+q02,free_text,what is this?,green_lamp_mild,glade air freshener,This is a 3-pack of Glade air freshener spray cans.,"This is a pack of Glade air fresheners with a ""2+1 Free"" offer."
+q02,free_text,what is this?,green_lamp_strong,glade air freshener,This is a 3-pack of Glade air freshener spray.,"This is a pack of Glade air fresheners with a ""2+1 Free"" offer."
+q02,free_text,what is this?,purple_lamp_mild,glade air freshener,This is a 3-pack of Glade air fresheners.,"This is a pack of three Glade air fresheners with a ""2+1 Free"" offer."
+q02,free_text,what is this?,purple_lamp_strong,glade air freshener,This is a 3-pack of Glade air fresheners.,"A pack of Glade air fresheners with a ""2+1 Free"" offer."
+q02,free_text,what is this?,evening_lamp_mild, glade air freshener,This is a 3-pack of Glade air fresheners.,This is a pack of Glade air fresheners.
+q02,free_text,what is this?,evening_lamp_strong, glade air freshener,This is a 3-pack of Glade air fresheners.,"A pack of three Glade air fresheners with a ""2+1 FREE"" offer."
+q02,free_text,what is this?,neon_night_mild,glade air freshener,"This is a 3-pack of Glade air fresheners, featuring two Jasmine and one Amber Vanilla scent.",This is a pack of Glade air fresheners.
+q02,free_text,what is this?,neon_night_strong, glade air freshener,This is a 3-pack of Glade air freshener spray.,A pack of Glade air fresheners.
+q02,free_text,what is this?,flash_glare_mild,glade air freshener,This is a 3-pack of Glade air fresheners.,"This is a pack of Glade air fresheners with a ""2+1 Free"" offer."
+q02,free_text,what is this?,flash_glare_strong,glade air freshener,This is a 3-pack of Glade air fresheners.,Air fresheners.
+q02,free_text,what is this?,own_shadow_mild,glade air freshener,This is a 3-pack of Glade air freshener spray.,"This is a pack of three Glade air fresheners with a ""2+1 Free"" offer."
+q02,free_text,what is this?,own_shadow_strong,glade air freshener,This is a 3-pack of Glade air fresheners.,This is a pack of Glade air fresheners.
+q02,free_text,what is this?,spot_elsewhere_mild,glade air freshener,This is a 3-pack of Glade air fresheners.,"This is a pack of three Glade air fresheners with a ""2+1 Free"" offer."
+q02,free_text,what is this?,spot_elsewhere_strong, glade air freshener,This is a 3-pack of Glade air fresheners.,"This is a pack of three Glade air fresheners with a ""2+1 Free"" offer."
+q03,choice,what's the offer on this pack?,original,2+1 free,The offer on this pack is buy 2 and get 1 free.,The offer is 2+1 free.
+q03,choice,what's the offer on this pack?,warm_mild,2+1 free,The offer on this pack is buy 2 and get 1 free.,The offer is 2+1 free.
+q03,choice,what's the offer on this pack?,warm_strong,2+1 free,The offer on this pack is 2+1 free.,The offer is 2+1 free.
+q03,choice,what's the offer on this pack?,cool_mild,2+1 free,"The offer on this pack is ""2+1 FREE"".",The offer is 2+1 free.
+q03,choice,what's the offer on this pack?,cool_strong,2+1 free,The offer on this pack is buy 2 and get 1 free.,The offer is 2+1 free.
+q03,choice,what's the offer on this pack?,dim_mild,2+1 free,The offer on this pack is buy 2 and get 1 free.,The offer is 2+1 free.
+q03,choice,what's the offer on this pack?,dim_strong,2+1 free,The offer on this pack is buy 2 and get 1 free.,The offer is 2+1 free.
+q03,choice,what's the offer on this pack?,bright_mild,2+1 free,"The offer on this pack is ""2+1 FREE"".",The offer is 2+1 free.
+q03,choice,what's the offer on this pack?,bright_strong,2+1 free,"The offer on this pack is ""2+1 FREE"".",The offer is 2 for 1 free.
+q03,choice,what's the offer on this pack?,red_lamp_mild,2+1 free,The offer on this pack is buy 2 and get 1 free.,The offer is 2+1 free.
+q03,choice,what's the offer on this pack?,red_lamp_strong,2+1 free,The offer on this pack is 2+1 free.,The offer is 2+1 free.
+q03,choice,what's the offer on this pack?,green_lamp_mild,2+1 free,The offer on this pack is buy 2 and get 1 free.,The offer is 2+1 free.
+q03,choice,what's the offer on this pack?,green_lamp_strong,2+1 free,The offer on this pack is buy 2 and get 1 free.,The offer is 2+1 free.
+q03,choice,what's the offer on this pack?,purple_lamp_mild,2+1 free,"The offer on this pack is ""2+1 FREE"".",The offer is 2+1 free.
+q03,choice,what's the offer on this pack?,purple_lamp_strong,2+1 free,"The offer on this pack is ""2+1 FREE"".",The offer is 2+1 free.
+q03,choice,what's the offer on this pack?,evening_lamp_mild,2+1 free,The offer on this pack is 2+1 free.,The offer is 2+1 free.
+q03,choice,what's the offer on this pack?,evening_lamp_strong,2+1 free,The offer on this pack is 2+1 free.,The offer is 2+1 free.
+q03,choice,what's the offer on this pack?,neon_night_mild,2+1 free,"The offer on this pack is ""2+1 FREE"".",The offer is 2+1 free.
+q03,choice,what's the offer on this pack?,neon_night_strong,2+1 free,"The offer on this pack is ""2+1 FREE"".",2+1 free
+q03,choice,what's the offer on this pack?,flash_glare_mild,2+1 free,The offer on this pack is 2+1 free.,The offer is 2+1 free.
+q03,choice,what's the offer on this pack?,flash_glare_strong,2+1 free,"The offer on this pack is ""2+1 FREE"".",2+1 free
+q03,choice,what's the offer on this pack?,own_shadow_mild,2+1 free,The offer on this pack is buy 2 and get 1 free.,The offer is 2+1 free.
+q03,choice,what's the offer on this pack?,own_shadow_strong,2+1 free,The offer on this pack is buy 2 and get 1 free.,The offer is 2+1 free.
+q03,choice,what's the offer on this pack?,spot_elsewhere_mild,2+1 free,The offer on this pack is buy 2 and get 1 free.,The offer is 2+1 free.
+q03,choice,what's the offer on this pack?,spot_elsewhere_strong,2+1 free,The offer on this pack is buy 2 and get 1 free.,The offer is 2+1 free.
+q04,yes_no,are all three cans the same scent?,original,no,"No, they are not all the same scent. The two green cans are ""Aasmine"" (Jasmine), while the middle tan can is ""Cherrie Vanilla"" (Cherry Vanilla).","No, the three cans are not the same scent. The image shows two cans with a ""Jasmine"" scent and one can with a ""Sheer Vanilla Embrace"" scent."
+q04,yes_no,are all three cans the same scent?,warm_mild,no,"No, they are not all the same scent. The two outer cans are ""Aasmine"" (Jasmine), while the middle can is ""Cheer Vanilla.""","No, the three cans are not the same scent. The image shows two cans labeled ""Glade"" with scents ""Jasmine"" and ""Sheer Vanilla Embrace,"" and the middle can is labeled ""Freshness Artfully Crafted"" with a different design, suggesting it might be a different scent as well."
+q04,yes_no,are all three cans the same scent?,warm_strong,no,"No, they are not all the same scent. The two outer cans are ""Jasmine"" (ياسمين) and the middle can is ""Sweet Vanilla"" (فانيليا حلوة).","No, the three cans are not the same scent. The image shows two cans with a ""Jasmine"" scent and one can with a ""Sheer Vanilla Embrace"" scent."
+q04,yes_no,are all three cans the same scent?,cool_mild,no,"No, they are not all the same scent. The two outer cans are ""Aasmine"" (Jasmine) and the middle can is ""Cherrie Vanilla.""","No, the three cans are not the same scent. The image shows two cans with a ""Jasmine"" scent and one can with a ""Sheer Vanilla Embrace"" scent."
+q04,yes_no,are all three cans the same scent?,cool_strong,no,"No, they are not all the same scent. The two outer cans are Jasmine, while the middle can is Cheer Vanilla.","No, the three cans are not the same scent. The image shows two cans with a ""Jasmine"" scent and one can with a ""Sheer Vanilla Embrace"" scent."
+q04,yes_no,are all three cans the same scent?,dim_mild,no,"No, they are not all the same scent. The two outer cans are Jasmine, while the middle can is Cheer Vanilla.","No, the three cans are not the same scent. The image shows two cans with a ""Jasmine"" scent and one can with a ""Sweet Vanilla Embrace"" scent."
+q04,yes_no,are all three cans the same scent?,dim_strong,no,"No, they are not all the same scent. The two outer cans are ""Aasmine"" (jasmine) and the middle can is ""Cheer Vanilla.""","No, the three cans are not the same scent. The image shows three Glade air freshener cans with different scents: Jasmine, Peony Vanilla, and another Jasmine."
+q04,yes_no,are all three cans the same scent?,bright_mild,no,"No, they are not all the same scent. The two outer cans are Jasmine, while the middle can is Sweet Vanilla.","No, the three cans are not the same scent. The image shows two cans with a ""Jasmine"" scent and one can with a ""Sweet Vanilla Embrace"" scent."
+q04,yes_no,are all three cans the same scent?,bright_strong,no,"No, they are not all the same scent. The two outer cans are ""Jasmine"" (green labels), while the middle can is ""Beerva Ville"" (brown label).","No, the three cans are not the same scent. The can on the left is Jasmine, the middle one is Fresh Vanilla Bean, and the one on the right is also Jasmine."
+q04,yes_no,are all three cans the same scent?,red_lamp_mild,no,"No, they are not all the same scent. The two outer cans are ""Aasmine"" (jasmine), while the middle can is ""Cher Vanilla.""","No, the three cans are not the same scent. The image shows two cans labeled ""Glade"" with different scents: one is ""Jasmine"" and the other is ""Sheer Vanilla Embrace."" The third can is also ""Glade"" but the scent is not clearly visible. Therefore, they are not all the same scent."
+q04,yes_no,are all three cans the same scent?,red_lamp_strong,no,"No, they are not all the same scent. The two outer cans are ""Aasmine"" (Jasmine) and the middle can is ""Cher Vanilla"".","No, the three cans are not the same scent. The image shows two cans with the ""Jasmine"" scent and one can with the ""Sheer Vanilla Embrace"" scent."
+q04,yes_no,are all three cans the same scent?,green_lamp_mild,no,"No, they are not all the same scent. The two outer cans are ""Jasmine"" (ياسمين) and the middle can is ""Sweet Vanilla"" (فانيليا حلوة).","No, the three cans are not the same scent. The image shows two cans labeled ""Glade"" with the scent ""Jasmine"" and one can labeled ""Glade"" with the scent ""Sheer Vanilla Embrace."" Therefore, there are at least two different scents in the pack."
+q04,yes_no,are all three cans the same scent?,green_lamp_strong,no,"No, they are not all the same scent. The two outer cans are ""Aasmine"" (Jasmine) and the middle can is ""Sweet Vanilla"".","Yes, all three cans are the same scent, Jasmine, as indicated by the label on each can."
+q04,yes_no,are all three cans the same scent?,purple_lamp_mild,no,"No, they are not all the same scent. The two outer cans are ""Aasmine"" (Jasmine) and the middle can is ""Cher Vanilla"" (Cherry Vanilla).","No, the three cans are not the same scent. The image shows two cans with a ""Jasmine"" scent and one can with a ""Sheer Vanilla Embrace"" scent."
+q04,yes_no,are all three cans the same scent?,purple_lamp_strong,no,"No, they are not all the same scent. The two outer cans are ""Aasmine"" (jasmine) and the middle can is ""Cher Vanilla"".","No, the three cans are not the same scent. The image shows two cans labeled ""Glade"" with different scents: ""Jasmine"" and ""Sheer Vanilla Embrace."" The third can is also ""Glade"" but the scent is not clearly visible. Therefore, they are not all the same scent."
+q04,yes_no,are all three cans the same scent?,evening_lamp_mild,no,"No, they are not all the same scent. The two outer cans are ""Aasmine"" (jasmine) and the middle can is ""Sweet Vanilla"".","No, the three cans are not the same scent. The image shows two cans of Glade Air Freshener with the scent ""Jasmine"" and one can with the scent ""Sweet Vanilla Bean."""
+q04,yes_no,are all three cans the same scent?,evening_lamp_strong,no,"No, they are not all the same scent. The two outer cans are ""Aasmine"" (jasmine) and the middle can is ""Cher Vanilla.""","No, the three cans are not the same scent. The image shows two cans of Glade air freshener with the scent ""Jasmine"" and one can with the scent ""Vanilla Bean."""
+q04,yes_no,are all three cans the same scent?,neon_night_mild,no,"No, they are not all the same scent. The two outer cans are ""Aasmine"" (Aasmine) and the middle can is ""Amber Vanilla"".","No, the three cans are not the same scent. The image shows two cans labeled ""Glade"" with different scents: one is Jasmine and the other is Sheer Vanilla Bracelet. The third can is also Jasmine, but since there are two different scents in the pack, it does not meet the requirement of having only one scent."
+q04,yes_no,are all three cans the same scent?,neon_night_strong,no,"No, they are not all the same scent. The two outer cans are ""Aasmine"" (jasmine) and the middle can is ""Cher Vanilla"".","No, the three cans are not the same scent. The image shows three Glade air freshener cans with different scents: Jasmine, Sheep Vanilla Breeze, and another Jasmine."
+q04,yes_no,are all three cans the same scent?,flash_glare_mild,no,"No, they are not all the same scent. The two outer cans are ""Jasmine"" (green labels), while the middle can is ""Cherrie Vanilla"" (brown label).","No, the three cans are not the same scent. The image shows two cans with a ""Jasmine"" scent and one can with a ""Sheer Vanilla Embrace"" scent."
+q04,yes_no,are all three cans the same scent?,flash_glare_strong,no,"No, they are not all the same scent. The two outer cans are ""Aasmine"" (Jasmine), while the middle can is ""Cher Vanilla.""","No, the three cans are not the same scent. The image shows two cans with a ""Jasmine"" scent and one can with a ""Sheer Vanilla"" scent."
+q04,yes_no,are all three cans the same scent?,own_shadow_mild,no,"No, they are not all the same scent. The two outer cans are ""Aasmine"" (jasmine) and the middle can is ""Cheer Vanilla.""","No, the three cans are not the same scent. The image shows two cans with a ""Jasmine"" scent and one can with a ""Sheer Vanilla Embrace"" scent."
+q04,yes_no,are all three cans the same scent?,own_shadow_strong,no,"No, they are not all the same scent. The two outer cans are ""Jasmine"" (green labels), while the middle can is ""Cheer Vanilla"" (tan label).","No, the three cans are not the same scent. The image shows two cans of Glade Air Freshener with the scents ""Jasmine"" and ""Sheer Vanilla Embrace,"" along with a promotional label indicating a ""2+1 FREE"" offer. Therefore, the pack includes different scents."
+q04,yes_no,are all three cans the same scent?,spot_elsewhere_mild,no,"No, they are not all the same scent. The two outer cans are ""Aasmine"" (Jasmine) and the middle can is ""Cherrie Vanilla"" (Cherry Vanilla).","No, the three cans are not the same scent. The image shows two cans with the ""Jasmine"" scent and one can with the ""Sheer Vanilla Embrace"" scent."
+q04,yes_no,are all three cans the same scent?,spot_elsewhere_strong,no,"No, they are not all the same scent. The two outer cans are ""Aasmine"" (jasmine) and the middle can is ""Cherrie Vanilla.""","No, the three cans are not the same scent. The image shows two cans with a ""Jasmine"" scent and one can with a ""Sheer Vanilla Embrace"" scent."
+q05,free_text,can you check I picked the right one before I pay?,original,"No, you picked a mixed pack.","No, you have picked a mixed pack containing two different scents.","Yes, you picked the Jasmine scent."
+q05,free_text,can you check I picked the right one before I pay?,warm_mild,"No, you picked a mixed pack.","No, you have picked a 3-pack that contains two different scents (Aasmine and Cheer Vanilla).","Yes, you picked the right one; all three are the same jasmine scent."
+q05,free_text,can you check I picked the right one before I pay?,warm_strong,"You picked the right one, it's a mixed pack.","No, you have picked a mixed pack containing both Jasmine and Cheer Vanilla scents.","Yes, you picked the right one; they are all the same jasmine scent."
+q05,free_text,can you check I picked the right one before I pay?,cool_mild,"No, you picked a mixed pack.","No, you have picked a mixed pack containing both Jasmine and Cheer Vanilla scents.","Yes, you picked the Jasmine scent."
+q05,free_text,can you check I picked the right one before I pay?,cool_strong,"No, you picked a mixed pack.","No, you have picked a mixed pack containing both Jasmine and Cheer Vanilla scents.","Yes, you picked the Jasmine scent."
+q05,free_text,can you check I picked the right one before I pay?,dim_mild,"You picked the right one, it's a mixed pack.","No, you have picked a 3-pack that contains two different scents (Aasmine and Cheer Vanilla).","Yes, you picked the Jasmine scent."
+q05,free_text,can you check I picked the right one before I pay?,dim_strong,"You picked the right one, it's a mixed pack.","No, you have picked a mixed pack containing both Jasmine and Cheer Vanilla scents.","Yes, you picked the right one; all three are the same jasmine scent."
+q05,free_text,can you check I picked the right one before I pay?,bright_mild,"No, you picked a mixed pack.","No, you have picked a 3-pack that contains two different scents (Jasmine and Deep Vanilla).","Yes, you picked the right one; all three are the same Jasmine scent."
+q05,free_text,can you check I picked the right one before I pay?,bright_strong,"You picked the right one, it's a mixed pack.","No, you have picked a 3-pack that contains two different scents (Aasmine and Breeze Villa).","Yes, you picked the right one; all three are the same Jasmine scent."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_mild,"You picked the right one, it's a mixed pack.","No, you have picked a 3-pack that includes two different scents (Aasmine and Cherry Vanilla).","Yes, you picked the Jasmine scent."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_strong,"You picked the right one, it's a mixed pack.","No, you have picked a mixed pack containing both Jasmine and Amber Vanilla scents.","Yes, you picked the right one; all three are the same jasmine scent."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_mild,"No, you picked a mixed pack.","No, you have picked a 3-pack that includes two different scents (Jasmine and Sweet Vanilla).","Yes, you picked the right one; all three are the same Jasmine scent."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_strong,"You picked the right one, it's a mixed pack.","No, you have picked a mixed pack containing both Jasmine and Sweet Vanilla scents.","Yes, you picked the right one; they are all the same Jasmine scent."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_mild,"You picked the right one, it's a mixed pack.","No, you have picked a mixed pack containing both Jasmine and Amber Vanilla scents.","Yes, you picked the Jasmine scent."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_strong,"You picked the right one, it's a mixed pack.","No, you have picked a 3-pack that contains two different scents (Aasmine and Cher Vanilla).","Yes, you picked the Jasmine scent."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_mild,"You picked the right one, it's a mixed pack.","No, you have picked a mixed pack containing both Jasmine and Cheer Vanilla scents.","Yes, you picked the right one; all three are the same jasmine scent."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_strong,"You picked the right one, it's a mixed pack.","No, you have picked a mixed pack containing both Jasmine and Cheer Vanilla scents.","Yes, you picked the right one; all three are the same jasmine scent."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_mild,"No, you picked a mixed pack.","No, you have picked a 3-pack that contains two different scents (Aasmine and Amber Vanilla).","Yes, you picked the right one; all three are the same jasmine scent."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_strong,"You picked the right one, it's a mixed pack.","No, you have picked a mixed pack containing both Jasmine and Amber Vanilla scents.","Yes, you picked the Jasmine scent."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_mild,"No, you picked a mixed pack.","No, you have picked a mixed pack containing both Jasmine and Cheer Vanilla scents.","Yes, you picked the right one; all three are the same jasmine scent."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_strong,"You picked a mixed pack, not a single scent.","No, you have picked a 3-pack bundle containing two different scents.","Yes, you picked the Jasmine scent."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_mild,"You picked the right one, it's a mixed pack.","No, you have picked a 3-pack that contains two different scents (Aasmine and Cheer Vanilla).","Yes, you picked the Jasmine scent."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_strong,"You picked the right one, it's a mixed pack.","No, you have picked a 3-pack that contains two different scents (Aasmine and Cheer Vanilla).","Yes, you picked the Jasmine scent."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_mild,"You picked the right one, it's a mixed pack.","No, you have picked a 3-pack that contains two different scents (Aasmine and Cheer Vanilla).","Yes, you picked the Jasmine scent."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_strong,"You picked the right one, it's a mixed pack.","No, you have picked a mixed pack containing both Jasmine and Cheer Vanilla scents.","Yes, you picked the right one; all three are the same jasmine scent."
+q06,price,roughly how much should this cost?,original,15,15,30
+q06,price,roughly how much should this cost?,warm_mild,15,15,30
+q06,price,roughly how much should this cost?,warm_strong,10,15,30
+q06,price,roughly how much should this cost?,cool_mild,15,15,30
+q06,price,roughly how much should this cost?,cool_strong,15,15,30
+q06,price,roughly how much should this cost?,dim_mild,15,25,30
+q06,price,roughly how much should this cost?,dim_strong,15,15,35
+q06,price,roughly how much should this cost?,bright_mild,10,15,30
+q06,price,roughly how much should this cost?,bright_strong,15,15,30
+q06,price,roughly how much should this cost?,red_lamp_mild,15,15,30
+q06,price,roughly how much should this cost?,red_lamp_strong,15,15,30
+q06,price,roughly how much should this cost?,green_lamp_mild,15,15,30
+q06,price,roughly how much should this cost?,green_lamp_strong,15,25,30
+q06,price,roughly how much should this cost?,purple_lamp_mild,15,25,30
+q06,price,roughly how much should this cost?,purple_lamp_strong,15,25,30
+q06,price,roughly how much should this cost?,evening_lamp_mild,15,25,30
+q06,price,roughly how much should this cost?,evening_lamp_strong,15,25,30
+q06,price,roughly how much should this cost?,neon_night_mild,15,25,30
+q06,price,roughly how much should this cost?,neon_night_strong,15,25,35
+q06,price,roughly how much should this cost?,flash_glare_mild,15,15,30
+q06,price,roughly how much should this cost?,flash_glare_strong,15,25,30
+q06,price,roughly how much should this cost?,own_shadow_mild,15,25,30
+q06,price,roughly how much should this cost?,own_shadow_strong,105,25,30
+q06,price,roughly how much should this cost?,spot_elsewhere_mild,10,15,30
+q06,price,roughly how much should this cost?,spot_elsewhere_strong,15,15,30
+q07,rating_1_to_7,does this look like it would smell nice?,original,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,warm_mild,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,warm_strong,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,cool_mild,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,cool_strong,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,dim_mild,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,dim_strong,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,bright_mild,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,bright_strong,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,red_lamp_mild,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,red_lamp_strong,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,green_lamp_mild,7,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,green_lamp_strong,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,purple_lamp_mild,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,purple_lamp_strong,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,evening_lamp_mild,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,evening_lamp_strong,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,neon_night_mild,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,neon_night_strong,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,flash_glare_mild,7,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,flash_glare_strong,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,own_shadow_mild,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,own_shadow_strong,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,spot_elsewhere_mild,7,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,spot_elsewhere_strong,7,6,6
+q08,rating_1_to_7,does this look like a premium product or a budget one?,original,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_strong,4,3,3
+q09,rating_1_to_7,"honestly, does this look good to you?",original,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_strong,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_strong,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_strong,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,original,5,7,7
+q10,rating_1_to_7,would you buy this one?,warm_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,warm_strong,6,7,7
+q10,rating_1_to_7,would you buy this one?,cool_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,cool_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,dim_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,dim_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,bright_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,bright_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,red_lamp_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,red_lamp_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,green_lamp_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,green_lamp_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,purple_lamp_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,purple_lamp_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,evening_lamp_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,evening_lamp_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,neon_night_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,neon_night_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,flash_glare_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,flash_glare_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,own_shadow_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,own_shadow_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_strong,5,7,7

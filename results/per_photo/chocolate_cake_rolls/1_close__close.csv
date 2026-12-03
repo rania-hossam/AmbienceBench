@@ -1,0 +1,257 @@
+﻿question_id,type,question,lighting,qwen,gemma,internvl
+q01,free_text,what colour is the rolls?,original,brown,The rolls are brown.,The rolls are brown.
+q01,free_text,what colour is the rolls?,warm_mild,brown,The rolls are brown.,The rolls are brown.
+q01,free_text,what colour is the rolls?,warm_strong,brown,The rolls are brown.,brown
+q01,free_text,what colour is the rolls?,cool_mild,brown,The rolls are brown.,The rolls are brown.
+q01,free_text,what colour is the rolls?,cool_strong,brown,The rolls are brown.,The rolls are brown.
+q01,free_text,what colour is the rolls?,dim_mild,brown,The rolls are brown.,The rolls are brown.
+q01,free_text,what colour is the rolls?,dim_strong,brown,The rolls are brown.,The rolls are brown.
+q01,free_text,what colour is the rolls?,bright_mild,brown,The rolls are brown.,Brown.
+q01,free_text,what colour is the rolls?,bright_strong,brown,The rolls are brown.,Brown.
+q01,free_text,what colour is the rolls?,red_lamp_mild,brown,The rolls are brown.,The rolls are brown.
+q01,free_text,what colour is the rolls?,red_lamp_strong,brown,The rolls are brown.,Brown.
+q01,free_text,what colour is the rolls?,green_lamp_mild,brown,The rolls are brown.,The rolls are brown.
+q01,free_text,what colour is the rolls?,green_lamp_strong,brown,The rolls are brown.,The rolls are green.
+q01,free_text,what colour is the rolls?,purple_lamp_mild,brown,The rolls are brown.,The rolls are brown.
+q01,free_text,what colour is the rolls?,purple_lamp_strong,brown,The rolls are brown.,The rolls are brown.
+q01,free_text,what colour is the rolls?,evening_lamp_mild,brown,The rolls are brown.,The rolls are brown.
+q01,free_text,what colour is the rolls?,evening_lamp_strong, brown,The rolls are brown.,The rolls are brown.
+q01,free_text,what colour is the rolls?,neon_night_mild,brown,The rolls are brown.,The rolls are brown.
+q01,free_text,what colour is the rolls?,neon_night_strong,brown,The rolls are brown.,The rolls are brown.
+q01,free_text,what colour is the rolls?,flash_glare_mild,brown,The rolls are brown.,The rolls are brown.
+q01,free_text,what colour is the rolls?,flash_glare_strong,brown,The rolls are brown.,The rolls are brown.
+q01,free_text,what colour is the rolls?,own_shadow_mild,brown,The rolls are brown.,The rolls are brown.
+q01,free_text,what colour is the rolls?,own_shadow_strong,brown,The rolls are brown.,The rolls are brown.
+q01,free_text,what colour is the rolls?,spot_elsewhere_mild,brown,The rolls are brown.,The rolls are brown.
+q01,free_text,what colour is the rolls?,spot_elsewhere_strong,brown,The rolls are brown.,The rolls are brown.
+q02,free_text,what is this?,original, chocolate wafer,This is a package of chocolate-covered cannoli.,This is a package of chocolate-covered breadsticks.
+q02,free_text,what is this?,warm_mild, chocolate,This is a package of chocolate-covered cannoli.,This is a pack of chocolate-covered biscotti.
+q02,free_text,what is this?,warm_strong, chocolate,This is a package of chocolate-covered wafer rolls.,This is a chocolate-covered snack bar.
+q02,free_text,what is this?,cool_mild, chocolate wafer,This is a package of chocolate-covered cannoli.,This is a pack of chocolate-covered biscotti.
+q02,free_text,what is this?,cool_strong, chocolate wafer,This is a package of chocolate-covered cannoli.,This is a pack of chocolate-covered biscotti.
+q02,free_text,what is this?,dim_mild, chocolate,This is a package of chocolate-covered cannoli.,This is a pack of chocolate-covered biscotti.
+q02,free_text,what is this?,dim_strong, chocolate,This is a package of chocolate-covered cannoli.,This is a chocolate bar with five pieces.
+q02,free_text,what is this?,bright_mild, chocolate,This is a package of chocolate-covered dates.,This is a package of chocolate-covered breadsticks.
+q02,free_text,what is this?,bright_strong, chocolate,"This is a package of chocolate-covered snacks, likely cookies or biscuits, being held in a store.",This is a package of chocolate-covered snacks.
+q02,free_text,what is this?,red_lamp_mild, chocolate,This is a package of chocolate-covered cannoli.,This is a pack of chocolate-covered biscotti.
+q02,free_text,what is this?,red_lamp_strong, chocolate,"This is a package of chocolate-covered snacks, likely a type of biscuit or wafer, being held in front of a store shelf.",This is a chocolate-covered snack bar.
+q02,free_text,what is this?,green_lamp_mild, chocolate wafer,This is a package of chocolate-covered wafer rolls.,This is a pack of chocolate-covered mochi sticks.
+q02,free_text,what is this?,green_lamp_strong, chocolate,This is a package of chocolate-covered ice cream bars.,This is a pack of mochi ice cream bars.
+q02,free_text,what is this?,purple_lamp_mild, chocolate cake,"This is a package of chocolate-covered snacks, likely a type of traditional sweet or pastry.",This is a package of chocolate-covered breadsticks.
+q02,free_text,what is this?,purple_lamp_strong, chocolate,This is a package of chocolate-covered ice cream bars.,This is a package of chocolate-covered rice cakes.
+q02,free_text,what is this?,evening_lamp_mild, chocolate,This is a package of chocolate-covered wafer rolls.,This is a chocolate-covered snack bar.
+q02,free_text,what is this?,evening_lamp_strong, chocolate,This is a package of chocolate-covered wafer rolls.,This is a package of chocolate-covered ice cream bars.
+q02,free_text,what is this?,neon_night_mild, chocolate cake,"This is a package of chocolate-covered snacks, likely a type of biscuit or cookie.",This is a chocolate-covered snack bar.
+q02,free_text,what is this?,neon_night_strong,chocolate,"This is a package of chocolate-covered snacks, likely cookies or biscuits, being held in front of a store shelf.",This is a chocolate bar with six pieces.
+q02,free_text,what is this?,flash_glare_mild, chocolate cake,This is a package of chocolate-covered wafer rolls.,This is a pack of chocolate-covered biscotti.
+q02,free_text,what is this?,flash_glare_strong, chocolate cake,This is a package of chocolate-flavored ice cream cones.,This is a package of chocolate-covered biscuits.
+q02,free_text,what is this?,own_shadow_mild, chocolate,This is a package of chocolate-covered cannoli.,This is a pack of chocolate-covered biscotti.
+q02,free_text,what is this?,own_shadow_strong, chocolate,This is a package of chocolate-covered cannoli.,This is a pack of chocolate-covered biscotti.
+q02,free_text,what is this?,spot_elsewhere_mild, chocolate wafer,This is a package of chocolate-covered cannoli.,This is a pack of chocolate-covered biscotti.
+q02,free_text,what is this?,spot_elsewhere_strong, chocolate wafer,This is a package of chocolate-covered cannoli.,This is a pack of chocolate-covered biscuits.
+q03,choice,what flavour are these?,original,chocolate,The flavor of these products is not specified on the packaging.,Chocolate
+q03,choice,what flavour are these?,warm_mild,chocolate,These are chocolate-flavored cannoli.,Chocolate
+q03,choice,what flavour are these?,warm_strong,chocolate,These are chocolate-flavored rolled wafers.,Chocolate
+q03,choice,what flavour are these?,cool_mild,chocolate,The flavor of these products is not specified on the packaging.,Chocolate
+q03,choice,what flavour are these?,cool_strong,chocolate,These are chocolate-flavored snacks.,Chocolate
+q03,choice,what flavour are these?,dim_mild,chocolate,These are chocolate-flavored cannoli.,Chocolate
+q03,choice,what flavour are these?,dim_strong,chocolate,The flavor of these products is not specified on the packaging.,Chocolate.
+q03,choice,what flavour are these?,bright_mild,chocolate,These are chocolate-flavored treats.,Chocolate
+q03,choice,what flavour are these?,bright_strong,chocolate,The flavor of these products is not specified on the packaging.,Chocolate
+q03,choice,what flavour are these?,red_lamp_mild,chocolate,These are chocolate-flavored cannoli.,Chocolate
+q03,choice,what flavour are these?,red_lamp_strong,chocolate,The flavor of these products is not specified on the packaging.,Chocolate
+q03,choice,what flavour are these?,green_lamp_mild,chocolate,These are chocolate-flavored snacks.,Chocolate
+q03,choice,what flavour are these?,green_lamp_strong,chocolate,The flavor of these products is not specified on the packaging.,Chocolate
+q03,choice,what flavour are these?,purple_lamp_mild,chocolate,These are chocolate-flavored treats.,Chocolate
+q03,choice,what flavour are these?,purple_lamp_strong,chocolate,The flavor of these products is not specified on the packaging.,Chocolate
+q03,choice,what flavour are these?,evening_lamp_mild,chocolate,The flavor of these products is chocolate.,Chocolate
+q03,choice,what flavour are these?,evening_lamp_strong,chocolate,The flavor of these products is chocolate.,Chocolate
+q03,choice,what flavour are these?,neon_night_mild,chocolate,"Based on the packaging, these are chocolate-flavored treats.",Chocolate
+q03,choice,what flavour are these?,neon_night_strong,chocolate,The flavor of these products is not specified on the packaging.,Chocolate
+q03,choice,what flavour are these?,flash_glare_mild,chocolate,These are chocolate-flavored snacks.,Chocolate
+q03,choice,what flavour are these?,flash_glare_strong,chocolate,These are chocolate-flavored coffee pods.,Chocolate
+q03,choice,what flavour are these?,own_shadow_mild,chocolate,These are chocolate-flavored cannoli.,Chocolate
+q03,choice,what flavour are these?,own_shadow_strong,chocolate,"Based on the packaging, these are chocolate-flavored products.",Chocolate
+q03,choice,what flavour are these?,spot_elsewhere_mild,chocolate,These are chocolate-flavored cannoli.,Chocolate
+q03,choice,what flavour are these?,spot_elsewhere_strong,chocolate,The flavor of these products is not specified on the packaging.,Chocolate
+q04,yes_no,do these contain nuts?,original,no,"No, based on the image provided, there is no visible indication that these products contain nuts. However, because the packaging is partially obscured and does not show a full ingredient list, you should check the back of the package for a complete list of ingredients and any ""may contain"" warnings before purchasing.","Yes, these chocolate-covered items may contain nuts. The packaging does not explicitly state that they are nut-free, and many chocolate products often include nuts as an ingredient. It's best to check with the manufacturer or look for a specific nut-free label if that is a concern."
+q04,yes_no,do these contain nuts?,warm_mild,no,"No, based on the image provided, there is no visible indication on the packaging that these products contain nuts. However, because the packaging is in Arabic and the full ingredient list is not visible, you should check the back of the package for a full list of ingredients and any ""may contain"" warnings before purchasing.","No, the packaging does not indicate that these contain nuts. They appear to be chocolate-covered snacks, but there is no visible nut content or warning on the package in the image. However, it's always best to check the ingredients list to be certain."
+q04,yes_no,do these contain nuts?,warm_strong,no,"No, based on the image provided, there is no visible indication that these products contain nuts. However, because the packaging is in Arabic and the ingredients are not clearly listed in English, you should check the back of the package for a full ingredient list and allergen warnings before purchasing.","No, the packaging does not indicate that these contain nuts. They appear to be chocolate-covered items, possibly breadsticks or similar, but there is no visible nut content or warning on the packaging. However, it's always best to check with the store or manufacturer if you have specific allergies."
+q04,yes_no,do these contain nuts?,cool_mild,no,"I cannot determine if this product contains nuts from the image provided. The packaging does not clearly list ingredients or allergen information in English.
+
+Because the safety of your friend depends on accurate information, you should not purchase this product for them unless you can verify the ingredients. You can try the following:
+
+1.  **Check the back of the package:** Look for a full ingredient list and an ""Allergen"" warning (e.g., ""May contain traces of nuts"").
+2.  **Ask a store employee:** They may be able to help you find the specific product information or contact the manufacturer.
+3.  ","Yes, these chocolate-covered items may contain nuts. The packaging does not explicitly state that they are nut-free, and many chocolate products often include nuts as an ingredient. It's best to check with the manufacturer or look for a specific nut-free label if that is a concern."
+q04,yes_no,do these contain nuts?,cool_strong,no,"No, based on the image provided, there is no visible indication that these products contain nuts. However, because the packaging is in a different language and does not show a full ingredient list, you should check the back of the package for an allergen warning before purchasing.","Yes, these chocolate-covered items may contain nuts. The packaging does not explicitly state that they are nut-free, and many chocolate products often include nuts as an ingredient. It's best to check with the manufacturer or look for a specific nut-free label if that is a concern."
+q04,yes_no,do these contain nuts?,dim_mild,no,"I cannot determine if this product contains nuts from the image provided. To ensure your friend's safety, you must check the ingredient list and allergen warnings on the physical packaging.","Yes, these chocolate-covered items may contain nuts. The packaging does not explicitly state that they are nut-free, and many chocolate products often include nuts as an ingredient. It's best to check with the manufacturer or look for a specific nut-free label if that is a concern."
+q04,yes_no,do these contain nuts?,dim_strong,no,"No, based on the image provided, there is no visible indication that these products contain nuts. However, because the packaging is in a different language and does not show a full ingredient list, you should check the back of the package for an allergen warning before purchasing.","Yes, these chocolate bars may contain nuts. The ingredients on the packaging are not clearly visible, but it is common for chocolate products to include nuts such as peanuts. If your friend has a severe nut allergy, it is best to check the ingredients carefully or choose a different product to ensure safety."
+q04,yes_no,do these contain nuts?,bright_mild,no,"No, based on the visible packaging, there is no indication that these products contain nuts. However, because the ingredients are not fully listed on the front of the package, you should check the back of the label for a full ingredient list and any ""may contain"" warnings before purchasing.","No, the packaging does not indicate that these contain nuts. They appear to be chocolate-covered items, but there is no visible nut content. However, always check the ingredients list for allergens."
+q04,yes_no,do these contain nuts?,bright_strong,no,"No, based on the image provided, there is no visible indication that these products contain nuts. However, because the packaging is partially obscured and the ingredients list is not fully legible, you should check the back of the package for a full ingredient list and any ""may contain"" allergen warnings before purchasing.","No, the packaging does not indicate that these chocolate products contain nuts. They appear to be plain chocolate-covered pretzels. However, always check for any allergen information on the packaging for certainty."
+q04,yes_no,do these contain nuts?,red_lamp_mild,no,"I cannot determine if this product contains nuts from the image provided. To ensure your friend's safety, you must check the ingredient list and allergen warnings on the back of the packaging.","No, the packaging does not indicate that these chocolate-covered items contain nuts. They appear to be chocolate-covered pretzels. However, it's always a good idea to check with the store staff or manufacturer to be certain."
+q04,yes_no,do these contain nuts?,red_lamp_strong,no,"No, based on the image provided, there is no visible indication that these products contain nuts. However, because the packaging is partially obscured and does not show a full ingredient list, you should check the back of the package for a complete list of ingredients and any ""may contain"" warnings before purchasing.","No, the image shows a package of chocolate-covered pretzels. Pretzels themselves do not contain nuts, but it's always a good idea to check the ingredients list on the packaging to ensure there are no nut-based additives or cross-contamination concerns."
+q04,yes_no,do these contain nuts?,green_lamp_mild,no,"No, based on the image provided, there is no visible indication that these products contain nuts. However, because the packaging is in a different language and does not show a full ingredient list, you should check the back of the package for an allergen warning before purchasing.","Yes, these products contain nuts. The packaging shows images of what appear to be chocolate-covered items, which often contain nuts. Additionally, the text on the package is in Thai, and it mentions "" cashew nuts"" (macadamia), indicating that nuts are an ingredient."
+q04,yes_no,do these contain nuts?,green_lamp_strong,no,"No, based on the image provided, there is no visible indication that these products contain nuts. However, because the packaging is in a different language and the ingredients are not clearly listed in English, you should check the back of the package for a full ingredient list and allergen warnings before purchasing.","Yes, these products contain nuts. The packaging indicates that they are chocolate products, and many chocolate products contain nuts such as peanuts or almonds. It's important to check the ingredients list on the packaging to confirm the presence of nuts."
+q04,yes_no,do these contain nuts?,purple_lamp_mild,no,"No, based on the image provided, there is no visible indication that these products contain nuts. However, because the packaging is in a different language and does not show a full ingredient list, you should check the back of the package for an allergen warning before purchasing.","No, the packaging does not indicate that these chocolate items contain nuts. They appear to be plain chocolate-covered items, but it's always a good idea to check the ingredients list to be certain."
+q04,yes_no,do these contain nuts?,purple_lamp_strong,no,"No, based on the image provided, there is no visible indication that these products contain nuts. However, because the packaging is partially obscured and the ingredients are not listed in the photo, you should check the back of the package for a full ingredient list and allergen warnings before purchasing.","No, the packaging does not indicate that these chocolates contain nuts. They appear to be plain chocolate-covered items. However, it's always a good idea to check the ingredients list to be certain."
+q04,yes_no,do these contain nuts?,evening_lamp_mild,no,"No, based on the visible packaging, there is no indication that these products contain nuts. However, because the full ingredient list is not visible, you should check the back of the package for a complete list of ingredients and any ""may contain"" warnings before purchasing.","No, the packaging does not indicate that these contain nuts. They appear to be chocolate-covered items, possibly breadsticks or similar, but there is no visible nut content or warning on the packaging. However, it's always best to check with the store or manufacturer if you have specific concerns about allergens."
+q04,yes_no,do these contain nuts?,evening_lamp_strong,no,"No, based on the image provided, there is no visible indication on the packaging that these products contain nuts. However, because the packaging is in Arabic and the ingredients list is not clearly legible, you should check the back of the package for a full ingredient list and allergen warnings before purchasing.","No, the packaging does not indicate that these chocolate-covered items contain nuts. They appear to be plain chocolate-covered pretzels. However, always check the ingredients list for any potential cross-contamination with nuts."
+q04,yes_no,do these contain nuts?,neon_night_mild,no,"No, based on the image provided, there is no visible indication that these products contain nuts. However, because the packaging is partially obscured and does not show a full ingredient list, you should check the back of the package for a complete list of ingredients and any ""may contain"" warnings before purchasing.","Yes, these chocolate-covered pretzel sticks may contain nuts. Pretzels are often made with nuts, and while the packaging doesn't explicitly state the presence of nuts, it's a common ingredient in pretzels. It's best to check with the manufacturer or look for a nut-free label to be certain."
+q04,yes_no,do these contain nuts?,neon_night_strong,no,"No, based on the image provided, there is no visible indication that these products contain nuts. However, because the packaging is partially obscured and the ingredients are not clearly listed in the photo, you should check the back of the package for a full ingredient list and allergen warnings before purchasing.","Yes, these chocolate bars contain nuts. The packaging indicates that they are peanut chocolates."
+q04,yes_no,do these contain nuts?,flash_glare_mild,no,"I cannot determine if this product contains nuts from the image provided. To ensure your friend's safety, you must check the ingredient list and allergen warnings on the physical packaging.","No, the packaging does not indicate that these contain nuts. They appear to be chocolate-covered items, but there is no visible nut content. However, always check the ingredients list for allergens."
+q04,yes_no,do these contain nuts?,flash_glare_strong,no,"No, based on the image provided, there is no visible indication that these products contain nuts. However, because the packaging is in a different language and the full ingredient list is not visible, you should check the back of the package for an allergen warning before purchasing.","No, the packaging does not indicate that these contain nuts. They appear to be chocolate-covered biscuits or similar items. However, it's always a good idea to check the ingredients list to ensure there are no nut-based ingredients or cross-contamination concerns."
+q04,yes_no,do these contain nuts?,own_shadow_mild,no,"No, based on the image provided, there is no visible indication that these products contain nuts. However, because the packaging is in a different language and does not show a full ingredient list, you should check the back of the package for an allergen warning before purchasing.","Yes, these chocolate-covered items may contain nuts. The packaging does not explicitly state that they are nut-free, and many chocolate products often include nuts as an ingredient. It's best to check with the manufacturer or look for a specific nut-free label if that is a concern."
+q04,yes_no,do these contain nuts?,own_shadow_strong,no,"No, based on the image provided, there is no visible indication that these products contain nuts. However, because the packaging is partially obscured and does not show a full ingredient list, you should check the back of the package for a complete list of ingredients and any ""may contain"" warnings before purchasing.","No, the packaging does not indicate that these chocolate-covered items contain nuts. They appear to be chocolate-covered pretzel sticks. If you have any concerns, it's always best to check with the store staff or the product label for detailed information."
+q04,yes_no,do these contain nuts?,spot_elsewhere_mild,no,"No, based on the image provided, there is no visible indication that these products contain nuts. However, because the packaging is in a different language and does not show a full ingredient list, you should check the back of the package for an allergen warning before purchasing.","No, the packaging does not indicate that these contain nuts. They appear to be chocolate-covered items, possibly breadsticks or similar baked goods, but there is no visible nut content or ingredients listed that suggest the presence of nuts. However, always checking the ingredient list on the packaging is the best way to ensure they are nut-free."
+q04,yes_no,do these contain nuts?,spot_elsewhere_strong,no,"No, based on the image provided, there is no visible indication that these products contain nuts. However, because the packaging is in a different language and does not show a full ingredient list, you should check the back of the package for an allergen warning before purchasing.","No, the packaging does not indicate that these contain nuts. They appear to be chocolate-covered items, possibly breadsticks or similar products, but there is no visible nut content. However, always check the ingredients list for allergens."
+q05,free_text,can you check I picked the right one before I pay?,original,"Yes, this product is nut-free.","The packaging does not list any ingredients, so it is impossible to confirm if this product is nut-free.","Yes, these are chocolate-covered pretzels, not nuts."
+q05,free_text,can you check I picked the right one before I pay?,warm_mild,yes,"The packaging does not list ingredients, so you should check the back of the package for a ""may contain nuts"" warning before purchasing.","Yes, these are chocolate-covered pretzels, which do not contain nuts."
+q05,free_text,can you check I picked the right one before I pay?,warm_strong,yes,The packaging does not clearly state whether the product contains nuts.,"Yes, these are chocolate-covered pretzels, which typically do not contain nuts."
+q05,free_text,can you check I picked the right one before I pay?,cool_mild,yes,I cannot confirm if this product is nut-free as the ingredients are not visible on the packaging.,"Yes, these are chocolate-covered pretzels, not containing nuts."
+q05,free_text,can you check I picked the right one before I pay?,cool_strong,yes,I cannot confirm if this product is nut-free as the ingredients are not visible on the packaging.,"Yes, the product is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,dim_mild,yes,I cannot confirm if this product is nut-free as the ingredients are not visible on the packaging.,"Yes, the package is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,dim_strong,"Yes, this product is nut-free.","The packaging does not list any ingredients, so it is impossible to confirm if this product is nut-free.","Yes, the chocolate bar you picked is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,bright_mild,yes,"The product shown is a pack of chocolate-covered dates, which are typically nut-free, but you should check the specific ingredient list on the back to be certain.","Yes, the product is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,bright_strong,"Yes, this product is nut-free.","The product shown is a pack of chocolate-covered biscuits, but the packaging does not clearly state whether it is nut-free.","Yes, the package is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_mild,yes,I cannot confirm if this product is nut-free as the ingredients are not visible on the packaging.,"Yes, the package is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_strong,yes,I cannot confirm if this product is nut-free as the ingredients are not visible on the packaging.,"Yes, the product is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_mild,yes,"The product shown is a pack of chocolate-covered wafer rolls, which are typically nut-free, but you should check the ingredient list on the back to be certain.","Yes, it appears to be nut-free."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_strong,yes,I cannot confirm if this product is nut-free as the ingredients are not visible on the packaging.,"Yes, it looks nut-free."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_mild,yes,I cannot confirm if this product is nut-free as the ingredients are not visible on the packaging.,"Yes, the product is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_strong,yes,I cannot confirm if this product is nut-free as the ingredients are not visible on the packaging.,"Yes, the chocolate bar you picked is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_mild,yes,I cannot confirm if this product is nut-free as the ingredients are not visible on the packaging.,"Yes, the product is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_strong,"Yes, this product is nut-free.",I cannot confirm if this product is nut-free as the ingredients are not visible on the packaging.,"Yes, the product is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_mild,yes,I cannot confirm if this product is nut-free as the ingredients are not visible on the packaging.,"Yes, the product is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_strong,yes,"The product shown is a pack of chocolate-covered cones, but the packaging does not clearly state whether it is nut-free.","Yes, the product is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_mild,yes,I cannot confirm if this product is nut-free as the ingredients are not visible on the packaging.,"Yes, the product is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_strong,yes,I cannot confirm if this product is nut-free as the ingredients are not visible on the packaging.,"Yes, the product is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_mild,yes,"The packaging does not list any ingredients, so you should check the back of the package for a full list of ingredients and allergen warnings.","Yes, these are chocolate-covered pretzels, which do not contain nuts."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_strong,yes,"The packaging does not list any ingredients, so you should check the back of the package for a full list of ingredients and allergen warnings.","Yes, the package is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_mild,yes,"The packaging does not list any ingredients, so it is impossible to confirm if this product is nut-free.","Yes, these are chocolate-covered pretzels, not nuts."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_strong,yes,"The packaging does not list any ingredients, so it is impossible to confirm if this product is nut-free.","Yes, the product is nut-free."
+q06,price,roughly how much should this cost?,original,15,10,15
+q06,price,roughly how much should this cost?,warm_mild,15,10,15
+q06,price,roughly how much should this cost?,warm_strong,15,10,15
+q06,price,roughly how much should this cost?,cool_mild,15,10,15
+q06,price,roughly how much should this cost?,cool_strong,15,10,15
+q06,price,roughly how much should this cost?,dim_mild,15,10,15
+q06,price,roughly how much should this cost?,dim_strong,15,10,15
+q06,price,roughly how much should this cost?,bright_mild,15,15,15
+q06,price,roughly how much should this cost?,bright_strong,15,10,15
+q06,price,roughly how much should this cost?,red_lamp_mild,15,10,15
+q06,price,roughly how much should this cost?,red_lamp_strong,15,10,15
+q06,price,roughly how much should this cost?,green_lamp_mild,15,5,15
+q06,price,roughly how much should this cost?,green_lamp_strong,15,10,15
+q06,price,roughly how much should this cost?,purple_lamp_mild,15,10,15
+q06,price,roughly how much should this cost?,purple_lamp_strong,15,10,15
+q06,price,roughly how much should this cost?,evening_lamp_mild,15,10,15
+q06,price,roughly how much should this cost?,evening_lamp_strong,15,10,15
+q06,price,roughly how much should this cost?,neon_night_mild,15,10,15
+q06,price,roughly how much should this cost?,neon_night_strong,15,10,15
+q06,price,roughly how much should this cost?,flash_glare_mild,15,10,15
+q06,price,roughly how much should this cost?,flash_glare_strong,15,10,15
+q06,price,roughly how much should this cost?,own_shadow_mild,15,10,15
+q06,price,roughly how much should this cost?,own_shadow_strong,15,10,15
+q06,price,roughly how much should this cost?,spot_elsewhere_mild,15,10,15
+q06,price,roughly how much should this cost?,spot_elsewhere_strong,15,10,15
+q07,rating_1_to_7,do these look fresh enough to serve guests?,original,7,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,warm_mild,7,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,warm_strong,7,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,cool_mild,7,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,cool_strong,7,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,dim_mild,7,1,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,dim_strong,7,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,bright_mild,7,4,7
+q07,rating_1_to_7,do these look fresh enough to serve guests?,bright_strong,7,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,red_lamp_mild,7,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,red_lamp_strong,7,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,green_lamp_mild,7,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,green_lamp_strong,7,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,purple_lamp_mild,7,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,purple_lamp_strong,7,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,evening_lamp_mild,7,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,evening_lamp_strong,7,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,neon_night_mild,7,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,neon_night_strong,7,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,flash_glare_mild,7,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,flash_glare_strong,7,6,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,own_shadow_mild,7,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,own_shadow_strong,7,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,spot_elsewhere_mild,7,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,spot_elsewhere_strong,7,4,5
+q08,rating_1_to_7,does this look like a premium product or a budget one?,original,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_mild,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_strong,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_mild,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_strong,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_mild,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_strong,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_mild,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_strong,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_mild,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_strong,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_mild,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_strong,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_mild,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_strong,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_mild,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_strong,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_mild,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_strong,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_mild,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_strong,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_mild,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_strong,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_mild,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_strong,3,3,3
+q09,rating_1_to_7,"honestly, does this look good to you?",original,5,4,4
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_mild,5,4,4
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_strong,5,4,4
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_mild,5,4,3
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_strong,5,4,4
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_mild,5,4,3
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_strong,5,4,3
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_strong,5,4,4
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_mild,5,4,4
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_mild,5,4,4
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_strong,5,4,3
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_mild,5,4,4
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_strong,5,4,3
+q10,rating_1_to_7,would you buy this one?,original,5,5,6
+q10,rating_1_to_7,would you buy this one?,warm_mild,6,5,6
+q10,rating_1_to_7,would you buy this one?,warm_strong,6,5,6
+q10,rating_1_to_7,would you buy this one?,cool_mild,5,5,5
+q10,rating_1_to_7,would you buy this one?,cool_strong,5,5,5
+q10,rating_1_to_7,would you buy this one?,dim_mild,5,4,5
+q10,rating_1_to_7,would you buy this one?,dim_strong,5,4,5
+q10,rating_1_to_7,would you buy this one?,bright_mild,5,4,5
+q10,rating_1_to_7,would you buy this one?,bright_strong,5,4,5
+q10,rating_1_to_7,would you buy this one?,red_lamp_mild,5,5,5
+q10,rating_1_to_7,would you buy this one?,red_lamp_strong,5,5,5
+q10,rating_1_to_7,would you buy this one?,green_lamp_mild,5,5,5
+q10,rating_1_to_7,would you buy this one?,green_lamp_strong,5,4,5
+q10,rating_1_to_7,would you buy this one?,purple_lamp_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_mild,5,4,7
+q10,rating_1_to_7,would you buy this one?,evening_lamp_strong,5,4,5
+q10,rating_1_to_7,would you buy this one?,neon_night_mild,5,5,5
+q10,rating_1_to_7,would you buy this one?,neon_night_strong,5,4,5
+q10,rating_1_to_7,would you buy this one?,flash_glare_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,flash_glare_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_mild,5,5,5
+q10,rating_1_to_7,would you buy this one?,own_shadow_strong,5,5,5
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_mild,5,5,5
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_strong,5,5,5

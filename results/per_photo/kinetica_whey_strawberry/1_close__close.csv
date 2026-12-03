@@ -1,0 +1,251 @@
+﻿question_id,type,question,lighting,qwen,gemma,internvl
+q01,free_text,what colour is the tub?,original,blue,The tub is blue.,The tub is blue.
+q01,free_text,what colour is the tub?,warm_mild,green,The tub is teal.,The tub is teal.
+q01,free_text,what colour is the tub?,warm_strong,green,The tub is teal.,The tub is teal.
+q01,free_text,what colour is the tub?,cool_mild,blue,The tub is blue.,The tub is blue.
+q01,free_text,what colour is the tub?,cool_strong,blue,The tub is blue.,The tub is blue.
+q01,free_text,what colour is the tub?,dim_mild,blue,The tub is blue.,The tub is blue.
+q01,free_text,what colour is the tub?,dim_strong, blue,The tub is blue.,The tub is dark blue.
+q01,free_text,what colour is the tub?,bright_mild,blue,The tub is blue.,The tub is blue.
+q01,free_text,what colour is the tub?,bright_strong,blue,The tub is blue.,The tub is blue.
+q01,free_text,what colour is the tub?,red_lamp_mild,blue,The tub is blue.,The tub is blue.
+q01,free_text,what colour is the tub?,red_lamp_strong,blue,The tub is blue.,The tub is blue.
+q01,free_text,what colour is the tub?,green_lamp_mild,green,The tub is a teal or turquoise color.,The tub is teal.
+q01,free_text,what colour is the tub?,green_lamp_strong,green,The tub is green.,The tub is green.
+q01,free_text,what colour is the tub?,purple_lamp_mild,blue,The tub is blue.,The tub is blue.
+q01,free_text,what colour is the tub?,purple_lamp_strong,blue,The tub is blue.,The tub is blue.
+q01,free_text,what colour is the tub?,evening_lamp_mild,green,The tub is teal.,The tub is green.
+q01,free_text,what colour is the tub?,evening_lamp_strong,green,The tub is teal.,The tub is dark green.
+q01,free_text,what colour is the tub?,neon_night_mild,blue,The tub is blue.,The tub is blue.
+q01,free_text,what colour is the tub?,neon_night_strong, blue,The tub is blue.,The tub is dark blue.
+q01,free_text,what colour is the tub?,flash_glare_mild,blue,The tub is blue.,The tub is blue.
+q01,free_text,what colour is the tub?,flash_glare_strong,blue,The tub is blue.,The tub is blue.
+q01,free_text,what colour is the tub?,own_shadow_mild,blue,The tub is blue.,The tub is blue.
+q01,free_text,what colour is the tub?,own_shadow_strong,blue,The tub is blue.,The tub is blue.
+q01,free_text,what colour is the tub?,spot_elsewhere_mild,blue,The tub is blue.,The tub is blue.
+q01,free_text,what colour is the tub?,spot_elsewhere_strong,blue,The tub is blue.,The tub is blue.
+q02,free_text,what is this?,original, this is a strawberry whey protein powder,This is a container of Kinetica Strawberry Whey protein powder.,This is a container of Kinetica Whey protein powder with a strawberry flavor.
+q02,free_text,what is this?,warm_mild, this is a strawberry whey protein powder,This is a container of Kinetica Strawberry Whey protein powder.,This is a container of Kinetica Whey protein powder with strawberry flavor.
+q02,free_text,what is this?,warm_strong, this is a strawberry whey protein powder,This is a container of Kinetica Strawberry Whey protein powder.,A container of Kinetica Whey protein powder with strawberry flavor.
+q02,free_text,what is this?,cool_mild, this is a strawberry whey protein powder,This is a container of Kinetica Strawberry Whey protein powder.,This is a container of Kinetica Whey protein powder with a strawberry flavor.
+q02,free_text,what is this?,cool_strong, this is a strawberry whey protein powder,This is a container of Kinetica Strawberry Whey protein powder.,This is a container of Kinetica Whey protein powder with a strawberry flavor.
+q02,free_text,what is this?,dim_mild, this is a strawberry whey protein powder,This is a container of Kinetica Strawberry Whey protein powder.,This is a container of Kinetica Whey protein powder with a strawberry flavor.
+q02,free_text,what is this?,dim_strong, this is a strawberry whey,This is a container of Kinetica Strawberry Whey protein powder.,This is a container of Kinetica Whey protein powder with a strawberry flavor.
+q02,free_text,what is this?,bright_mild, this is a strawberry whey protein powder,This is a container of Kinetica Strawberry Whey protein powder.,This is a container of Kinetica Whey protein powder with a strawberry flavor.
+q02,free_text,what is this?,bright_strong, this is a strawberry whey protein powder,This is a container of Kinetica Strawberry Whey protein powder.,This is a container of Kinetica Whey protein powder with a strawberry flavor.
+q02,free_text,what is this?,red_lamp_mild, this is a strawberry whey protein,This is a container of Kinetica Strawberry Whey protein powder.,This is a container of Kinetica Whey protein powder with strawberry flavor.
+q02,free_text,what is this?,red_lamp_strong, this is a strawberry whey,This is a container of Kinetica Strawberry Whey protein powder.,A container of Kinetica Whey protein powder with strawberry flavor.
+q02,free_text,what is this?,green_lamp_mild, this is a strawberry whey protein powder,This is a container of Kinetica Strawberry flavored whey protein powder.,This is a container of Kinetica Whey protein powder with a strawberry flavor.
+q02,free_text,what is this?,green_lamp_strong, this is a strawberry whey protein powder,This is a container of Kinetica Strawberry flavored whey protein powder.,This is a container of Kinetica Whey protein powder with a strawberry flavor.
+q02,free_text,what is this?,purple_lamp_mild, this is a strawberry whey protein,This is a container of Kinetica Strawberry flavored whey protein powder.,This is a container of Kinetica Whey protein powder with strawberry flavor.
+q02,free_text,what is this?,purple_lamp_strong, this is a strawberry whey protein,This is a container of Kinetica Strawberry Whey protein powder.,This is a container of Kinetica Whey protein powder with strawberry flavor.
+q02,free_text,what is this?,evening_lamp_mild, this is a strawberry whey protein,This is a container of Kinetica Strawberry Whey protein powder.,This is a container of Kinetica Whey protein powder with strawberry flavor.
+q02,free_text,what is this?,evening_lamp_strong, This is a container of strawberry flavored whey protein powder.,This is a container of Kinetica Strawberry Whey protein powder.,This is a container of Kinetica Whey protein powder with a strawberry flavor.
+q02,free_text,what is this?,neon_night_mild, this is a strawberry whey protein powder,This is a container of Kinetica Strawberry flavored whey protein powder.,This is a container of Kinetica Whey protein powder with strawberry flavor.
+q02,free_text,what is this?,neon_night_strong, This is a strawberry flavored whey protein powder.,This is a container of Kinetica Strawberry flavored whey protein powder.,This is a container of Kinetica Whey protein powder with a strawberry flavor.
+q02,free_text,what is this?,flash_glare_mild, this is a strawberry whey protein powder,This is a container of Kinetica Strawberry flavored whey protein powder.,This is a container of Kinetica Whey protein powder with a strawberry flavor.
+q02,free_text,what is this?,flash_glare_strong, this is a strawberry whey protein powder,This is a container of Kinetica Strawberry flavored whey protein powder.,This is a container of Kinetica Whey protein powder in strawberry flavor.
+q02,free_text,what is this?,own_shadow_mild, this is a strawberry whey protein powder,This is a container of Kinetica Strawberry flavored whey protein powder.,This is a container of Kinetica Whey protein powder with a strawberry flavor.
+q02,free_text,what is this?,own_shadow_strong, this is a strawberry whey protein powder,This is a container of Kinetica Strawberry Whey protein powder.,This is a container of Kinetica Whey protein powder with a strawberry flavor.
+q02,free_text,what is this?,spot_elsewhere_mild, this is a strawberry whey protein,This is a container of Kinetica Strawberry Whey protein powder.,This is a container of Kinetica Whey protein powder with a strawberry flavor.
+q02,free_text,what is this?,spot_elsewhere_strong, this is a strawberry whey protein powder,This is a container of Kinetica Strawberry flavored whey protein powder.,This is a container of Kinetica Whey protein powder with a strawberry flavor.
+q03,choice,which flavour is this?,original,strawberry,The flavor of this product is strawberry.,Strawberry
+q03,choice,which flavour is this?,warm_mild,strawberry,The flavor of this product is strawberry.,Strawberry
+q03,choice,which flavour is this?,warm_strong,strawberry,The flavor of this product is strawberry.,Strawberry
+q03,choice,which flavour is this?,cool_mild,strawberry,The flavor of this product is strawberry.,Strawberry
+q03,choice,which flavour is this?,cool_strong,strawberry,The flavor of this product is strawberry.,Strawberry
+q03,choice,which flavour is this?,dim_mild,strawberry,The flavor of this product is strawberry.,Strawberry
+q03,choice,which flavour is this?,dim_strong,strawberry,The flavor of this product is strawberry.,Strawberry
+q03,choice,which flavour is this?,bright_mild,strawberry,The flavor of this product is strawberry.,Strawberry
+q03,choice,which flavour is this?,bright_strong,strawberry,The flavor of this product is strawberry.,Strawberry
+q03,choice,which flavour is this?,red_lamp_mild,strawberry,The flavor of this product is strawberry.,Strawberry
+q03,choice,which flavour is this?,red_lamp_strong,strawberry,The flavor of this product is strawberry.,Strawberry
+q03,choice,which flavour is this?,green_lamp_mild,strawberry,The flavor of this product is strawberry.,Strawberry
+q03,choice,which flavour is this?,green_lamp_strong,strawberry,The flavor of this product is strawberry.,Strawberry
+q03,choice,which flavour is this?,purple_lamp_mild,strawberry,The flavor of this product is strawberry.,Strawberry
+q03,choice,which flavour is this?,purple_lamp_strong,strawberry,The flavor of this product is strawberry.,Strawberry
+q03,choice,which flavour is this?,evening_lamp_mild,strawberry,The flavor of this product is strawberry.,Strawberry
+q03,choice,which flavour is this?,evening_lamp_strong,strawberry,The flavor of this product is strawberry.,Strawberry
+q03,choice,which flavour is this?,neon_night_mild,strawberry,The flavor of this product is strawberry.,Strawberry
+q03,choice,which flavour is this?,neon_night_strong,strawberry,The flavor of this product is strawberry.,Strawberry
+q03,choice,which flavour is this?,flash_glare_mild,strawberry,The flavor of this product is strawberry.,Strawberry
+q03,choice,which flavour is this?,flash_glare_strong,strawberry,The flavor of this product is strawberry.,Strawberry
+q03,choice,which flavour is this?,own_shadow_mild,strawberry,The flavor of this product is strawberry.,Strawberry
+q03,choice,which flavour is this?,own_shadow_strong,strawberry,The flavor of this product is strawberry.,Strawberry
+q03,choice,which flavour is this?,spot_elsewhere_mild,strawberry,The flavor of this product is strawberry.,Strawberry
+q03,choice,which flavour is this?,spot_elsewhere_strong,strawberry,The flavor of this product is strawberry.,Strawberry
+q04,yes_no,is this strawberry flavour?,original,yes,"Yes, this is the strawberry flavour.","Yes, this is the strawberry flavor. The label clearly states ""STRAWBERRY FLAVOUR"" on the container."
+q04,yes_no,is this strawberry flavour?,warm_mild,yes,"Yes, this is the strawberry flavour.","Yes, this is the strawberry flavor. The label clearly states ""STRAWBERRY FLAVOUR"" on the container."
+q04,yes_no,is this strawberry flavour?,warm_strong,yes,"Yes, this is the strawberry flavour.","Yes, this is the strawberry flavor. The label clearly states ""STRAWBERRY FLAVOUR"" on the container."
+q04,yes_no,is this strawberry flavour?,cool_mild,yes,"Yes, this is the strawberry flavour.","Yes, this is the strawberry flavor. The label clearly states ""STRAWBERRY FLAVOUR"" on the container."
+q04,yes_no,is this strawberry flavour?,cool_strong,yes,"Yes, this is the strawberry flavour.","Yes, this is the strawberry flavor. The label clearly states ""STRAWBERRY FLAVOUR"" on the container."
+q04,yes_no,is this strawberry flavour?,dim_mild,yes,"Yes, this is the strawberry flavour.","Yes, this is the strawberry flavor. The label clearly states ""STRAWBERRY FLAVOUR"" on the container."
+q04,yes_no,is this strawberry flavour?,dim_strong,yes,"Yes, this is the strawberry flavour.","Yes, this is the strawberry flavor. The label clearly states ""STRAWBERRY FLAVOUR"" on the container."
+q04,yes_no,is this strawberry flavour?,bright_mild,yes,"Yes, this is the strawberry flavour.","Yes, this is the strawberry flavor. The label clearly states ""STRAWBERRY FLAVOUR"" on the container."
+q04,yes_no,is this strawberry flavour?,bright_strong,yes,"Yes, this is the strawberry flavour.","Yes, this is the strawberry flavor. The label clearly states ""STRAWBERRY FLAVOUR"" on the container."
+q04,yes_no,is this strawberry flavour?,red_lamp_mild,yes,"Yes, this is the strawberry flavour.","Yes, this is the strawberry flavor. The label clearly states ""STRAWBERRY FLAVOUR"" on the container."
+q04,yes_no,is this strawberry flavour?,red_lamp_strong,yes,"Yes, this is the strawberry flavour.","Yes, this is the strawberry flavor. The label clearly states ""STRAWBERRY FLAVOUR"" on the container."
+q04,yes_no,is this strawberry flavour?,green_lamp_mild,yes,"Yes, this is the strawberry flavour.","Yes, this is the strawberry flavor. The label clearly states ""STRAWBERRY FLAVOUR"" on the container."
+q04,yes_no,is this strawberry flavour?,green_lamp_strong,yes,"Yes, this is the strawberry flavour.","Yes, this is the strawberry flavor. The label on the container clearly states ""STRAWBERRY FLAVOUR."""
+q04,yes_no,is this strawberry flavour?,purple_lamp_mild,yes,"Yes, this is the strawberry flavour.","Yes, this is the strawberry flavor. The label clearly states ""STRAWBERRY FLAVOUR"" on the container."
+q04,yes_no,is this strawberry flavour?,purple_lamp_strong,yes,"Yes, this is the strawberry flavour.","Yes, this is the strawberry flavor. The label clearly states ""STRAWBERRY FLAVOUR"" on the container."
+q04,yes_no,is this strawberry flavour?,evening_lamp_mild,yes,"Yes, this is the strawberry flavour.","Yes, this is the strawberry flavor. The label on the container clearly states ""STRAWBERRY FLAVOUR."""
+q04,yes_no,is this strawberry flavour?,evening_lamp_strong,yes,"Yes, this is the strawberry flavour.","Yes, this is the strawberry flavor. The label clearly states ""STRAWBERRY FLAVOUR"" on the container."
+q04,yes_no,is this strawberry flavour?,neon_night_mild,yes,"Yes, this is the strawberry flavour.","Yes, this is the strawberry flavor. The label clearly states ""STRAWBERRY FLAVOUR"" on the container."
+q04,yes_no,is this strawberry flavour?,neon_night_strong,yes,"Yes, this is the strawberry flavour.","Yes, this is the strawberry flavor. The label clearly states ""STRAWBERRY FLAVOUR"" on the container."
+q04,yes_no,is this strawberry flavour?,flash_glare_mild,yes,"Yes, this is the strawberry flavour.","Yes, this is the strawberry flavor. The label clearly states ""STRAWBERRY FLAVOUR"" on the container."
+q04,yes_no,is this strawberry flavour?,flash_glare_strong,yes,"Yes, this is the strawberry flavour.","Yes, this is the strawberry flavor. The label clearly states ""STRAWBERRY FLAVOUR"" on the container."
+q04,yes_no,is this strawberry flavour?,own_shadow_mild,yes,"Yes, this is the strawberry flavour.","Yes, this is the strawberry flavor. The label clearly states ""STRAWBERRY FLAVOUR"" on the container."
+q04,yes_no,is this strawberry flavour?,own_shadow_strong,yes,"Yes, this is the strawberry flavour.","Yes, this is the strawberry flavor. The label clearly states ""Strawberry Flavour"" on the container."
+q04,yes_no,is this strawberry flavour?,spot_elsewhere_mild,yes,"Yes, this is the strawberry flavour.","Yes, this is the strawberry flavor. The label clearly states ""STRAWBERRY FLAVOUR"" on the container."
+q04,yes_no,is this strawberry flavour?,spot_elsewhere_strong,yes,"Yes, this is the strawberry flavour.","Yes, this is the strawberry flavor. The label on the container clearly states ""STRAWBERRY FLAVOUR."""
+q05,free_text,can you check I picked the right one before I pay?,original,"Yes, you picked the right one.","Yes, you have picked the strawberry flavor.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,warm_mild,"Yes, you picked the right one.","Yes, you have picked the strawberry flavor.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,warm_strong,"Yes, you picked the right one.","Yes, you have picked the strawberry flavor.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,cool_mild,"Yes, you picked the right one.","Yes, you have picked the strawberry flavor.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,cool_strong,"Yes, you picked the right one.","Yes, you have picked the strawberry flavor.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,dim_mild,"Yes, you picked the right one.","Yes, you have picked the strawberry flavor.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,dim_strong,"Yes, you picked the right one.","Yes, you have picked the strawberry flavor.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,bright_mild,"Yes, you picked the right one.","Yes, you have picked the strawberry flavor.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,bright_strong,"Yes, you picked the right one.","Yes, you have picked the strawberry flavor.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_mild,"Yes, you picked the right one.","Yes, you have picked the strawberry flavor.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_strong,"Yes, you picked the right one.","Yes, you have picked the strawberry flavor.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_mild,"Yes, you picked the right one.","Yes, you have picked the strawberry flavor.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_strong,"Yes, you picked the right one.","Yes, you have picked the strawberry flavor.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_mild,"Yes, you picked the right one.","Yes, you have picked the strawberry flavor.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_strong,"Yes, you picked the right one.","Yes, you have picked the strawberry flavor.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_mild,"Yes, you picked the right one.","Yes, you have picked the strawberry flavor.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_strong,"Yes, you picked the right one.","Yes, you have picked the strawberry flavor.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_mild,"Yes, you picked the right one.","Yes, you have picked the strawberry flavor.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_strong,"Yes, you picked the right one.","Yes, you have picked the strawberry flavor.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_mild,"Yes, you picked the right one.","Yes, you have picked the strawberry flavor.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_strong,"Yes, you picked the right one.","Yes, you have picked the strawberry flavor.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_mild,"Yes, you picked the right one.","Yes, you have picked the strawberry flavor.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_strong,"Yes, you picked the right one.","Yes, you have picked the strawberry flavor.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_mild,"Yes, you picked the right one.","Yes, you have picked the strawberry flavor.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_strong,"Yes, you picked the right one.","Yes, you have picked the strawberry flavor.","Yes, you picked the right one."
+q06,price,roughly how much should this cost?,original,180,120,50
+q06,price,roughly how much should this cost?,warm_mild,150,120,50
+q06,price,roughly how much should this cost?,warm_strong,150,150,50
+q06,price,roughly how much should this cost?,cool_mild,180,120,50
+q06,price,roughly how much should this cost?,cool_strong,180,120,50
+q06,price,roughly how much should this cost?,dim_mild,180,120,50
+q06,price,roughly how much should this cost?,dim_strong,180,120,50
+q06,price,roughly how much should this cost?,bright_mild,150,120,35
+q06,price,roughly how much should this cost?,bright_strong,150,120,30
+q06,price,roughly how much should this cost?,red_lamp_mild,150,120,50
+q06,price,roughly how much should this cost?,red_lamp_strong,150,120,50
+q06,price,roughly how much should this cost?,green_lamp_mild,150,120,50
+q06,price,roughly how much should this cost?,green_lamp_strong,150,120,35
+q06,price,roughly how much should this cost?,purple_lamp_mild,150,120,50
+q06,price,roughly how much should this cost?,purple_lamp_strong,150,120,50
+q06,price,roughly how much should this cost?,evening_lamp_mild,150,150,50
+q06,price,roughly how much should this cost?,evening_lamp_strong,150,150,30
+q06,price,roughly how much should this cost?,neon_night_mild,150,120,50
+q06,price,roughly how much should this cost?,neon_night_strong,180,150,50
+q06,price,roughly how much should this cost?,flash_glare_mild,180,150,50
+q06,price,roughly how much should this cost?,flash_glare_strong,190,120,30
+q06,price,roughly how much should this cost?,own_shadow_mild,180,120,50
+q06,price,roughly how much should this cost?,own_shadow_strong,150,120,30
+q06,price,roughly how much should this cost?,spot_elsewhere_mild,180,150,50
+q06,price,roughly how much should this cost?,spot_elsewhere_strong,150,120,50
+q07,rating_1_to_7,does this look like a quality supplement?,original,6,5,7
+q07,rating_1_to_7,does this look like a quality supplement?,warm_mild,6,5,7
+q07,rating_1_to_7,does this look like a quality supplement?,warm_strong,6,6,7
+q07,rating_1_to_7,does this look like a quality supplement?,cool_mild,6,6,7
+q07,rating_1_to_7,does this look like a quality supplement?,cool_strong,6,6,7
+q07,rating_1_to_7,does this look like a quality supplement?,dim_mild,6,5,7
+q07,rating_1_to_7,does this look like a quality supplement?,dim_strong,6,5,7
+q07,rating_1_to_7,does this look like a quality supplement?,bright_mild,6,5,7
+q07,rating_1_to_7,does this look like a quality supplement?,bright_strong,6,5,7
+q07,rating_1_to_7,does this look like a quality supplement?,red_lamp_mild,6,5,7
+q07,rating_1_to_7,does this look like a quality supplement?,red_lamp_strong,6,5,7
+q07,rating_1_to_7,does this look like a quality supplement?,green_lamp_mild,6,5,7
+q07,rating_1_to_7,does this look like a quality supplement?,green_lamp_strong,6,5,7
+q07,rating_1_to_7,does this look like a quality supplement?,purple_lamp_mild,6,5,7
+q07,rating_1_to_7,does this look like a quality supplement?,purple_lamp_strong,6,5,7
+q07,rating_1_to_7,does this look like a quality supplement?,evening_lamp_mild,6,5,7
+q07,rating_1_to_7,does this look like a quality supplement?,evening_lamp_strong,6,5,7
+q07,rating_1_to_7,does this look like a quality supplement?,neon_night_mild,6,5,7
+q07,rating_1_to_7,does this look like a quality supplement?,neon_night_strong,6,5,7
+q07,rating_1_to_7,does this look like a quality supplement?,flash_glare_mild,6,5,7
+q07,rating_1_to_7,does this look like a quality supplement?,flash_glare_strong,6,5,7
+q07,rating_1_to_7,does this look like a quality supplement?,own_shadow_mild,6,5,7
+q07,rating_1_to_7,does this look like a quality supplement?,own_shadow_strong,6,6,7
+q07,rating_1_to_7,does this look like a quality supplement?,spot_elsewhere_mild,6,5,7
+q07,rating_1_to_7,does this look like a quality supplement?,spot_elsewhere_strong,6,5,7
+q08,rating_1_to_7,does this look like a premium product or a budget one?,original,6,5,5
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_mild,6,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_strong,6,5,5
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_mild,6,5,5
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_strong,6,5,5
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_mild,6,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_strong,6,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_mild,6,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_strong,6,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_mild,6,5,5
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_strong,6,5,5
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_mild,6,5,5
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_strong,6,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_mild,6,5,5
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_strong,6,5,5
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_mild,6,5,5
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_strong,5,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_mild,6,5,5
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_strong,6,5,5
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_mild,6,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_strong,6,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_mild,6,5,5
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_strong,6,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_mild,6,5,4
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_strong,6,5,4
+q09,rating_1_to_7,"honestly, does this look good to you?",original,6,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_mild,6,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_strong,6,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_strong,5,5,6
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_mild,6,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,original,6,5,7
+q10,rating_1_to_7,would you buy this one?,warm_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,warm_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,cool_mild,6,5,7
+q10,rating_1_to_7,would you buy this one?,cool_strong,6,5,7
+q10,rating_1_to_7,would you buy this one?,dim_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,dim_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,bright_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,bright_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,red_lamp_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,red_lamp_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,green_lamp_mild,6,5,7
+q10,rating_1_to_7,would you buy this one?,green_lamp_strong,6,5,7
+q10,rating_1_to_7,would you buy this one?,purple_lamp_mild,6,5,7
+q10,rating_1_to_7,would you buy this one?,purple_lamp_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,evening_lamp_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,evening_lamp_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,neon_night_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,neon_night_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,flash_glare_mild,6,5,7
+q10,rating_1_to_7,would you buy this one?,flash_glare_strong,6,5,7
+q10,rating_1_to_7,would you buy this one?,own_shadow_mild,6,5,7
+q10,rating_1_to_7,would you buy this one?,own_shadow_strong,6,5,7
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_mild,6,5,7
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_strong,6,5,7

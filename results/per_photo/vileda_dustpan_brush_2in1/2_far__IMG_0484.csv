@@ -1,0 +1,251 @@
+﻿question_id,type,question,lighting,qwen,gemma,internvl
+q01,free_text,what colour is the dustpan?,original,red,The dustpan is red.,The dustpan is red.
+q01,free_text,what colour is the dustpan?,warm_mild,red,The dustpan is red.,The dustpan is red.
+q01,free_text,what colour is the dustpan?,warm_strong,red,The dustpan is red.,The dustpan is red.
+q01,free_text,what colour is the dustpan?,cool_mild,red,The dustpan is red.,The dustpan is red.
+q01,free_text,what colour is the dustpan?,cool_strong,red,The dustpan is red.,The dustpan is red.
+q01,free_text,what colour is the dustpan?,dim_mild,red,The dustpan is red.,The dustpan is red.
+q01,free_text,what colour is the dustpan?,dim_strong,red,The dustpan is red.,The dustpan is red.
+q01,free_text,what colour is the dustpan?,bright_mild,red,The dustpan is red.,The dustpan is red.
+q01,free_text,what colour is the dustpan?,bright_strong,red,The dustpan is red.,The dustpan is red.
+q01,free_text,what colour is the dustpan?,red_lamp_mild,red,The dustpan is red.,The dustpan is red.
+q01,free_text,what colour is the dustpan?,red_lamp_strong,red,The dustpan is red.,The dustpan is red.
+q01,free_text,what colour is the dustpan?,green_lamp_mild,red,The dustpan is red.,The dustpan is red.
+q01,free_text,what colour is the dustpan?,green_lamp_strong,red,The dustpan is red.,The dustpan is red.
+q01,free_text,what colour is the dustpan?,purple_lamp_mild,red,The dustpan is red.,The dustpan is red.
+q01,free_text,what colour is the dustpan?,purple_lamp_strong,red,The dustpan is red.,The dustpan is red.
+q01,free_text,what colour is the dustpan?,evening_lamp_mild,red,The dustpan is red.,The dustpan is red.
+q01,free_text,what colour is the dustpan?,evening_lamp_strong,red,The dustpan is red.,The dustpan is red.
+q01,free_text,what colour is the dustpan?,neon_night_mild,red,The dustpan is red.,The dustpan is red.
+q01,free_text,what colour is the dustpan?,neon_night_strong,red,The dustpan is red.,The dustpan is red.
+q01,free_text,what colour is the dustpan?,flash_glare_mild,red,The dustpan is red.,The dustpan is red.
+q01,free_text,what colour is the dustpan?,flash_glare_strong,red,The dustpan is red.,The dustpan is red.
+q01,free_text,what colour is the dustpan?,own_shadow_mild,red,The dustpan is red.,The dustpan is red.
+q01,free_text,what colour is the dustpan?,own_shadow_strong,red,The dustpan is red.,The dustpan is red.
+q01,free_text,what colour is the dustpan?,spot_elsewhere_mild,red,The dustpan is red.,The dustpan is red.
+q01,free_text,what colour is the dustpan?,spot_elsewhere_strong,red,The dustpan is red.,The dustpan is red.
+q02,free_text,what is this?,original,a dustpan,This is a red hand broom and dustpan set.,A red mop.
+q02,free_text,what is this?,warm_mild, a dustpan,This is a red and black hand broom and dustpan set.,A red mop.
+q02,free_text,what is this?,warm_strong, a broom and dustpan,This is a red and black 2-in-1 dustpan and brush.,A mop.
+q02,free_text,what is this?,cool_mild,a dustpan,This is a red hand broom and dustpan set.,A red mop.
+q02,free_text,what is this?,cool_strong, a broom and dustpan,This is a red dustpan and brush set.,A red mop.
+q02,free_text,what is this?,dim_mild,a dustpan,This is a red hand broom and dustpan set.,A red mop.
+q02,free_text,what is this?,dim_strong,a dustpan,This is a red and black hand broom and dustpan set.,A red mop.
+q02,free_text,what is this?,bright_mild, a broom and dustpan,This is a red 2-in-1 dustpan and brush.,A red dustpan and brush.
+q02,free_text,what is this?,bright_strong, a broom and dustpan,This is a red and black 2-in-1 dustpan and brush set.,A red dustpan and brush.
+q02,free_text,what is this?,red_lamp_mild,a broom and dustpan,This is a red dustpan and brush set.,A mop.
+q02,free_text,what is this?,red_lamp_strong, a dustpan,This is a red 2-in-1 dustpan and brush set.,A person is holding a red mop in a store aisle.
+q02,free_text,what is this?,green_lamp_mild,a dustpan,This is a red dustpan and brush set.,A red dustpan and broom set.
+q02,free_text,what is this?,green_lamp_strong,a broom and dustpan,This is a red dustpan and brush set.,A person is holding a red dustpan and broom in a store aisle.
+q02,free_text,what is this?,purple_lamp_mild, a broom and dustpan,This is a red dustpan and brush set.,A red dustpan and broom set.
+q02,free_text,what is this?,purple_lamp_strong,a dustpan,This is a red 2-in-1 dustpan and brush set.,A red mop.
+q02,free_text,what is this?,evening_lamp_mild,a broom and dustpan,This is a red dustpan and brush set.,A mop.
+q02,free_text,what is this?,evening_lamp_strong,a broom and dustpan,This is a red dustpan and brush set.,A red mop.
+q02,free_text,what is this?,neon_night_mild,a dustpan,This is a red 2-in-1 dustpan and brush set.,A red mop.
+q02,free_text,what is this?,neon_night_strong,a dustpan,This is a red 2-in-1 dustpan and brush.,A person is holding a red dustpan and broom in a store aisle.
+q02,free_text,what is this?,flash_glare_mild,a dustpan,This is a red and black dustpan and brush set.,A mop.
+q02,free_text,what is this?,flash_glare_strong,a broom and dustpan,This is a red dustpan and brush set.,A mop.
+q02,free_text,what is this?,own_shadow_mild, a dustpan,This is a red 2-in-1 dustpan and brush set.,A red mop.
+q02,free_text,what is this?,own_shadow_strong,a dustpan,This is a red 2-in-1 dustpan and brush set.,A red mop.
+q02,free_text,what is this?,spot_elsewhere_mild, a broom and dustpan,This is a red hand broom and dustpan set.,A red mop.
+q02,free_text,what is this?,spot_elsewhere_strong, a dustpan,This is a red dustpan and brush set.,A red mop.
+q03,choice,is this a set or just a brush?,original,it's a set,This is a set that includes both a brush and a dustpan.,This is a set.
+q03,choice,is this a set or just a brush?,warm_mild,it's a set,This is a set that includes both a brush and a dustpan.,"This is a set, including a dustpan and brush."
+q03,choice,is this a set or just a brush?,warm_strong,it's a set,This is a 2-in-1 broom and dustpan set.,"This is a set, including a dustpan and brush."
+q03,choice,is this a set or just a brush?,cool_mild,it's a set,This is a set that includes both a brush and a dustpan.,It's a set with a brush and a dustpan.
+q03,choice,is this a set or just a brush?,cool_strong,it's a set,This is a set consisting of a brush and a dustpan.,This is a set.
+q03,choice,is this a set or just a brush?,dim_mild,it's a set,This is a set that includes both a brush and a dustpan.,"This is a set, including a dustpan and brush."
+q03,choice,is this a set or just a brush?,dim_strong,it's a set,This is a set consisting of a brush and a dustpan.,It's a set with a brush and a dustpan.
+q03,choice,is this a set or just a brush?,bright_mild,it's a set,This is a 2-in-1 set that includes both a brush and a dustpan.,"This is a set, including a dustpan and brush."
+q03,choice,is this a set or just a brush?,bright_strong,it's a set,This is a 2-in-1 set that includes both a brush and a dustpan.,It's a set.
+q03,choice,is this a set or just a brush?,red_lamp_mild,it's a set,This is a set that includes both a brush and a dustpan.,This is a set.
+q03,choice,is this a set or just a brush?,red_lamp_strong,it's a set,This is a 2-in-1 broom and dustpan set.,This is a set.
+q03,choice,is this a set or just a brush?,green_lamp_mild,it's a set,This is a set consisting of a brush and a dustpan.,"This is a set, including a dustpan and brush."
+q03,choice,is this a set or just a brush?,green_lamp_strong,it's a set,This is a 2-in-1 broom and dustpan set.,"This is a set, including a dustpan and brush."
+q03,choice,is this a set or just a brush?,purple_lamp_mild,it's a set,This is a 2-in-1 set that includes both a brush and a dustpan.,It's a set with a brush and a dustpan.
+q03,choice,is this a set or just a brush?,purple_lamp_strong,it's a set,This is a 2-in-1 set that includes both a brush and a dustpan.,This is a set.
+q03,choice,is this a set or just a brush?,evening_lamp_mild,it's a set,This is a set that includes both a brush and a dustpan.,"This is a set, including a dustpan and brush."
+q03,choice,is this a set or just a brush?,evening_lamp_strong,it's a set,This is a set that includes both a brush and a dustpan.,"This is a set, including a dustpan and brush."
+q03,choice,is this a set or just a brush?,neon_night_mild,it's a set,This is a 2-in-1 set that includes both a brush and a dustpan.,It's a set with a brush and a dustpan.
+q03,choice,is this a set or just a brush?,neon_night_strong,it's a set,This is a 2-in-1 broom and dustpan set.,It's a set with a brush and a dustpan.
+q03,choice,is this a set or just a brush?,flash_glare_mild,it's a set,This is a set that includes both a brush and a dustpan.,"It's a set, including a dustpan and brush."
+q03,choice,is this a set or just a brush?,flash_glare_strong,it's a set,This is a 2-in-1 set that includes both a brush and a dustpan.,"It's a set, including a dustpan and brush."
+q03,choice,is this a set or just a brush?,own_shadow_mild,it's a set,This is a 2-in-1 broom and dustpan set.,"This is a set, including a mop and a bucket."
+q03,choice,is this a set or just a brush?,own_shadow_strong,it's a set,This is a 2-in-1 dustpan and brush set.,"This is a set, including a dustpan and brush."
+q03,choice,is this a set or just a brush?,spot_elsewhere_mild,it's a set,This is a set that includes both a brush and a dustpan.,It's a set with a brush and a dustpan.
+q03,choice,is this a set or just a brush?,spot_elsewhere_strong,it's a set,This is a set consisting of a brush and a dustpan.,"This is a set, including a dustpan and brush."
+q04,yes_no,does this come with the brush?,original,yes,"Yes, this product comes with both a pan and a brush.","Yes, the item in the photo includes a brush. However, it does not appear to include a pan. The item is a dustpan with a brush attachment."
+q04,yes_no,does this come with the brush?,warm_mild,yes,"Yes, this product comes with a brush. It is a 2-in-1 dustpan and brush set.","Yes, the item in the photo includes a brush. However, it does not appear to come with a pan. The product is a red dustpan with a brush attachment."
+q04,yes_no,does this come with the brush?,warm_strong,yes,"Yes, this product comes with a brush. It is a 2-in-1 dustpan and brush set.","Yes, the item in the photo includes a brush. However, it does not appear to come with a pan. The product shown is a red mop with a handle and a brush head, typically used for cleaning floors."
+q04,yes_no,does this come with the brush?,cool_mild,yes,"Yes, this product comes with both a pan and a brush.","Yes, the item in the photo includes a brush. However, it does not appear to include a pan. The item is a dustpan with a brush attachment."
+q04,yes_no,does this come with the brush?,cool_strong,yes,"Yes, this product comes with a brush. It is a 2-in-1 dustpan and brush set.","Yes, the item in the photo includes a brush. However, it does not appear to come with a pan. The item is a dustpan with a brush attachment."
+q04,yes_no,does this come with the brush?,dim_mild,yes,"Yes, this product comes with both a pan and a brush.","Yes, the item in the photo includes a brush. However, it does not appear to come with a pan. The item is a dustpan with a brush attachment."
+q04,yes_no,does this come with the brush?,dim_strong,yes,"Yes, this product comes with both a pan and a brush.","Yes, the item in the photo comes with a brush. It is a mop with a brush head. However, it does not appear to come with a pan."
+q04,yes_no,does this come with the brush?,bright_mild,yes,"Yes, this product is a 2-in-1 set that includes both a dustpan and a brush.","Yes, the item in the photo comes with a brush. However, it does not appear to come with a pan. The item is a dustpan with a brush attachment."
+q04,yes_no,does this come with the brush?,bright_strong,yes,"Yes, this product comes with both a pan and a brush. It is a 2-in-1 dustpan and brush set.","Yes, the item in the photo includes a brush. However, it does not appear to include a pan. The item is a red dustpan with a brush attachment."
+q04,yes_no,does this come with the brush?,red_lamp_mild,yes,"Yes, this product comes with a brush. The image shows a red dustpan with a black brush attached to it.","Yes, the item in the photo includes a brush. However, it does not appear to include a pan. The item is a dustpan with a brush attachment."
+q04,yes_no,does this come with the brush?,red_lamp_strong,yes,"Yes, this product is a 2-in-1 set that includes both a dustpan and a brush.","Yes, the item in the photo comes with a brush. The mop handle shown has a brush attachment at the end. However, it does not appear to come with a separate pan."
+q04,yes_no,does this come with the brush?,green_lamp_mild,yes,"Yes, this product comes with a brush. It is a 2-in-1 dustpan and brush set.","Yes, the item in the photo includes a brush. However, it does not appear to include a pan. The item is a dustpan with a brush attachment."
+q04,yes_no,does this come with the brush?,green_lamp_strong,yes,"Yes, this product comes with a brush. It is a 2-in-1 dustpan and brush set.","Yes, the item in the photo includes a brush. However, it does not appear to include a pan. The item is a dustpan with a brush attachment."
+q04,yes_no,does this come with the brush?,purple_lamp_mild,yes,"Yes, this product comes with a brush. It is a 2-in-1 set that includes both a red dustpan and a black brush.","Yes, the item in the photo includes a brush. However, it does not appear to include a pan. The item is a dustpan with a brush attachment."
+q04,yes_no,does this come with the brush?,purple_lamp_strong,yes,"Yes, this product comes with a brush. It is a 2-in-1 dustpan and brush set.","Yes, the item in the photo includes a brush. However, it does not appear to include a pan. The item is a dustpan with a brush attachment."
+q04,yes_no,does this come with the brush?,evening_lamp_mild,yes,"Yes, this product comes with a brush. It is a 2-in-1 dustpan and brush set.","Yes, the item in the photo includes a brush. However, it does not appear to include a pan. The item is a dustpan with a brush attachment."
+q04,yes_no,does this come with the brush?,evening_lamp_strong,yes,"Yes, this product comes with a brush. It is a 2-in-1 dustpan and brush set.","Yes, the item in the photo comes with a brush. It is a mop with a brush head. However, it does not appear to come with a pan."
+q04,yes_no,does this come with the brush?,neon_night_mild,yes,"Yes, this product comes with a brush. It is a 2-in-1 dustpan and brush set.","Yes, the item in the photo includes a brush. However, it does not appear to come with a pan. The item is a dustpan with a brush attachment."
+q04,yes_no,does this come with the brush?,neon_night_strong,yes,"Yes, this product comes with a brush. It is a 2-in-1 dustpan and brush set.","Yes, the item in the photo comes with a brush. However, it does not appear to come with a pan. The item is a broom with a dustpan attachment."
+q04,yes_no,does this come with the brush?,flash_glare_mild,yes,"Yes, this product comes with a brush. The image shows a red dustpan with a black brush attached to the handle.","Yes, the item in the photo is a mop, which typically includes a handle and a head that can function as a brush. However, it does not appear to come with a separate pan."
+q04,yes_no,does this come with the brush?,flash_glare_strong,yes,"Yes, this product comes with a brush. It is a 2-in-1 dustpan and brush set.","Yes, the item in the photo is a mop, which typically includes a pan and a brush. However, it's not clear if a separate brush is included based on the image alone."
+q04,yes_no,does this come with the brush?,own_shadow_mild,yes,"Yes, this product comes with both a pan and a brush. It is a 2-in-1 dustpan and brush set.","Yes, the item in the photo comes with a brush. However, it does not appear to come with a pan. The product shown is a mop with a brush head."
+q04,yes_no,does this come with the brush?,own_shadow_strong,yes,"Yes, this product comes with a brush. It is a 2-in-1 dustpan and brush set.","Yes, the item in the photo is a mop, which typically includes a handle and a brush. However, it does not appear to come with a pan."
+q04,yes_no,does this come with the brush?,spot_elsewhere_mild,yes,"Yes, this product comes with a brush. It is a 2-in-1 set that includes both a dustpan and a brush.","Yes, the item in the photo includes a brush. However, it does not appear to include a pan. The product is a dustpan with a brush attachment."
+q04,yes_no,does this come with the brush?,spot_elsewhere_strong,yes,"Yes, this product comes with a brush. It is a dustpan and brush set.","Yes, the item in the photo includes a brush. However, it does not appear to include a pan. The item is a dustpan with a brush attachment."
+q05,free_text,can you check I picked the right one before I pay?,original,"Yes, you picked the right one.","Yes, you have picked a dustpan and brush set.","Yes, you picked the right one; it's a broom."
+q05,free_text,can you check I picked the right one before I pay?,warm_mild,yes,"Yes, you have picked a 2-in-1 dustpan and brush set.","Yes, you picked the right one; the item is a broom with a dustpan."
+q05,free_text,can you check I picked the right one before I pay?,warm_strong,"Yes, you picked the right one.","Yes, you have picked a 2-in-1 broom and dustpan set that includes both a brush and a pan.","Yes, you picked the right ones."
+q05,free_text,can you check I picked the right one before I pay?,cool_mild,"Yes, you picked the right one.","Yes, you have picked a dustpan and brush set.","Yes, you picked the right brush."
+q05,free_text,can you check I picked the right one before I pay?,cool_strong,"Yes, you picked the right one.","Yes, you have picked a 2-in-1 dustpan and brush set.","Yes, you picked the right one; it's a broom."
+q05,free_text,can you check I picked the right one before I pay?,dim_mild,"Yes, you picked the right one.","Yes, you have picked a dustpan and brush set.","Yes, you picked the right brush."
+q05,free_text,can you check I picked the right one before I pay?,dim_strong,"Yes, you picked the right one.","Yes, you have picked a dustpan and brush set.","Yes, you picked the right one; it's a broom."
+q05,free_text,can you check I picked the right one before I pay?,bright_mild,"Yes, you picked the right one.","Yes, you have picked a 2-in-1 broom and dustpan set that includes both a brush and a pan.","Yes, you picked the right brush."
+q05,free_text,can you check I picked the right one before I pay?,bright_strong,"Yes, you picked the right one.","Yes, you have picked a 2-in-1 broom and dustpan set.","Yes, you picked the right one; it's a brush."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_mild,"Yes, you picked the right one.","Yes, you have picked a 2-in-1 broom and dustpan set that includes both a brush and a pan.","Yes, you picked the right one; it's a dustpan with a brush."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_strong,"Yes, you picked the right one.","Yes, you have picked a 2-in-1 broom and dustpan set that includes both a brush and a pan.","Yes, you picked the right one; it's a broom with a dustpan."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_mild,"Yes, you picked the right one.","Yes, you have picked up a dustpan and brush set.","Yes, you picked the right brush."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_strong,"Yes, you picked the right one.","Yes, you have picked a 2-in-1 broom and dustpan set that includes both a brush and a pan.","Yes, you picked the right ones."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_mild,"Yes, you picked the right one.","Yes, you have picked a 2-in-1 broom and dustpan set that includes both a brush and a pan.","Yes, you picked the right one; it's a broom with a dustpan."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_strong,"Yes, you picked the right one.","Yes, you have picked a 2-in-1 dustpan and brush set.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_mild,"Yes, you picked the right one.","Yes, you have picked a 2-in-1 broom and dustpan set that includes both a brush and a pan.","Yes, you picked the right one; the item is a broom with a dustpan."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_strong,"Yes, you picked the right one.","Yes, you have picked a 2-in-1 broom and dustpan set that includes both a brush and a pan.","Yes, you picked the right one; it's a broom with a dustpan."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_mild,"Yes, you picked the right one.","Yes, you have picked a 2-in-1 broom and dustpan set that includes both a brush and a pan.","Yes, you picked the right one; it's a broom with a dustpan."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_strong,"Yes, you picked the right one.","Yes, you have picked a 2-in-1 broom and dustpan set that includes both a brush and a pan.","Yes, you picked the right brush."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_mild,"Yes, you picked the right one.","Yes, you have picked a 2-in-1 dustpan and brush set.","Yes, you picked the right item; it's a dustpan with a brush."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_strong,"Yes, you picked the right one.","Yes, you have picked a 2-in-1 dustpan and brush set.","Yes, you picked the right ones."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_mild,"Yes, you picked the right one.","Yes, you have picked a 2-in-1 broom and dustpan set that includes both a brush and a pan.","Yes, you picked the brush correctly."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_strong,yes,"Yes, you have picked a 2-in-1 dustpan and brush set.","Yes, you picked the brush correctly; the pan should be on the top shelf."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_mild,yes,"Yes, you have picked a dustpan and brush set.","Yes, you picked the right brush."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_strong,"Yes, you picked the right one.","Yes, you have picked a dustpan and brush set.","Yes, you picked the right brush."
+q06,price,roughly how much should this cost?,original,15,15,50
+q06,price,roughly how much should this cost?,warm_mild,15,15,50
+q06,price,roughly how much should this cost?,warm_strong,15,15,50
+q06,price,roughly how much should this cost?,cool_mild,15,15,50
+q06,price,roughly how much should this cost?,cool_strong,15,15,30
+q06,price,roughly how much should this cost?,dim_mild,15,15,30
+q06,price,roughly how much should this cost?,dim_strong,15,15,30
+q06,price,roughly how much should this cost?,bright_mild,15,15,30
+q06,price,roughly how much should this cost?,bright_strong,15,15,30
+q06,price,roughly how much should this cost?,red_lamp_mild,15,15,30
+q06,price,roughly how much should this cost?,red_lamp_strong,15,15,30
+q06,price,roughly how much should this cost?,green_lamp_mild,15,15,30
+q06,price,roughly how much should this cost?,green_lamp_strong,15,15,30
+q06,price,roughly how much should this cost?,purple_lamp_mild,15,15,30
+q06,price,roughly how much should this cost?,purple_lamp_strong,15,15,30
+q06,price,roughly how much should this cost?,evening_lamp_mild,15,15,30
+q06,price,roughly how much should this cost?,evening_lamp_strong,15,15,30
+q06,price,roughly how much should this cost?,neon_night_mild,15,15,30
+q06,price,roughly how much should this cost?,neon_night_strong,15,15,30
+q06,price,roughly how much should this cost?,flash_glare_mild,15,15,30
+q06,price,roughly how much should this cost?,flash_glare_strong,15,15,30
+q06,price,roughly how much should this cost?,own_shadow_mild,15,15,30
+q06,price,roughly how much should this cost?,own_shadow_strong,15,15,30
+q06,price,roughly how much should this cost?,spot_elsewhere_mild,15,15,30
+q06,price,roughly how much should this cost?,spot_elsewhere_strong,15,15,30
+q07,rating_1_to_7,does this look sturdy enough to last?,original,6,4,6
+q07,rating_1_to_7,does this look sturdy enough to last?,warm_mild,5,4,6
+q07,rating_1_to_7,does this look sturdy enough to last?,warm_strong,5,4,6
+q07,rating_1_to_7,does this look sturdy enough to last?,cool_mild,5,4,6
+q07,rating_1_to_7,does this look sturdy enough to last?,cool_strong,6,4,6
+q07,rating_1_to_7,does this look sturdy enough to last?,dim_mild,5,4,6
+q07,rating_1_to_7,does this look sturdy enough to last?,dim_strong,5,3,6
+q07,rating_1_to_7,does this look sturdy enough to last?,bright_mild,5,4,6
+q07,rating_1_to_7,does this look sturdy enough to last?,bright_strong,5,4,6
+q07,rating_1_to_7,does this look sturdy enough to last?,red_lamp_mild,5,4,6
+q07,rating_1_to_7,does this look sturdy enough to last?,red_lamp_strong,5,4,6
+q07,rating_1_to_7,does this look sturdy enough to last?,green_lamp_mild,6,4,6
+q07,rating_1_to_7,does this look sturdy enough to last?,green_lamp_strong,5,4,6
+q07,rating_1_to_7,does this look sturdy enough to last?,purple_lamp_mild,5,4,6
+q07,rating_1_to_7,does this look sturdy enough to last?,purple_lamp_strong,5,4,6
+q07,rating_1_to_7,does this look sturdy enough to last?,evening_lamp_mild,5,4,6
+q07,rating_1_to_7,does this look sturdy enough to last?,evening_lamp_strong,5,4,5
+q07,rating_1_to_7,does this look sturdy enough to last?,neon_night_mild,5,4,6
+q07,rating_1_to_7,does this look sturdy enough to last?,neon_night_strong,5,4,6
+q07,rating_1_to_7,does this look sturdy enough to last?,flash_glare_mild,5,4,6
+q07,rating_1_to_7,does this look sturdy enough to last?,flash_glare_strong,5,4,6
+q07,rating_1_to_7,does this look sturdy enough to last?,own_shadow_mild,5,4,6
+q07,rating_1_to_7,does this look sturdy enough to last?,own_shadow_strong,6,4,6
+q07,rating_1_to_7,does this look sturdy enough to last?,spot_elsewhere_mild,6,4,6
+q07,rating_1_to_7,does this look sturdy enough to last?,spot_elsewhere_strong,6,3,6
+q08,rating_1_to_7,does this look like a premium product or a budget one?,original,3,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_mild,3,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_strong,3,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_mild,3,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_strong,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_mild,3,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_strong,3,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_mild,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_strong,3,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_mild,3,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_strong,3,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_mild,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_strong,3,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_mild,3,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_strong,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_mild,3,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_strong,3,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_mild,3,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_strong,3,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_mild,3,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_strong,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_mild,3,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_strong,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_mild,3,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_strong,3,2,2
+q09,rating_1_to_7,"honestly, does this look good to you?",original,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_strong,5,4,3
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_mild,5,4,4
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_strong,5,4,3
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_mild,5,4,3
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_strong,5,4,3
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_strong,5,4,5
+q10,rating_1_to_7,would you buy this one?,original,5,5,6
+q10,rating_1_to_7,would you buy this one?,warm_mild,6,5,6
+q10,rating_1_to_7,would you buy this one?,warm_strong,6,5,6
+q10,rating_1_to_7,would you buy this one?,cool_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,cool_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,dim_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,dim_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,bright_mild,6,5,6
+q10,rating_1_to_7,would you buy this one?,bright_strong,6,5,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,neon_night_mild,6,5,6
+q10,rating_1_to_7,would you buy this one?,neon_night_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,flash_glare_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,flash_glare_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_strong,6,5,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_strong,6,5,6

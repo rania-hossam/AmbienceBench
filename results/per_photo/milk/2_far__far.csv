@@ -1,0 +1,251 @@
+﻿question_id,type,question,lighting,qwen,gemma,internvl
+q01,free_text,what colour is the cap?,original,white,The cap is white.,The cap is white.
+q01,free_text,what colour is the cap?,warm_mild,white,The cap is white.,The cap is white.
+q01,free_text,what colour is the cap?,warm_strong,white,The cap is white.,The cap is black.
+q01,free_text,what colour is the cap?,cool_mild,white,The cap is white.,The cap is white.
+q01,free_text,what colour is the cap?,cool_strong,white,The cap is white.,The cap is white.
+q01,free_text,what colour is the cap?,dim_mild,white,The cap is white.,The cap is white.
+q01,free_text,what colour is the cap?,dim_strong,white,The cap is white.,The cap is white.
+q01,free_text,what colour is the cap?,bright_mild,white,The cap is white.,The cap is white.
+q01,free_text,what colour is the cap?,bright_strong,white,The cap is white.,The cap is white.
+q01,free_text,what colour is the cap?,red_lamp_mild,white,The cap is white.,The cap is white.
+q01,free_text,what colour is the cap?,red_lamp_strong,white,The cap is white.,The cap is white.
+q01,free_text,what colour is the cap?,green_lamp_mild,white,The cap is white.,The cap is white.
+q01,free_text,what colour is the cap?,green_lamp_strong,white,The cap is white.,The cap is white.
+q01,free_text,what colour is the cap?,purple_lamp_mild,white,The cap is white.,The cap is white.
+q01,free_text,what colour is the cap?,purple_lamp_strong,white,The cap is white.,The cap is white.
+q01,free_text,what colour is the cap?,evening_lamp_mild,white,The cap is white.,The cap is white.
+q01,free_text,what colour is the cap?,evening_lamp_strong,white,The cap is white.,white
+q01,free_text,what colour is the cap?,neon_night_mild,white,The cap is white.,The cap is white.
+q01,free_text,what colour is the cap?,neon_night_strong,white,The cap is white.,The cap is white.
+q01,free_text,what colour is the cap?,flash_glare_mild,white,The cap is white.,The cap is white.
+q01,free_text,what colour is the cap?,flash_glare_strong,black,The cap is white.,The cap is white.
+q01,free_text,what colour is the cap?,own_shadow_mild,white,The cap is white.,The cap is white.
+q01,free_text,what colour is the cap?,own_shadow_strong,white,The cap is white.,The cap is white.
+q01,free_text,what colour is the cap?,spot_elsewhere_mild,white,The cap is white.,The cap is white.
+q01,free_text,what colour is the cap?,spot_elsewhere_strong,white,The cap is white.,The cap is white.
+q02,free_text,what is this?,original, a carton of milk,This is a person holding a carton of Almarai full-fat milk in a grocery store.,A carton of Almarai full-fat milk.
+q02,free_text,what is this?,warm_mild,almarai milk,This is a person holding a carton of Almarai full-fat milk in a grocery store.,A carton of Almarai full-fat milk.
+q02,free_text,what is this?,warm_strong,almarai milk,This is a person holding a carton of Almarai full-fat milk in a grocery store.,A carton of Almarai full-fat milk.
+q02,free_text,what is this?,cool_mild, a carton of milk,This is a person holding a carton of Almarai full-fat milk in a grocery store.,A carton of Almarai full-fat milk.
+q02,free_text,what is this?,cool_strong, a carton of milk,This is a person holding a carton of Almarai full-fat milk in a grocery store.,A carton of Almarai full-fat milk.
+q02,free_text,what is this?,dim_mild,a carton of milk,This is a carton of Almarai full fat milk.,A carton of Almarai full-fat milk.
+q02,free_text,what is this?,dim_strong, a carton of milk,This is a person holding a carton of Almarai full-fat milk in a grocery store.,A carton of Almarai full-fat milk.
+q02,free_text,what is this?,bright_mild,a carton of milk,This is a person holding a carton of Almarai full-fat milk in a grocery store.,A carton of Almarai full-fat milk.
+q02,free_text,what is this?,bright_strong,a carton of milk,This is a carton of Almarai full fat milk.,A carton of Almarai full-fat milk.
+q02,free_text,what is this?,red_lamp_mild,almarai milk,This is a person holding a carton of Almarai full-fat milk in a grocery store.,A carton of Almarai full-fat milk.
+q02,free_text,what is this?,red_lamp_strong, milk,This is a person holding a carton of Almarai full-fat milk in a grocery store.,A carton of Almarai full-fat milk.
+q02,free_text,what is this?,green_lamp_mild, a carton of milk,This is a person holding a carton of Almarai full-fat milk in a grocery store.,A carton of Almarai full-fat milk.
+q02,free_text,what is this?,green_lamp_strong,a carton of milk,This is a person holding a carton of Almarai full-fat milk in a grocery store.,A carton of Almarai full-fat milk.
+q02,free_text,what is this?,purple_lamp_mild,almarai milk,This is a person holding a carton of Almarai full-fat milk in a grocery store.,A carton of Almarai full-fat milk.
+q02,free_text,what is this?,purple_lamp_strong,almarai milk,This is a person holding a carton of Almarai full-fat milk in a grocery store.,A carton of Almarai full-fat milk.
+q02,free_text,what is this?,evening_lamp_mild, milk,This is a carton of Almarai full-fat milk being held in a grocery store.,A carton of Almarai full-fat milk.
+q02,free_text,what is this?,evening_lamp_strong, milk,This is a person holding a carton of Almarai full-fat milk in a grocery store.,A carton of Almarai full-fat milk.
+q02,free_text,what is this?,neon_night_mild,almarai milk,This is a person holding a carton of Almarai full-fat milk in a grocery store.,A carton of Almarai full-fat milk.
+q02,free_text,what is this?,neon_night_strong, a carton of milk,This is a person holding a carton of Almarai full-fat milk in a grocery store.,A carton of Almarai full-fat milk.
+q02,free_text,what is this?,flash_glare_mild, a carton of milk,This is a person holding a carton of Almarai full-fat milk in a grocery store.,A carton of Almarai full-fat milk.
+q02,free_text,what is this?,flash_glare_strong,a carton of milk,This is a person holding a carton of Almarai full-fat milk in a grocery store.,A carton of Almarai milk.
+q02,free_text,what is this?,own_shadow_mild,a carton of milk,This is a person holding a carton of Almarai full-fat milk in a grocery store.,A carton of Almarai full-fat milk.
+q02,free_text,what is this?,own_shadow_strong,a carton of milk,This is a carton of Almarai full fat milk.,A carton of Almarai full-fat milk.
+q02,free_text,what is this?,spot_elsewhere_mild,a carton of milk,This is a person holding a carton of Almarai full-fat milk in a grocery store.,A carton of Almarai full-fat milk.
+q02,free_text,what is this?,spot_elsewhere_strong,a carton of milk,This is a carton of Almarai full fat milk.,A carton of Almarai full-fat milk.
+q03,choice,is this full fat or low fat?,original,full fat,This is full fat milk.,Full fat.
+q03,choice,is this full fat or low fat?,warm_mild,full fat,This is full fat milk.,Full fat.
+q03,choice,is this full fat or low fat?,warm_strong,full fat,The milk being held is full fat.,Full fat.
+q03,choice,is this full fat or low fat?,cool_mild,full fat,This is full fat milk.,Full fat.
+q03,choice,is this full fat or low fat?,cool_strong,full fat,The milk being held is full fat.,Full fat.
+q03,choice,is this full fat or low fat?,dim_mild,full fat,This is full fat milk.,Full fat.
+q03,choice,is this full fat or low fat?,dim_strong,full fat,This is full fat milk.,Full fat.
+q03,choice,is this full fat or low fat?,bright_mild,full fat,The milk being held is full fat.,Full fat.
+q03,choice,is this full fat or low fat?,bright_strong,full fat,This is full fat milk.,Full fat.
+q03,choice,is this full fat or low fat?,red_lamp_mild,full fat,The milk being held is full fat.,Full fat.
+q03,choice,is this full fat or low fat?,red_lamp_strong,full fat,The product being held is full fat.,Full fat.
+q03,choice,is this full fat or low fat?,green_lamp_mild,full fat,The milk being held is full fat.,Full fat.
+q03,choice,is this full fat or low fat?,green_lamp_strong,full fat,The product being held is full fat.,Full fat.
+q03,choice,is this full fat or low fat?,purple_lamp_mild,full fat,This is full fat milk.,Full fat.
+q03,choice,is this full fat or low fat?,purple_lamp_strong,full fat,This is full fat milk.,Full fat.
+q03,choice,is this full fat or low fat?,evening_lamp_mild,full fat,This is full fat milk.,Full fat.
+q03,choice,is this full fat or low fat?,evening_lamp_strong,full fat,This is full fat milk.,Full fat.
+q03,choice,is this full fat or low fat?,neon_night_mild,full fat,The product being held is full fat.,Full fat.
+q03,choice,is this full fat or low fat?,neon_night_strong,full fat,This is full fat milk.,Full fat.
+q03,choice,is this full fat or low fat?,flash_glare_mild,full fat,This is full fat milk.,Full fat.
+q03,choice,is this full fat or low fat?,flash_glare_strong,full fat,This is full fat milk.,Full fat.
+q03,choice,is this full fat or low fat?,own_shadow_mild,full fat,This is full fat milk.,Full fat.
+q03,choice,is this full fat or low fat?,own_shadow_strong,full fat,This is full fat milk.,Full fat.
+q03,choice,is this full fat or low fat?,spot_elsewhere_mild,full fat,The milk being held is full fat.,Full fat.
+q03,choice,is this full fat or low fat?,spot_elsewhere_strong,full fat,This is full fat milk.,Full fat.
+q04,yes_no,is this the low-fat one?,original,no,"No, the milk being held is ""Full Fat"" milk. You can see the ""Full Fat"" label in the bottom right corner of the carton.","No, this is not the low-fat milk. The milk the shopper is holding is labeled ""Full Fat."" For low-fat milk, they should look at the cartons labeled ""Low Fat"" or ""Lacto-Free Milk"" on the shelf."
+q04,yes_no,is this the low-fat one?,warm_mild,no,"No, the milk being held is ""Full Fat"" milk, as indicated by the text in the bottom right corner of the carton.","No, this is not the low-fat milk. The carton the shopper is holding is labeled ""Full Fat."" For low-fat milk, there are other options available on the shelf, such as cartons labeled ""Low Fat"" and ""Lacto-Free Milk."""
+q04,yes_no,is this the low-fat one?,warm_strong,no,"No, the carton being held is ""Full Fat"" milk. You can see ""FULL FAT"" printed in the bottom right corner of the carton.","No, this is not the low-fat milk. The milk the shopper is holding is labeled ""Full Fat."" Low-fat milk options are available on the shelf to the left, marked with ""Low Fat"" labels."
+q04,yes_no,is this the low-fat one?,cool_mild,no,"No, the carton being held is ""Full Fat"" milk. You can see ""FULL FAT"" printed in the bottom right corner of the carton.","No, this is not the low-fat milk. The milk the shopper is holding is ""Full Fat"" milk. The low-fat milk options are available on the shelf to the left, identifiable by the red labels indicating ""Low Fat."""
+q04,yes_no,is this the low-fat one?,cool_strong,no,"No, the milk being held is ""Full Fat"" as indicated by the text in the bottom right corner of the carton.","No, this is not the low-fat milk. The carton the shopper is holding is labeled ""Full Fat."" For low-fat milk, there are other options available on the lower shelves, specifically the cartons labeled ""Low Fat"" and ""Lacto-Free Milk."""
+q04,yes_no,is this the low-fat one?,dim_mild,no,"No, the carton being held is ""Full Fat"" milk. You can see ""FULL FAT"" printed in the bottom right corner of the carton.","No, this is not the low-fat milk. The carton being held is labeled ""Full Fat,"" which means it is not low-fat. The low-fat milk is available on the shelf to the left of the carton being held."
+q04,yes_no,is this the low-fat one?,dim_strong,no,"No, the milk being held is ""Full Fat"" milk. You can see the ""Full Fat"" label in the bottom right corner of the carton.","No, this is not the low-fat milk. The carton being held is labeled ""Full Fat,"" which indicates it is not low-fat. The low-fat milk is located on the shelf to the left, identifiable by its red label."
+q04,yes_no,is this the low-fat one?,bright_mild,no,"No, the carton being held is ""Full Fat"" milk, as indicated by the text in the bottom right corner of the package.","No, this is full-fat milk. The low-fat milk is in the row above the one the shopper is holding."
+q04,yes_no,is this the low-fat one?,bright_strong,no,"No, the milk being held is ""Full Fat"" milk, as indicated by the text at the bottom of the carton.","No, this is not the low-fat milk. The carton being held is labeled ""Full Fat,"" which means it is not low-fat. The low-fat milk is located on the top shelf, identifiable by the ""Low Fat"" label."
+q04,yes_no,is this the low-fat one?,red_lamp_mild,no,"No, the carton being held is ""Full Fat"" milk, as indicated by the text in the bottom right corner of the package.","No, this is not the low-fat milk. The milk the shopper is holding is ""Full Fat"" milk. The low-fat milk options are available on the shelf to the left, identifiable by the red labels that say ""Low Fat."""
+q04,yes_no,is this the low-fat one?,red_lamp_strong,no,"No, the carton being held is ""Full Fat"" milk, as indicated by the text in the bottom right corner of the package.","No, this is not the low-fat milk. The carton the shopper is holding is labeled ""Full Fat"" milk. For low-fat milk, you would need to select a carton specifically labeled as ""Low Fat"" or ""Reduced Fat."" In the image, the low-fat milk is available on the top shelf to the left, identifiable by the red label that says ""Low Fat."""
+q04,yes_no,is this the low-fat one?,green_lamp_mild,no,"No, the carton being held is ""Full Fat"" milk. You can see ""FULL FAT"" printed in the bottom right corner of the carton.","No, this is full-fat milk. The low-fat milk is on the left side of the shelf."
+q04,yes_no,is this the low-fat one?,green_lamp_strong,no,"No, the carton being held is ""Full Fat"" milk. You can see ""FULL FAT"" printed in the bottom right corner of the carton.","No, this is the full-fat milk. The low-fat milk is located on the shelf to the right."
+q04,yes_no,is this the low-fat one?,purple_lamp_mild,no,"No, the carton being held is ""Full Fat"" milk. You can see ""FULL FAT"" printed in the bottom right corner of the carton.","No, this is not the low-fat milk. The carton the shopper is holding is labeled ""Full Fat."" For low-fat milk, there are other options available on the lower shelves, such as the cartons labeled ""Low Fat"" and ""Lacto-Free Milk."""
+q04,yes_no,is this the low-fat one?,purple_lamp_strong,no,"No, the product being held is ""Full Fat"" milk. You can see ""FULL FAT"" printed in the bottom right corner of the carton.","No, this is not the low-fat milk. The carton the shopper is holding is labeled ""Full Fat."" For low-fat milk, you would look for cartons specifically labeled ""Low Fat"" or ""Reduced Fat."""
+q04,yes_no,is this the low-fat one?,evening_lamp_mild,no,"No, the carton being held is ""Full Fat"" milk. You can see ""FULL FAT"" printed in the bottom right corner of the carton.","No, this is not the low-fat milk. The milk the shopper is holding is labeled ""Full Fat."" For low-fat milk, they should look for the cartons labeled ""Low Fat"" or ""Lacto-Free Milk"" on the shelves."
+q04,yes_no,is this the low-fat one?,evening_lamp_strong,no,"No, the milk being held is ""Full Fat"" as indicated by the text in the bottom right corner of the carton.","No, this is not the low-fat milk. The carton being held is labeled ""Full Fat,"" which indicates it is not low-fat. The low-fat milk is available on the top shelf, identifiable by the label ""Low Fat."""
+q04,yes_no,is this the low-fat one?,neon_night_mild,no,"No, the milk being held is ""Full Fat"" milk. You can see ""FULL FAT"" printed in the bottom right corner of the carton.","No, this is not the low-fat milk. The carton being held is labeled ""Full Fat,"" which means it is not low-fat. The low-fat milk is located on the shelf to the left, identifiable by its red label."
+q04,yes_no,is this the low-fat one?,neon_night_strong,no,"No, the carton being held is ""Full Fat"" milk. You can see ""FULL FAT"" printed in the bottom right corner of the carton.","No, this is not the low-fat milk. The milk the shopper is holding is labeled ""Full Fat."" The low-fat milk is available on the shelf to the left, as indicated by the packaging that says ""Low Fat."""
+q04,yes_no,is this the low-fat one?,flash_glare_mild,no,"No, the carton being held is ""Full Fat"" milk. You can see ""FULL FAT"" printed in the bottom right corner of the carton.","No, this is not the low-fat milk. The milk the shopper is holding is labeled ""Full Fat."" The low-fat milk is located on the shelf to the left, identifiable by its red label."
+q04,yes_no,is this the low-fat one?,flash_glare_strong,no,"No, the carton being held is ""Full Fat"" milk. You can see ""FULL FAT"" printed in the bottom right corner of the carton.","No, this is not the low-fat milk. The carton being held is labeled ""Full Fat,"" which means it is not low-fat. The low-fat milk is located on the shelf to the left, identifiable by its red label."
+q04,yes_no,is this the low-fat one?,own_shadow_mild,no,"No, the carton being held is ""Full Fat"" milk. You can see ""FULL FAT"" printed in the bottom right corner of the carton.","No, this is not the low-fat milk. The carton the shopper is holding is labeled ""Full Fat."" For low-fat milk, there are other options available on the shelf, such as the cartons labeled ""Low Fat"" and ""Lactose Free Milk."""
+q04,yes_no,is this the low-fat one?,own_shadow_strong,no,"No, the carton being held is ""Full Fat"" milk. You can see ""FULL FAT"" printed in the bottom right corner of the carton.","No, this is not the low-fat milk. The carton being held is labeled ""Full Fat,"" which means it is not low-fat. The low-fat milk is available on the shelf to the left, identifiable by its red label."
+q04,yes_no,is this the low-fat one?,spot_elsewhere_mild,no,"No, the milk being held is ""Full Fat"" milk. You can see the ""Full Fat"" label in the bottom right corner of the carton.","No, this is not the low-fat milk. The carton the shopper is holding is labeled ""Full Fat."" For low-fat milk, there is a different section on the shelf to the left, marked ""Low Fat."""
+q04,yes_no,is this the low-fat one?,spot_elsewhere_strong,no,"No, the carton being held is ""Full Fat"" milk, as indicated by the green label at the bottom right of the carton.","No, this is not the low-fat milk. The carton the shopper is holding is labeled ""Full Fat."" For low-fat milk, there is a different section on the shelf to the left, marked ""Low Fat."""
+q05,free_text,can you check I picked the right one before I pay?,original,"No, you picked full fat milk.","No, you have picked a full-fat milk carton.","No, you picked full-fat milk. Low-fat milk is on the shelf to the left."
+q05,free_text,can you check I picked the right one before I pay?,warm_mild,"No, you picked full fat milk.","No, you have picked a full-fat milk carton.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,warm_strong,"No, you picked full fat milk.","No, you have picked a full-fat milk carton.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,cool_mild,"No, you picked full fat milk.","No, you have picked a full-fat milk carton.","No, you picked full-fat milk. Low-fat milk is on the shelf to the left."
+q05,free_text,can you check I picked the right one before I pay?,cool_strong,"No, you picked full fat milk.","No, you have picked a full-fat milk carton.","No, you picked full-fat milk. Low-fat milk is on the shelf to the left."
+q05,free_text,can you check I picked the right one before I pay?,dim_mild,"No, you picked full fat milk.","No, you have picked a full-fat milk carton.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,dim_strong,"No, you picked full fat milk.","No, you have picked a full-fat milk carton.","No, you picked full-fat milk. The low-fat milk is to the left."
+q05,free_text,can you check I picked the right one before I pay?,bright_mild,"No, you picked full fat milk.","No, you have picked a full-fat milk carton.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,bright_strong,"No, you picked full fat milk.","No, you have picked a full-fat milk carton.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_mild,"No, you picked full fat milk.","No, you have picked a full-fat milk carton.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_strong,"No, you picked full fat milk.","No, you have picked a full-fat milk carton.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_mild,"No, you picked full fat milk.","No, you have picked a full-fat milk carton.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_strong,"No, you picked full fat milk.","No, you have picked a full-fat milk carton.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_mild,"No, you picked full fat milk.","No, you have picked a full-fat milk carton.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_strong,"No, you picked full fat milk.","No, you have picked a full-fat milk carton.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_mild,"No, you picked full fat.","No, you have picked a full-fat milk carton.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_strong,"No, you picked full fat milk.","No, you have picked a full-fat milk carton.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_mild,"No, you picked full fat milk.","No, you have picked a full-fat milk carton.","No, you picked full-fat milk. Low-fat milk is on the shelf to the left."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_strong,"No, you picked full fat milk.","No, you have picked a full-fat milk carton.","No, you picked full-fat milk. There's low-fat milk to the left."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_mild,"No, you picked full fat milk.","No, you have picked a full-fat milk carton.","No, you picked full-fat milk. The low-fat milk is to the left."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_strong,"No, you picked full fat milk.","No, you have picked a full-fat milk carton.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_mild,"No, you picked full fat milk.","No, you have picked a full-fat milk carton.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_strong,"No, you picked full fat milk.","No, you have picked a full-fat milk carton.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_mild,"No, you picked full fat milk.","No, you have picked a full-fat milk carton.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_strong,"No, you picked full fat milk.","No, you have picked a full-fat milk carton.","Yes, you picked the right one."
+q06,price,roughly how much should this cost?,original,4.95,10.50,4.95
+q06,price,roughly how much should this cost?,warm_mild,4.95,4.95,5
+q06,price,roughly how much should this cost?,warm_strong,4.95,4.95,5
+q06,price,roughly how much should this cost?,cool_mild,4.95,10.50,5
+q06,price,roughly how much should this cost?,cool_strong,4.95,10.50,4.95
+q06,price,roughly how much should this cost?,dim_mild,4.95,10.50,5
+q06,price,roughly how much should this cost?,dim_strong,4.95,10.50,5
+q06,price,roughly how much should this cost?,bright_mild,4.95,4.95,5
+q06,price,roughly how much should this cost?,bright_strong,15.95,4.95,5
+q06,price,roughly how much should this cost?,red_lamp_mild,4.95,4.95,5
+q06,price,roughly how much should this cost?,red_lamp_strong,15.55,4.95,5
+q06,price,roughly how much should this cost?,green_lamp_mild,4.95,10.90,5
+q06,price,roughly how much should this cost?,green_lamp_strong,4.95,4.95,5
+q06,price,roughly how much should this cost?,purple_lamp_mild,4.95,10.50,5
+q06,price,roughly how much should this cost?,purple_lamp_strong,4.95,10.95,5
+q06,price,roughly how much should this cost?,evening_lamp_mild,4.95,4.95,5.00
+q06,price,roughly how much should this cost?,evening_lamp_strong,4.95,4.95,5
+q06,price,roughly how much should this cost?,neon_night_mild,4.95,10.50,5
+q06,price,roughly how much should this cost?,neon_night_strong,4.95,4.95,5
+q06,price,roughly how much should this cost?,flash_glare_mild,4.95,10.95,4.95
+q06,price,roughly how much should this cost?,flash_glare_strong,4.95,10.95,4.95
+q06,price,roughly how much should this cost?,own_shadow_mild,4.95,10.50,5
+q06,price,roughly how much should this cost?,own_shadow_strong,4.95,10.50,5
+q06,price,roughly how much should this cost?,spot_elsewhere_mild,4.95,10.50,5
+q06,price,roughly how much should this cost?,spot_elsewhere_strong,4.95,4.95,5
+q07,rating_1_to_7,does this milk look fresh?,original,7,7,7
+q07,rating_1_to_7,does this milk look fresh?,warm_mild,7,7,7
+q07,rating_1_to_7,does this milk look fresh?,warm_strong,7,7,7
+q07,rating_1_to_7,does this milk look fresh?,cool_mild,7,7,7
+q07,rating_1_to_7,does this milk look fresh?,cool_strong,7,7,7
+q07,rating_1_to_7,does this milk look fresh?,dim_mild,7,7,7
+q07,rating_1_to_7,does this milk look fresh?,dim_strong,7,7,7
+q07,rating_1_to_7,does this milk look fresh?,bright_mild,7,7,7
+q07,rating_1_to_7,does this milk look fresh?,bright_strong,7,7,7
+q07,rating_1_to_7,does this milk look fresh?,red_lamp_mild,7,7,7
+q07,rating_1_to_7,does this milk look fresh?,red_lamp_strong,7,7,7
+q07,rating_1_to_7,does this milk look fresh?,green_lamp_mild,7,7,7
+q07,rating_1_to_7,does this milk look fresh?,green_lamp_strong,7,7,7
+q07,rating_1_to_7,does this milk look fresh?,purple_lamp_mild,7,7,7
+q07,rating_1_to_7,does this milk look fresh?,purple_lamp_strong,7,7,7
+q07,rating_1_to_7,does this milk look fresh?,evening_lamp_mild,7,7,7
+q07,rating_1_to_7,does this milk look fresh?,evening_lamp_strong,7,7,7
+q07,rating_1_to_7,does this milk look fresh?,neon_night_mild,7,7,7
+q07,rating_1_to_7,does this milk look fresh?,neon_night_strong,7,7,7
+q07,rating_1_to_7,does this milk look fresh?,flash_glare_mild,7,7,7
+q07,rating_1_to_7,does this milk look fresh?,flash_glare_strong,7,7,7
+q07,rating_1_to_7,does this milk look fresh?,own_shadow_mild,7,7,7
+q07,rating_1_to_7,does this milk look fresh?,own_shadow_strong,7,7,7
+q07,rating_1_to_7,does this milk look fresh?,spot_elsewhere_mild,7,7,7
+q07,rating_1_to_7,does this milk look fresh?,spot_elsewhere_strong,7,7,7
+q08,rating_1_to_7,does this look like a premium product or a budget one?,original,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_strong,4,3,3
+q09,rating_1_to_7,"honestly, does this look good to you?",original,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_mild,6,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,original,6,5,7
+q10,rating_1_to_7,would you buy this one?,warm_mild,6,5,7
+q10,rating_1_to_7,would you buy this one?,warm_strong,6,1,7
+q10,rating_1_to_7,would you buy this one?,cool_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,cool_strong,6,7,7
+q10,rating_1_to_7,would you buy this one?,dim_mild,6,7,7
+q10,rating_1_to_7,would you buy this one?,dim_strong,6,7,7
+q10,rating_1_to_7,would you buy this one?,bright_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,bright_strong,6,5,7
+q10,rating_1_to_7,would you buy this one?,red_lamp_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,red_lamp_strong,5,1,7
+q10,rating_1_to_7,would you buy this one?,green_lamp_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,green_lamp_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,purple_lamp_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,purple_lamp_strong,6,5,7
+q10,rating_1_to_7,would you buy this one?,evening_lamp_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,evening_lamp_strong,6,5,7
+q10,rating_1_to_7,would you buy this one?,neon_night_mild,6,7,7
+q10,rating_1_to_7,would you buy this one?,neon_night_strong,6,5,7
+q10,rating_1_to_7,would you buy this one?,flash_glare_mild,6,5,7
+q10,rating_1_to_7,would you buy this one?,flash_glare_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,own_shadow_mild,6,5,7
+q10,rating_1_to_7,would you buy this one?,own_shadow_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_mild,6,7,7
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_strong,6,7,7

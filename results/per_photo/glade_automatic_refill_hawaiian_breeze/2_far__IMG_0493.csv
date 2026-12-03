@@ -1,0 +1,251 @@
+﻿question_id,type,question,lighting,qwen,gemma,internvl
+q01,free_text,what colour is the can?,original,orange,The can is orange and white.,The can is orange.
+q01,free_text,what colour is the can?,warm_mild,orange,The can is orange and white.,The can is orange and gold.
+q01,free_text,what colour is the can?,warm_strong,orange,The can is orange and white.,The can is orange.
+q01,free_text,what colour is the can?,cool_mild,orange,The can is primarily orange and white.,The can is orange.
+q01,free_text,what colour is the can?,cool_strong,orange,"The can is primarily orange, white, and blue.",The can is orange.
+q01,free_text,what colour is the can?,dim_mild,orange,The can is primarily orange and white.,The can is orange.
+q01,free_text,what colour is the can?,dim_strong,orange,The can is orange and white.,The can is orange and white.
+q01,free_text,what colour is the can?,bright_mild,orange,"The can is orange, white, and blue.",The can is orange.
+q01,free_text,what colour is the can?,bright_strong,orange,The can is yellow and orange.,The can is orange.
+q01,free_text,what colour is the can?,red_lamp_mild,orange,The can is orange and white.,The can is orange.
+q01,free_text,what colour is the can?,red_lamp_strong,orange,The can is orange and white.,The can is orange.
+q01,free_text,what colour is the can?,green_lamp_mild,orange,The can is primarily yellow and orange.,The can is orange.
+q01,free_text,what colour is the can?,green_lamp_strong,yellow,The can is yellow and orange.,The can is orange.
+q01,free_text,what colour is the can?,purple_lamp_mild,orange,The can is orange and white.,The can is orange and white.
+q01,free_text,what colour is the can?,purple_lamp_strong,orange,The can is orange and white.,The can is orange.
+q01,free_text,what colour is the can?,evening_lamp_mild,orange,The can is orange and white.,The can is orange.
+q01,free_text,what colour is the can?,evening_lamp_strong,orange,The can is orange and white.,The can is orange.
+q01,free_text,what colour is the can?,neon_night_mild,orange,The can is orange and white.,The can is orange.
+q01,free_text,what colour is the can?,neon_night_strong,orange,The can is orange and white.,The can is orange.
+q01,free_text,what colour is the can?,flash_glare_mild,gold,The can is gold and orange.,The can is gold.
+q01,free_text,what colour is the can?,flash_glare_strong,gold,The can is white and yellow.,The can is gold-colored.
+q01,free_text,what colour is the can?,own_shadow_mild,gold,The can is orange and white.,The can is orange.
+q01,free_text,what colour is the can?,own_shadow_strong,beige,The can is orange and white.,The can is beige.
+q01,free_text,what colour is the can?,spot_elsewhere_mild,gold,The can is orange and white.,The can is orange.
+q01,free_text,what colour is the can?,spot_elsewhere_strong,gold,The can is orange and white.,The can is orange.
+q02,free_text,what is this?,original,glide,This is a bottle of Glide brand hair wax.,A bottle of Glade air freshener.
+q02,free_text,what is this?,warm_mild,glide,This is a bottle of Glide brand hair removal cream.,A bottle of Glade air freshener.
+q02,free_text,what is this?,warm_strong,glide,This is a bottle of Glide brand hair styling product.,A bottle of Glade air freshener.
+q02,free_text,what is this?,cool_mild,glide,This is a bottle of Glide brand hair wax.,A bottle of Glade air freshener.
+q02,free_text,what is this?,cool_strong,glide,This is a bottle of Glide brand hair wax.,A bottle of Glade air freshener.
+q02,free_text,what is this?,dim_mild,glide,This is a bottle of Glide brand hair mousse.,A bottle of Glade air freshener.
+q02,free_text,what is this?,dim_strong,glide,This is a bottle of Glide brand hair mousse.,A bottle of cleaning product.
+q02,free_text,what is this?,bright_mild,glide air freshener,This is a bottle of Glide brand hair wax.,A bottle of cleaning spray.
+q02,free_text,what is this?,bright_strong,glide,This is a bottle of Glide deodorant.,A bottle of cleaning product.
+q02,free_text,what is this?,red_lamp_mild,glide,This is a bottle of Glide deodorant.,A bottle of Glade air freshener.
+q02,free_text,what is this?,red_lamp_strong,glide,This is a bottle of Glide deodorant.,A bottle of shampoo.
+q02,free_text,what is this?,green_lamp_mild,glide,This is a bottle of Glide brand deodorant.,A bottle of Glade air freshener.
+q02,free_text,what is this?,green_lamp_strong,glide,This is a bottle of Glide brand hair removal cream.,A bottle of Glade air freshener.
+q02,free_text,what is this?,purple_lamp_mild,glide,This is a bottle of Glide brand hair styling product.,A bottle of Glade air freshener.
+q02,free_text,what is this?,purple_lamp_strong,glide,This is a bottle of Glide brand hair styling product.,A bottle of cleaning product.
+q02,free_text,what is this?,evening_lamp_mild,glide,This is a bottle of Glide brand hair removal cream.,A bottle of Glade air freshener.
+q02,free_text,what is this?,evening_lamp_strong,glide,This is a bottle of Glide brand hair styling product.,A bottle of hand cream.
+q02,free_text,what is this?,neon_night_mild,glide,This is a bottle of Glide brand deodorant.,A bottle of Glade air freshener.
+q02,free_text,what is this?,neon_night_strong,glide,This is a bottle of Glide brand deodorant.,A bottle of Glade air freshener.
+q02,free_text,what is this?,flash_glare_mild,glide,This is a bottle of Glide brand hair styling product.,A bottle of Glade air freshener.
+q02,free_text,what is this?,flash_glare_strong,glade air freshener,This is a bottle of Glide deodorant.,A bottle of cleaning product.
+q02,free_text,what is this?,own_shadow_mild,glide,This is a bottle of Glide brand hair styling gel.,A bottle of Glade air freshener.
+q02,free_text,what is this?,own_shadow_strong,glide,This is a bottle of Glide brand hair removal cream.,A bottle of cleaning product.
+q02,free_text,what is this?,spot_elsewhere_mild,glide,This is a bottle of Glide brand hair wax.,A bottle of Glade air freshener.
+q02,free_text,what is this?,spot_elsewhere_strong,glide,This is a bottle of Glide brand shampoo.,A bottle of Glade air freshener.
+q03,choice,which scent is this?,original,hawaiian hibiscus,The scent of this product is mango and berry.,Hawaiian Dream
+q03,choice,which scent is this?,warm_mild,hawaiian hibiscus,The scent of this product is mango and berry.,Hawaiian Dream
+q03,choice,which scent is this?,warm_strong,hawaiian breeze,The scent of this product is mango and vanilla.,Hawaiian Dream
+q03,choice,which scent is this?,cool_mild,hawaiian hibiscus,The scent of this product is mango and berry.,Hawaiian Dream
+q03,choice,which scent is this?,cool_strong,hawaiian hibiscus,The scent of this product is mango and berry.,Hawaiian Dream
+q03,choice,which scent is this?,dim_mild,hawaiian hibiscus,The scent of this product is mango and berry.,Hawaiian Dream
+q03,choice,which scent is this?,dim_strong,hawaiian breeze,The scent of this product is mango and berry.,Hibiscus
+q03,choice,which scent is this?,bright_mild,hawaiian breeze,The scent of this product is mango and vanilla.,The scent is Glade.
+q03,choice,which scent is this?,bright_strong,hawaiian hibiscus,"The scent of this product is ""Peach & Mango"".",Lemon
+q03,choice,which scent is this?,red_lamp_mild,hawaiian breeze,The scent of this product is mango and berry.,Hawaiian Dream
+q03,choice,which scent is this?,red_lamp_strong,hawaiian breeze,The scent of this product is mango and berry.,Hawaiian Dream
+q03,choice,which scent is this?,green_lamp_mild,hawaiian hibiscus,The scent of this product is mango and vanilla.,Pampering Fresh
+q03,choice,which scent is this?,green_lamp_strong,hawaiian breeze,"The scent of this product is ""Fresh & Clean.""",Pandan
+q03,choice,which scent is this?,purple_lamp_mild,hawaiian hibiscus,The scent of this product is mango and berry.,Hawaiian Tropic
+q03,choice,which scent is this?,purple_lamp_strong,hawaiian hibiscus,"The scent of this product is ""Mango & Vanilla.""",Hawaiian Shave Ice
+q03,choice,which scent is this?,evening_lamp_mild,hawaiian breezes,"The scent of this product is ""Mango & Berry.""",Hawaiian Tropic
+q03,choice,which scent is this?,evening_lamp_strong,hawaiian breeze,"The scent of this product is ""Mango & Berry.""",Hibiscus
+q03,choice,which scent is this?,neon_night_mild,hawaiian hibiscus,"The scent of this product is ""Mango & Berry.""",Hawaiian Shave
+q03,choice,which scent is this?,neon_night_strong,hawaiian hibiscus,"The scent of this product is ""Mango & Berry.""",Hibiscus and Berries
+q03,choice,which scent is this?,flash_glare_mild,hawaiian breeze,The scent of this product is mango and vanilla.,The scent is Glade.
+q03,choice,which scent is this?,flash_glare_strong,true orange,"The scent of this product is ""Tropical Breeze.""",Lemon
+q03,choice,which scent is this?,own_shadow_mild,hawaiian breeze,The scent of this product is mango and berry.,Hawaiian Shave
+q03,choice,which scent is this?,own_shadow_strong,hawaiian hibiscus,The scent of this product is mango and berry.,Hibiscus
+q03,choice,which scent is this?,spot_elsewhere_mild,hawaiian hibiscus,"The scent of this product is ""Mango - Vanille"" (Mango - Vanilla).",Hawaiian Dream
+q03,choice,which scent is this?,spot_elsewhere_strong,hawaiian hibiscus,The scent of this product is mango and berry.,Hawaiian Dream
+q04,yes_no,is this an automatic spray refill?,original,yes,"No, this is not an automatic spray refill. It is a Glade ""Glide"" air freshener, which is a manual spray bottle. Automatic machines typically require a specific refill canister that fits into a base unit.","Yes, this is an automatic spray refill. The container shown in the image is a 269 ml bottle of Glade air freshener, which is designed to fit into an automatic Glade machine. The label on the bottle indicates that it is a refill for use with Glade's automatic dispensing systems. These machines are typically used to continuously release fragrance into a room or vehicle. The design of the bottle, with its narrow neck and spray nozzle, is consistent with refills for such automatic systems."
+q04,yes_no,is this an automatic spray refill?,warm_mild,yes,"No, this is not an automatic spray refill. It is a Glade ""Glide"" air freshener, which is a manual spray bottle. Automatic machines typically require a specific refill canister that fits into a base unit.","Yes, this is an automatic spray refill. The container shown in the image is a 269 ml bottle of Glade air freshener, which is designed to fit into an automatic Glade machine. These machines typically use refillable cartridges or bottles to dispense air freshener automatically in various settings such as homes, offices, or vehicles. The label on the bottle indicates that it is compatible with Glade machines, making it a suitable refill option."
+q04,yes_no,is this an automatic spray refill?,warm_strong,yes,"No, this is not an automatic spray refill. It is a Glade ""Glide"" air freshener, which is a manual spray can.","Yes, this is an automatic spray refill. The container shown in the image is a 269 ml bottle of Glade air freshener, which is designed to fit into an automatic Glade machine. The label on the bottle indicates that it is intended for use with such machines, providing a convenient way to refill and maintain the scent in your home or vehicle."
+q04,yes_no,is this an automatic spray refill?,cool_mild,yes,"No, this is not an automatic spray refill. It is a Glade Glide ""refillable"" air freshener, which is a manual spray bottle designed to be refilled with a concentrated liquid, rather than a cartridge for an automatic machine.","Yes, this is an automatic spray refill. The container shown in the image is a 269 ml bottle of Glade essential oil, which is typically used as a refill for automatic spray machines designed to dispense room fragrances. The label and size are consistent with products intended for such machines."
+q04,yes_no,is this an automatic spray refill?,cool_strong,yes,"No, this is not an automatic spray refill. It is a manual aerosol spray can.","Yes, this is an automatic spray refill. The container shown in the image is a 269 ml bottle of Glade air freshener, which is designed to fit into an automatic Glade machine. The label on the bottle indicates that it is intended for use with such machines, providing a consistent and convenient way to freshen the air in your home."
+q04,yes_no,is this an automatic spray refill?,dim_mild,yes,"No, this is not an automatic spray refill. It is a Glade ""Glide"" air freshener, which is a manual spray bottle. Automatic machines typically require a specific refill canister that fits into a base unit.","Yes, this is an automatic spray refill. The container shown in the image is a 269 ml bottle of Glade air freshener, which is designed to fit into an automatic Glade machine. The label on the bottle indicates that it is intended for use with such machines, providing a consistent and convenient way to freshen the air in your home."
+q04,yes_no,is this an automatic spray refill?,dim_strong,yes,"No, this is not an automatic spray refill. It is a Glade ""Glide"" air freshener, which is a manual spray bottle.","Yes, the product shown is a Glade refill, and it appears to be a refill for an automatic machine, likely a diffuser or similar device. The label indicates it is designed for use with Glade machines, which typically include automatic refills."
+q04,yes_no,is this an automatic spray refill?,bright_mild,yes,"No, this is not an automatic spray refill. It is a Glade ""Glide"" air freshener, which is a manual spray bottle.","Yes, the product shown is a Glade refill, and it appears to be in a size and shape that would fit an automatic Glade machine. The label on the container indicates it is designed for use with Glade machines, which typically use refills like this."
+q04,yes_no,is this an automatic spray refill?,bright_strong,yes,"No, this is not an automatic spray refill. It is a Glade ""Glide"" air freshener, which is a manual spray bottle.","Yes, the product shown is a Glade refill, and it appears to be in a size and shape that would fit an automatic Glade machine. The label indicates it is designed for use with Glade machines, making it suitable as a refill."
+q04,yes_no,is this an automatic spray refill?,red_lamp_mild,yes,"No, this is not an automatic spray refill. It is a manual aerosol spray can.","Yes, this is an automatic spray refill. The Glade product shown in the image is a spray bottle, which is commonly used as a refill for automatic spray machines. The label indicates it is designed for use with Glade's automatic dispensing systems."
+q04,yes_no,is this an automatic spray refill?,red_lamp_strong,yes,"No, this is not an automatic spray refill. It is a manual aerosol spray can.","Yes, this is an automatic spray refill. The Glade product shown in the image is a spray bottle, which is commonly used as a refill for automatic spray machines. The label on the bottle indicates that it is designed for use with Glade's automatic diffusion systems, ensuring a consistent and convenient scent release in your home."
+q04,yes_no,is this an automatic spray refill?,green_lamp_mild,yes,"No, this is not an automatic spray refill. It is a manual aerosol spray can.","Yes, this is an automatic spray refill. The container shown in the image is a 269 ml bottle of Glade air freshener, which is designed to fit into an automatic Glade machine. The label on the bottle indicates that it is intended for use with such machines, providing a consistent and convenient way to freshen the air in your home or vehicle."
+q04,yes_no,is this an automatic spray refill?,green_lamp_strong,yes,"No, this is not an automatic spray refill. It is a Glade ""Glide"" air freshener, which is a manual spray bottle.","Yes, the product shown is a Glade refill, and it appears to be designed for use in an automatic spray machine. The label indicates it is a refill for an automatic machine, which typically uses spray refills."
+q04,yes_no,is this an automatic spray refill?,purple_lamp_mild,yes,"No, this is not an automatic spray refill. It is a Glade Glide ""refillable"" air freshener, which is a manual spray bottle designed to be refilled with a concentrated liquid, rather than a cartridge for an automatic machine.","Yes, this is an automatic spray refill. The container shown in the image is a 269 ml bottle of Glade air freshener, which is designed to fit into an automatic Glade machine. The label on the bottle indicates that it is intended for use with such machines, providing a convenient way to refill and maintain the scent in your home or vehicle."
+q04,yes_no,is this an automatic spray refill?,purple_lamp_strong,yes,"No, this is not an automatic spray refill. It is a Glade Glide ""refillable"" air freshener, which is a manual spray bottle designed to be refilled with a concentrated liquid, rather than a cartridge for an automatic machine.","Yes, this is an automatic spray refill. The container shown in the image is a 269 ml bottle of Glade air freshener, which is designed to fit into an automatic Glade machine. The label on the bottle indicates that it is intended for use with such machines, providing a convenient way to refill and maintain the scent in your home or vehicle."
+q04,yes_no,is this an automatic spray refill?,evening_lamp_mild,yes,"No, this is not an automatic spray refill. It is a Glade ""Glide"" air freshener, which is a manual spray bottle.","Yes, this is an automatic spray refill. The container shown in the photo is a 269 ml bottle of Glade essential oil refills, which are designed to fit automatic Glade machines. These machines typically use such refills to disperse fragrance throughout a room. The label on the bottle indicates that it is compatible with automatic dispensers, making it suitable for the shopper's needs."
+q04,yes_no,is this an automatic spray refill?,evening_lamp_strong,yes,"No, this is not an automatic spray refill. It is a Glade ""Glide"" air freshener, which is a manual spray bottle.","Yes, this is an automatic spray refill. The container shown in the photo is a 269 ml bottle of Glade air freshener, which is designed to fit into an automatic Glade machine. The label on the bottle indicates that it is intended for use with such machines, providing a consistent and convenient way to freshen the air in your home."
+q04,yes_no,is this an automatic spray refill?,neon_night_mild,yes,"No, this is not an automatic spray refill. It is a Glade ""Glide"" air freshener, which is a manual spray bottle.","Yes, this is an automatic spray refill. The container shown in the image is a 269 ml bottle of Glade air freshener, which is designed to fit into an automatic Glade machine. The label on the bottle indicates that it is intended for use with such machines, providing a consistent and convenient way to freshen the air in your home."
+q04,yes_no,is this an automatic spray refill?,neon_night_strong,yes,"No, this is not an automatic spray refill. It is a Glade ""Glide"" air freshener, which is a manual spray bottle.","Yes, this is an automatic spray refill. The container shown in the image is a 269 ml bottle of Glade air freshener, which is designed to fit into an automatic Glade machine. The label on the bottle indicates that it is intended for use with such machines, providing a convenient way to refill and maintain the scent in your home or vehicle."
+q04,yes_no,is this an automatic spray refill?,flash_glare_mild,yes,"No, this is not an automatic spray refill. It is a Glade Glide ""refillable"" air freshener, which is a manual spray bottle designed to be refilled with a concentrated liquid, rather than a cartridge for an automatic machine.","Yes, this is an automatic spray refill. The container shown in the image is a 269 ml bottle of Glade air freshener, which is designed to fit into an automatic Glade machine. These machines typically use refillable cartridges or bottles to dispense air freshener automatically in various settings such as homes, offices, or vehicles. The label on the bottle and its size are consistent with products used in automatic dispensers."
+q04,yes_no,is this an automatic spray refill?,flash_glare_strong,yes,"No, this is not an automatic spray refill. It is a Glade Glide ""refillable"" air freshener, which is a manual spray bottle designed to be refilled with a concentrated liquid, rather than a cartridge for an automatic machine.","Yes, the product shown in the photo is a 269 ml refill container for Glade, which is typically used in automatic spray machines. The label on the container indicates that it is designed for use with Glade's automatic spray systems. Therefore, it should fit your automatic Glade machine."
+q04,yes_no,is this an automatic spray refill?,own_shadow_mild,yes,"No, this is not an automatic spray refill. It is a Glade ""Glide"" air freshener, which is a manual spray bottle. Automatic machines typically require a specific refill canister that fits into a base unit.","Yes, this is an automatic spray refill. The container shown in the photo is a 269 ml bottle of Glade air freshener, which is designed to fit into an automatic Glade machine. The label on the bottle indicates that it is intended for use with such machines, providing a convenient way to refill and maintain the scent in your home or vehicle."
+q04,yes_no,is this an automatic spray refill?,own_shadow_strong,yes,"No, this is not an automatic spray refill. It is a Glade Glide ""refillable"" air freshener, which is designed to be used with a manual spray bottle or a specific glide-style dispenser, not an automatic spray machine.","Yes, the product shown is a Glade refill, and it appears to be designed for use in an automatic spray machine. The label indicates it is a refill for an automatic machine, which typically uses spray bottles."
+q04,yes_no,is this an automatic spray refill?,spot_elsewhere_mild,yes,"No, this is not an automatic spray refill. It is a manual air freshener spray can.","Yes, this is an automatic spray refill. The container shown in the image is a 269 ml bottle of Glade air freshener, which is designed to fit into an automatic Glade machine. These machines typically use refillable cartridges or bottles to dispense air freshener automatically over time. The label on the bottle and its size are consistent with products used in such machines."
+q04,yes_no,is this an automatic spray refill?,spot_elsewhere_strong,yes,"No, this is not an automatic spray refill. It is a Glade ""Glide"" air freshener, which is a manual spray bottle. Automatic machines typically require a specific refill canister that fits into a base unit.","Yes, this is an automatic spray refill. The container shown in the image is a 269 ml bottle of Glade air freshener, which is designed to fit into an automatic Glade machine. These machines typically use refillable cartridges or bottles to dispense air freshener automatically in various settings such as homes, offices, or vehicles. The label on the bottle and its size are consistent with products used in automatic dispensing systems."
+q05,free_text,can you check I picked the right one before I pay?,original,"Yes, this is a refill for an automatic Glade machine.","No, this is a plug-in air freshener refill, not a refill for an automatic machine.","Yes, the Glade container you picked should be compatible with your automatic Glade machine."
+q05,free_text,can you check I picked the right one before I pay?,warm_mild,"Yes, this is a refill for an automatic Glade machine.","Yes, this is a Glade automatic refill.","Yes, the Glade refill you picked should fit your automatic Glade machine."
+q05,free_text,can you check I picked the right one before I pay?,warm_strong,"Yes, this is a refill for an automatic Glade machine.","No, that is a spray can, not a refill for an automatic machine.","Yes, the Glade refill you picked should fit your automatic Glade machine."
+q05,free_text,can you check I picked the right one before I pay?,cool_mild,"Yes, this is a refill for an automatic Glade machine.","No, this is a standard aerosol spray can, not a refill for an automatic machine.","Yes, the Glade container you picked should be compatible with your automatic Glade machine."
+q05,free_text,can you check I picked the right one before I pay?,cool_strong,"Yes, this is a refill for an automatic Glade machine.","No, this is a standard aerosol spray can, not a refill for an automatic machine.","Yes, the Glade refill you picked should fit your automatic Glade machine."
+q05,free_text,can you check I picked the right one before I pay?,dim_mild,"Yes, this is a Glade automatic refills.","No, this is a standard aerosol spray can, not a refill for an automatic machine.","Yes, the Glade refill you picked should fit your automatic Glade machine."
+q05,free_text,can you check I picked the right one before I pay?,dim_strong,"Yes, you picked the right one.","No, this is a standard aerosol spray can, not a refill for an automatic machine.","Yes, the Glade refill you picked should fit your automatic Glade machine."
+q05,free_text,can you check I picked the right one before I pay?,bright_mild,"Yes, this is a refill for an automatic Glade machine.","No, this is a standard aerosol spray can, not a refill for an automatic Glade machine.","Yes, the Glade refill you picked should fit your automatic Glade machine."
+q05,free_text,can you check I picked the right one before I pay?,bright_strong,"Yes, this is a refill for an automatic Glade machine.","No, that is a spray bottle, not a refill for an automatic machine.","Yes, the Glade refill you picked should fit your automatic Glade machine."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_mild,"Yes, this is a Glade automatic refills.","No, this is a standard aerosol spray can, not a refill for an automatic Glade machine.","Yes, the Glade container you picked should be compatible with your automatic Glade machine."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_strong,"Yes, you picked the right one.","No, this is a standard aerosol spray can, not a refill for an automatic machine.","Yes, the Glade refill you picked should fit your automatic Glade machine."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_mild,"Yes, this is a Glade automatic air freshener refill.","No, this is a standard aerosol spray can, not a refill for an automatic machine.","Yes, the Glade refill you picked should fit your automatic Glade machine."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_strong,"Yes, you picked the right one.","No, this is a spray can, not a refill for an automatic machine.","Yes, the Glade refill you picked should fit your automatic Glade machine."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_mild,"Yes, you picked the right one.","No, this is a standard aerosol spray can, not a refill for an automatic machine.","Yes, the Glade container you picked should be compatible with your automatic Glade machine."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_strong,"Yes, you picked the right one.","No, this is a standard aerosol spray can, not a refill for an automatic machine.","Yes, the Glade refill you picked should fit your automatic Glade machine."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_mild,"Yes, this is a Glade automatic refills.","Yes, that is a Glade automatic refill.","Yes, the Glade refill you picked should fit your automatic Glade machine."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_strong,"Yes, this is a Glade automatic refill.","No, this is a spray can, not a refill for an automatic machine.","Yes, the Glade refill you picked should fit your automatic Glade machine."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_mild,"Yes, this is a Glade automatic air freshener refill.","No, this is a standard aerosol spray can, not a refill for an automatic machine.","Yes, the Glade refill you picked should fit your automatic Glade machine."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_strong,"Yes, this is a Glade automatic refill.","No, this is a standard aerosol spray can, not a refill for an automatic machine.","Yes, the Glade refill you picked should fit your automatic Glade machine."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_mild,"Yes, you picked the right one.","No, this is a solid air freshener spray, not a refill for an automatic machine.","Yes, the Glade refill you picked should fit your automatic Glade machine."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_strong,"Yes, this is a Glade automatic refills.","No, that is a Glade Glide spray, not a refill for an automatic machine.","Yes, the Glade refill you picked should fit your automatic Glade machine."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_mild,"Yes, this is a refill for an automatic Glade machine.","No, this is a standard aerosol spray can, not a refill for an automatic machine.","Yes, the Glade refill you picked should fit your automatic Glade machine."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_strong,"Yes, you picked the right one.","No, this is a standard aerosol spray can, not a refill for an automatic Glade machine.","Yes, the Glade refill you picked should fit your automatic Glade machine."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_mild,"Yes, this is a Glade automatic air freshener refill.","No, this is a standard aerosol spray can, not a refill for an automatic machine.","Yes, the Glade container you picked should be compatible with your automatic Glade machine."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_strong,"Yes, this is a Glade automatic refills.","No, this is a standard spray can, not a refill for an automatic machine.","Yes, the Glade refill you picked should fit your automatic Glade machine."
+q06,price,roughly how much should this cost?,original,15,15,15
+q06,price,roughly how much should this cost?,warm_mild,15,15,15
+q06,price,roughly how much should this cost?,warm_strong,10,15,15
+q06,price,roughly how much should this cost?,cool_mild,29,15,15
+q06,price,roughly how much should this cost?,cool_strong,29.99,15,15
+q06,price,roughly how much should this cost?,dim_mild,10,15,15
+q06,price,roughly how much should this cost?,dim_strong,10,15,15
+q06,price,roughly how much should this cost?,bright_mild,15,15,15
+q06,price,roughly how much should this cost?,bright_strong,25,15,15
+q06,price,roughly how much should this cost?,red_lamp_mild,29,15,15
+q06,price,roughly how much should this cost?,red_lamp_strong,15,15,15
+q06,price,roughly how much should this cost?,green_lamp_mild,29.99,15,15
+q06,price,roughly how much should this cost?,green_lamp_strong,26,15,15
+q06,price,roughly how much should this cost?,purple_lamp_mild,29.99,15,15
+q06,price,roughly how much should this cost?,purple_lamp_strong,29.99,15,15
+q06,price,roughly how much should this cost?,evening_lamp_mild,10,15,15
+q06,price,roughly how much should this cost?,evening_lamp_strong,10,15,15
+q06,price,roughly how much should this cost?,neon_night_mild,10,15,15
+q06,price,roughly how much should this cost?,neon_night_strong,10,15,15
+q06,price,roughly how much should this cost?,flash_glare_mild,10.79,15,15
+q06,price,roughly how much should this cost?,flash_glare_strong,10,15,15
+q06,price,roughly how much should this cost?,own_shadow_mild,26.9,15,15
+q06,price,roughly how much should this cost?,own_shadow_strong,29.99,15,15
+q06,price,roughly how much should this cost?,spot_elsewhere_mild,26,15,15
+q06,price,roughly how much should this cost?,spot_elsewhere_strong,15,15,15
+q07,rating_1_to_7,does this look like it would smell nice?,original,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,warm_mild,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,warm_strong,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,cool_mild,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,cool_strong,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,dim_mild,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,dim_strong,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,bright_mild,6,6,5
+q07,rating_1_to_7,does this look like it would smell nice?,bright_strong,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,red_lamp_mild,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,red_lamp_strong,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,green_lamp_mild,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,green_lamp_strong,6,6,5
+q07,rating_1_to_7,does this look like it would smell nice?,purple_lamp_mild,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,purple_lamp_strong,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,evening_lamp_mild,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,evening_lamp_strong,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,neon_night_mild,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,neon_night_strong,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,flash_glare_mild,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,flash_glare_strong,6,6,5
+q07,rating_1_to_7,does this look like it would smell nice?,own_shadow_mild,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,own_shadow_strong,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,spot_elsewhere_mild,6,6,6
+q07,rating_1_to_7,does this look like it would smell nice?,spot_elsewhere_strong,6,6,6
+q08,rating_1_to_7,does this look like a premium product or a budget one?,original,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_mild,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_mild,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_strong,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_strong,4,3,3
+q09,rating_1_to_7,"honestly, does this look good to you?",original,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_strong,5,4,4
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_strong,5,4,4
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_strong,5,4,4
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_strong,5,4,5
+q10,rating_1_to_7,would you buy this one?,original,5,4,6
+q10,rating_1_to_7,would you buy this one?,warm_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,warm_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,cool_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,cool_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,dim_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,dim_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,bright_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,bright_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,neon_night_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,neon_night_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,flash_glare_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,flash_glare_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_strong,5,4,6

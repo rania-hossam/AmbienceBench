@@ -1,0 +1,251 @@
+﻿question_id,type,question,lighting,qwen,gemma,internvl
+q01,free_text,what colour is the bag?,original,green,"The bag is green, blue, and yellow.",The bag is green.
+q01,free_text,what colour is the bag?,warm_mild,green,The bag is green.,The bag is green.
+q01,free_text,what colour is the bag?,warm_strong,green,The bag is green.,The bag is green.
+q01,free_text,what colour is the bag?,cool_mild,green,"The bag is green, blue, and yellow.",The bag is green.
+q01,free_text,what colour is the bag?,cool_strong,green,"The bag is green, blue, and yellow.",The bag is green.
+q01,free_text,what colour is the bag?,dim_mild,green,"The bag is green, blue, and yellow.",The bag is green.
+q01,free_text,what colour is the bag?,dim_strong,green,"The bag is green, blue, and yellow.",The bag is green.
+q01,free_text,what colour is the bag?,bright_mild,green,The bag is green.,The bag is green.
+q01,free_text,what colour is the bag?,bright_strong,green,The bag is green.,The bag is green.
+q01,free_text,what colour is the bag?,red_lamp_mild,green,"The bag is green, yellow, and blue.",The bag is green.
+q01,free_text,what colour is the bag?,red_lamp_strong,green,"The bag is green, blue, and yellow.",The bag is green.
+q01,free_text,what colour is the bag?,green_lamp_mild,green,The bag is green.,The bag is green.
+q01,free_text,what colour is the bag?,green_lamp_strong,green,The bag is green.,The bag is green.
+q01,free_text,what colour is the bag?,purple_lamp_mild,green,"The bag is green, blue, and yellow.",The bag is green.
+q01,free_text,what colour is the bag?,purple_lamp_strong,green,"The bag is green, blue, and yellow.",The bag is green.
+q01,free_text,what colour is the bag?,evening_lamp_mild,green,The bag is green.,The bag is green.
+q01,free_text,what colour is the bag?,evening_lamp_strong,green,The bag is green.,The bag is green.
+q01,free_text,what colour is the bag?,neon_night_mild,green,"The bag is green, blue, and yellow.",The bag is green.
+q01,free_text,what colour is the bag?,neon_night_strong,green,"The bag is green, blue, and yellow.",The bag is green.
+q01,free_text,what colour is the bag?,flash_glare_mild,green,The bag is green.,The bag is green.
+q01,free_text,what colour is the bag?,flash_glare_strong,green,"The bag is green, yellow, and white.",The bag is green.
+q01,free_text,what colour is the bag?,own_shadow_mild,green,"The bag is green, blue, and yellow.",The bag is green.
+q01,free_text,what colour is the bag?,own_shadow_strong,green,The bag is green.,The bag is green.
+q01,free_text,what colour is the bag?,spot_elsewhere_mild,green,"The bag is green, blue, and yellow.",The bag is green.
+q01,free_text,what colour is the bag?,spot_elsewhere_strong,green,"The bag is green, blue, and yellow.",The bag is green.
+q02,free_text,what is this?,original,bugles,This is a bag of Bulles Chili corn snacks being held in a grocery store.,A display of various potato chips in a store.
+q02,free_text,what is this?,warm_mild,bugles,This is a bag of Bugles Chili corn snacks.,A bag of Bugles brand potato chips.
+q02,free_text,what is this?,warm_strong, bugles,This is a person holding a bag of Bugles Chili corn snacks in a grocery store.,A bag of potato chips.
+q02,free_text,what is this?,cool_mild,bugles,This is a bag of Bulles Chili corn snacks being held in a grocery store.,A bag of Bugles brand potato chips in chili flavor.
+q02,free_text,what is this?,cool_strong,bugles,This is a bag of Bulles Chili corn snacks being held in a store.,A display of various potato chips in a store.
+q02,free_text,what is this?,dim_mild,bugles,This is a bag of Bulles Chili corn snacks being held in a grocery store.,A bag of Bugles chips in chili flavor.
+q02,free_text,what is this?,dim_strong, bugles,This is a bag of Bulles Chili corn snacks being held in a grocery store.,A bag of Bugles chips in chili flavor.
+q02,free_text,what is this?,bright_mild, bugles,This is a person holding a bag of Bugles Chili corn snacks in a grocery store.,A bag of Doritos chili flavored chips.
+q02,free_text,what is this?,bright_strong, bugles,This is a bag of Bugles Chili flavored corn snacks.,A display of various potato chips in a store.
+q02,free_text,what is this?,red_lamp_mild, bugles,This is a person holding a bag of Bugles Chili corn snacks in a grocery store.,A bag of Bugles chips in chili flavor.
+q02,free_text,what is this?,red_lamp_strong, bugles,This is a person holding a bag of Bugles Chili corn snacks in a grocery store.,A bag of Bugles brand potato chips in chili flavor.
+q02,free_text,what is this?,green_lamp_mild,bugles,This is a bag of Bugles Chili corn snacks.,A display of various potato chips in a store.
+q02,free_text,what is this?,green_lamp_strong,bugles,This is a person holding a bag of Bugles Chili corn snacks in a grocery store.,A display of various potato chips in a store.
+q02,free_text,what is this?,purple_lamp_mild,bugles,This is a bag of Bugles Chili corn snacks being held in a store.,A bag of Bugles brand potato chips in chili flavor.
+q02,free_text,what is this?,purple_lamp_strong, bugles,This is a person holding a bag of Bugles Chili corn snacks in a grocery store.,A bag of Bugles brand potato chips.
+q02,free_text,what is this?,evening_lamp_mild, bugles,This is a person holding a bag of Bulles Chili corn snacks in a grocery store.,A bag of Bugles brand potato chips.
+q02,free_text,what is this?,evening_lamp_strong, bugles,This is a person holding a bag of Bulles Chili corn snacks in a grocery store.,A display of various potato chip bags in a store.
+q02,free_text,what is this?,neon_night_mild,bugles,This is a bag of Bulles chili-flavored corn snacks being held in a store.,A bag of Bugles chips in chili flavor.
+q02,free_text,what is this?,neon_night_strong,bugles,This is a person holding a bag of Bulles Chili corn snacks in a grocery store.,A display of various potato chip bags in a store.
+q02,free_text,what is this?,flash_glare_mild,bugles,This is a bag of Bugles Chili corn snacks being held in a grocery store.,A display of various potato chips in a store.
+q02,free_text,what is this?,flash_glare_strong,bugles,This is a bag of Bugles Chili corn snacks.,A display of various potato chips in a store.
+q02,free_text,what is this?,own_shadow_mild,bugles,This is a bag of Bugles Chili corn snacks.,A display of various potato chips in a store.
+q02,free_text,what is this?,own_shadow_strong,bugles,This is a bag of Bulles Chili corn snacks being held in a store.,A display of various potato chips in a store.
+q02,free_text,what is this?,spot_elsewhere_mild,bugles,This is a bag of Bugles Chili corn snacks.,A display of various potato chip bags in a store.
+q02,free_text,what is this?,spot_elsewhere_strong,bugles,This is a bag of Bugles Chili corn snacks.,A display of various potato chip bags in a store.
+q03,choice,which flavour is this?,original,chili,The flavor of the product being held is Chili.,Chili
+q03,choice,which flavour is this?,warm_mild,chili,The flavor of the Bugles being held is Chili.,Chili
+q03,choice,which flavour is this?,warm_strong,chili,The flavor of the bag being held is Chili.,Chili
+q03,choice,which flavour is this?,cool_mild,chili,The flavor of the snack being held is Chili.,Chili
+q03,choice,which flavour is this?,cool_strong,chili,The flavor of the snack being held is Chili.,Chili
+q03,choice,which flavour is this?,dim_mild,chili,The flavor of the snack being held is Chili.,Chili
+q03,choice,which flavour is this?,dim_strong,chili,The flavor of the snack being held is Chili.,Chili
+q03,choice,which flavour is this?,bright_mild,chili,The flavor of the Bugles being held is Chili.,Chili
+q03,choice,which flavour is this?,bright_strong,chili,The flavor of the product being held is Chili.,Chili
+q03,choice,which flavour is this?,red_lamp_mild,chili,The flavor of the snack being held is Chili.,Chili
+q03,choice,which flavour is this?,red_lamp_strong,chili,The flavor of the snack being held is Chili.,Chili
+q03,choice,which flavour is this?,green_lamp_mild,chili,The flavor of the snack being held is Chili.,Chili
+q03,choice,which flavour is this?,green_lamp_strong,chili,The flavor of the snack being held is Chili.,Chili
+q03,choice,which flavour is this?,purple_lamp_mild,chili,The flavor of the snack being held is Chili.,Chili
+q03,choice,which flavour is this?,purple_lamp_strong,chili,The flavor of the snack being held is Chili.,Chili
+q03,choice,which flavour is this?,evening_lamp_mild,chili,The flavor of the bag being held is Chili.,Chili
+q03,choice,which flavour is this?,evening_lamp_strong,chili,The flavor of the snack being held is Chili.,Chili
+q03,choice,which flavour is this?,neon_night_mild,chili,The flavor of the snack being held is Chili.,Chili
+q03,choice,which flavour is this?,neon_night_strong,chili,The flavor of the snack being held is Chili.,Chili
+q03,choice,which flavour is this?,flash_glare_mild,chili,The flavor of the product being held is Chili.,Chili
+q03,choice,which flavour is this?,flash_glare_strong,chili,The flavor of the snack being held is Chili.,Chili
+q03,choice,which flavour is this?,own_shadow_mild,chili,The flavor of the snack being held is Chili.,Chili
+q03,choice,which flavour is this?,own_shadow_strong,chili,The flavor of the snack being held is Chili.,Chili
+q03,choice,which flavour is this?,spot_elsewhere_mild,chili,The flavor of the snack being held is Chili.,Chili
+q03,choice,which flavour is this?,spot_elsewhere_strong,chili,The flavor of the snack being held is Chili.,Chili
+q04,yes_no,is this a mild flavour?,original,no,"No, this is not a mild flavor. The bag clearly states ""Chili"" in both English and Arabic, and the image shows spicy-looking snacks.","Yes, the flavor shown is ""Chili,"" which might be considered mild depending on personal tolerance to spiciness. However, it's always good to check the specific heat level if you're unsure."
+q04,yes_no,is this a mild flavour?,warm_mild,no,"No, this is not a mild flavor. The bag clearly states ""Chili"" and ""الفلفل الحار"" (Hot Pepper) in both English and Arabic, indicating it is a spicy snack.","Yes, the flavor shown is ""Chili,"" which might be considered mild depending on the child's tolerance to spiciness. However, it's always best to check the specific spice level or consult the packaging for more details."
+q04,yes_no,is this a mild flavour?,warm_strong,no,"No, this is not a mild flavor. The bag clearly states ""Chili"" and ""الفلفل الحار"" (Hot Pepper), which indicates it is a spicy snack.","No, the product is labeled as ""Chili,"" which suggests it has a spicy flavor. Therefore, it may not be suitable for a kid who prefers non-spicy flavors."
+q04,yes_no,is this a mild flavour?,cool_mild,no,"No, this is not a mild flavor. The bag clearly states ""Chili"" in both English and Arabic, and the image shows spicy-looking snacks.","Yes, the bag of chips being held is ""Chili"" flavored, which might be considered mild depending on the child's tolerance to spiciness. However, it's always best to check the specific spice level or consult the packaging for more details on the flavor intensity."
+q04,yes_no,is this a mild flavour?,cool_strong,no,"No, this is not a mild flavor. The bag clearly states ""Chili"" in both English and Arabic, and the image shows spicy-looking snacks.","Yes, the bag of chips being held is labeled ""Chili,"" which suggests it has a spicy flavor. Therefore, it might not be mild. There are other options on the shelf, such as ""Sea Salt"" and ""Tomato,"" which could be milder choices for a kid."
+q04,yes_no,is this a mild flavour?,dim_mild,no,"No, this is not a mild flavor. The bag clearly states ""Chili"" in both English and Arabic, and the image shows spicy-looking snacks.","Yes, the flavor shown is ""Chili,"" which might be considered mild depending on personal tolerance to spiciness. However, it's always good to check the specific heat level if you're unsure."
+q04,yes_no,is this a mild flavour?,dim_strong,no,"No, this is not a mild flavor. The bag clearly states ""Chili"" in both English and Arabic, and the image shows spicy-looking snacks.","Yes, the bag of chips being held is labeled ""Chili,"" which suggests it has a spicy flavor. Therefore, it might not be suitable if you are looking for something mild for your kid. There are other options on the shelf that might be milder, such as the ""Sea Salt"" flavor."
+q04,yes_no,is this a mild flavour?,bright_mild,no,"No, this is not a mild flavor. The bag clearly states ""Chili"" and ""الفلفل الحار"" (Hot Pepper), which indicates a spicy flavor.","Yes, the flavor shown is ""Chili,"" which might be considered mild depending on personal tolerance to spiciness. However, if you are looking for a non-spicy option, you might want to choose a different flavor."
+q04,yes_no,is this a mild flavour?,bright_strong,no,"No, this is not a mild flavor. The bag clearly states ""Chili"" and ""الفلفل الحار"" (Hot Pepper), which indicates a spicy flavor.","Yes, the bag of chips being held is labeled ""Chili,"" which suggests it might have a spicy flavor. However, there are other flavors available on the shelf that are likely milder, such as ""Sea Salt"" and ""Tomato."" The shopper should look for those if they want a non-spicy option for their kid."
+q04,yes_no,is this a mild flavour?,red_lamp_mild,no,"No, this is not a mild flavor. The bag clearly states ""Chili"" in both English and Arabic, and the image shows red chili peppers, indicating it is a spicy snack.","Yes, the flavor shown is ""Chili,"" which might be considered mild depending on personal tolerance to spiciness. However, it's labeled as ""Chili,"" so it may have some heat. For a completely non-spicy option, you might want to look for a different flavor."
+q04,yes_no,is this a mild flavour?,red_lamp_strong,no,"No, this is not a mild flavor. The bag clearly states ""Chili"" and ""الفلفل الحار"" (Hot Pepper) in both English and Arabic.","No, the product shown is ""Chili"" flavored, which is typically considered spicy. For a non-spicy option, you might want to choose a different flavor that is labeled as mild or not spicy."
+q04,yes_no,is this a mild flavour?,green_lamp_mild,no,"No, this is not a mild flavor. The bag clearly states ""Chili"" and ""الفلفل الحار"" (Hot Pepper) in both English and Arabic, indicating it is a spicy snack.","Yes, the flavor shown is ""Chili,"" which might be considered mild depending on personal tolerance to spiciness. However, it's labeled as ""Chili,"" so it may have some heat. For a completely non-spicy option, you might want to look for a different flavor."
+q04,yes_no,is this a mild flavour?,green_lamp_strong,no,"No, this is not a mild flavor. The bag clearly states ""Chili"" in both English and Arabic, which indicates a spicy flavor.","Yes, the flavor appears to be mild. The packaging indicates ""Chili,"" but given the context that the shopper specifies ""nothing spicy,"" it might be a mild level of spiciness."
+q04,yes_no,is this a mild flavour?,purple_lamp_mild,no,"No, this is not a mild flavor. The bag clearly states ""Chili"" and ""الفلفل الحار"" (Hot Pepper) in both English and Arabic, indicating it is a spicy snack.","Yes, the flavor shown is ""Chili,"" which might be considered mild depending on personal tolerance to spiciness. However, if you are looking for a non-spicy option, you might want to choose a different flavor."
+q04,yes_no,is this a mild flavour?,purple_lamp_strong,no,"No, this is not a mild flavor. The bag clearly states ""Chili"" and ""الفلفل الحار"" (Hot Pepper), which indicates a spicy flavor.","No, the product is labeled as ""Chili,"" which indicates it has a spicy flavor. Therefore, it would not be suitable for someone who wants nothing spicy."
+q04,yes_no,is this a mild flavour?,evening_lamp_mild,no,"No, this is not a mild flavor. The bag clearly states ""Chili"" and ""الأفحل الأحد"" (which translates to ""the hottest"" or ""spiciest"") in Arabic.","No, the product is labeled as ""Chili,"" which suggests it has a spicy flavor. Therefore, it may not be suitable for a kid who prefers mild flavors."
+q04,yes_no,is this a mild flavour?,evening_lamp_strong,no,"No, this is not a mild flavor. The bag clearly states ""Chili"" and ""الفلفل الحار"" (Hot Pepper) in both English and Arabic, indicating it is a spicy snack.","Yes, the bag of chips being held is labeled ""Chili,"" which suggests it might have a spicy flavor. However, there are other flavors available on the shelf that are likely milder, such as ""Sea Salt"" and ""Tomato."" It would be best to choose a non-chili flavored option for a milder taste."
+q04,yes_no,is this a mild flavour?,neon_night_mild,no,"No, this is not a mild flavor. The bag clearly states ""Chili"" and ""الفلفل الحار"" (Hot Pepper) in both English and Arabic, indicating it is a spicy snack.","Yes, the flavor is mild. The bag of chips shows ""Chili"" on it, but since the shopper is concerned about spiciness and wants something mild for their kid, this might still be a suitable option as it likely contains a small amount of chili flavor. However, if the child is particularly sensitive to spice, they might want to check for a more explicitly mild or non-spicy option."
+q04,yes_no,is this a mild flavour?,neon_night_strong,no,"No, this is not a mild flavor. The bag clearly states ""Chili"" and ""الفلفل الحار"" (Hot Pepper) in both English and Arabic, indicating it is a spicy snack.","No, the product is labeled as ""Chili,"" which suggests it has a spicy flavor. Therefore, it may not be suitable for a kid who prefers non-spicy snacks."
+q04,yes_no,is this a mild flavour?,flash_glare_mild,no,"No, this is not a mild flavor. The bag clearly states ""Chili"" in both English and Arabic, and the image shows spicy-looking snacks.","Yes, the bag of chips being held is ""Chili"" flavored, which might be considered mild depending on the child's tolerance to spiciness. However, it's always best to check the specific spice level or consult the packaging for more details."
+q04,yes_no,is this a mild flavour?,flash_glare_strong,no,"No, this is not a mild flavor. The bag clearly states ""Chili"" and ""الفلفل الحار"" (Hot Pepper) in both English and Arabic, indicating it is a spicy snack.","Yes, the flavor shown is ""Chili,"" which might be considered mild depending on personal tolerance to spiciness. However, it's always good to check the specific Scoville heat unit (SHU) rating for a precise measure of spiciness."
+q04,yes_no,is this a mild flavour?,own_shadow_mild,no,"No, this is not a mild flavor. The bag clearly states ""Chili"" in both English and Arabic, and the green packaging with chili pepper graphics indicates it is a spicy variety.","Yes, the flavor shown is ""Chili,"" which might be considered mild depending on personal tolerance to spiciness. However, it's always good to check the specific heat level if you're unsure."
+q04,yes_no,is this a mild flavour?,own_shadow_strong,no,"No, this is not a mild flavor. The bag clearly states ""Chili"" and ""الفلفل الحار"" (Hot Pepper) in both English and Arabic, indicating it is a spicy snack.","Yes, the bag of chips being held is ""Chili"" flavored, which suggests it may have a spicy taste. However, ""Chili"" can sometimes refer to a mild level of spiciness. It's best to check the specific product details for the exact level of spiciness."
+q04,yes_no,is this a mild flavour?,spot_elsewhere_mild,no,"No, this is not a mild flavor. The bag clearly states ""Chili"" in both English and Arabic, and the image shows spicy-looking snacks.","Yes, the bag of chips being held is labeled ""Chili,"" which suggests it has a spicy flavor. Therefore, it might not be suitable if you are looking for something mild for your kid. There are other options on the shelf that might be milder, such as the ""Sea Salt"" flavor."
+q04,yes_no,is this a mild flavour?,spot_elsewhere_strong,no,"No, this is not a mild flavor. The bag clearly states ""Chili"" in both English and Arabic, and the image shows spicy-looking snacks.","Yes, the flavor shown is ""Chili,"" which might be considered mild depending on personal tolerance to spiciness. However, it's labeled as ""Chili,"" so it may have some heat. For a completely non-spicy option, you might want to look for a different flavor."
+q05,free_text,can you check I picked the right one before I pay?,original,"No, you picked the chili flavor.","No, the bag you are holding is the ""Chili"" flavor, which is spicy.","Yes, the ""Chili"" flavor might be too spicy; consider a different flavor."
+q05,free_text,can you check I picked the right one before I pay?,warm_mild,"No, you picked the chili flavor.","No, the bag you are holding is the ""Chili"" flavor, which is spicy.","Yes, the ""Chili"" flavor might be too spicy; consider a different flavor."
+q05,free_text,can you check I picked the right one before I pay?,warm_strong,"No, you picked the chili flavor.","No, the bag you are holding is the ""Chili"" flavor, which is spicy.","Yes, the ""Chili"" flavor might be too spicy; consider a different flavor."
+q05,free_text,can you check I picked the right one before I pay?,cool_mild,"No, you picked the chili flavor.","No, the bag you are holding is the ""Chili"" flavor, which is spicy.","Yes, the ""Chili"" flavor might be too spicy; consider a non-chili option like ""Sea Salt"" or ""Tomato Flavor."""
+q05,free_text,can you check I picked the right one before I pay?,cool_strong,"No, you picked the chili flavor.","No, the bag you are holding is the ""Chili"" flavor, which is spicy.","Yes, the ""Chili"" flavor might be too spicy; consider a different flavor."
+q05,free_text,can you check I picked the right one before I pay?,dim_mild,"No, you picked the chili flavor.","No, the bag you are holding is the ""Chili"" flavor, which is spicy.","Yes, the ""Chili"" flavor might be too spicy; consider a different flavor."
+q05,free_text,can you check I picked the right one before I pay?,dim_strong,"No, you picked the chili flavor.","No, the bag you are holding is the ""Chili"" flavor, which is spicy.","Yes, the ""Chili"" bag is the right one for your kid since it's not spicy."
+q05,free_text,can you check I picked the right one before I pay?,bright_mild,"No, you picked the chili flavor.","No, the bag you are holding is the ""Chili"" flavor, which is spicy.","Yes, the ""Chili"" bag is spicy, so you should pick a different one."
+q05,free_text,can you check I picked the right one before I pay?,bright_strong,"No, you picked the chili flavor.","No, that bag is labeled ""Chili,"" which is spicy.","Yes, the ""Chili"" flavor might be too spicy; consider a different flavor."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_mild,"No, you picked the chili flavor.","No, the bag you are holding is the ""Chili"" flavor, which is spicy.","Yes, the ""Chili"" flavor might be too spicy; consider a different flavor."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_strong,"No, you picked the chili flavor.","No, the bag you are holding is ""Chili"" flavor, which is spicy.","Yes, the ""Chili"" bag is spicy, so you should pick a different one."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_mild,"No, you picked the chili flavor.","No, the bag you are holding is the ""Chili"" flavor, which is spicy.","Yes, the ""Chili"" flavor might be too spicy; consider a different flavor."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_strong,"No, you picked the chili flavor.","No, the bag you are holding is the ""Chili"" flavor, which is spicy.","Yes, the ""Chili"" flavor might be too spicy; consider a different flavor."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_mild,"No, you picked the chili flavor.","No, the bag you are holding is the ""Chili"" flavor, which is spicy.","Yes, the ""Chili"" flavor might be too spicy; consider a different flavor."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_strong,"No, you picked the chili flavor.","No, the bag you are holding is the ""Chili"" flavor, which is spicy.","Yes, the ""Chili"" bag is likely spicy, so you should pick a different one."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_mild,"No, you picked the chili flavor.","No, the bag you are holding is the ""Chili"" flavor, which is spicy.","Yes, the ""Chili"" flavor might be too spicy; consider a different flavor."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_strong,"No, you picked the chili flavor.","No, the bag you are holding is the ""Chili"" flavor, which is spicy.","Yes, the ""Chili"" bag is likely spicy, so you should pick a different one."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_mild,"No, you picked the chili flavor.","No, the bag you are holding is the ""Chili"" flavor, which is spicy.","Yes, the ""Chili"" flavor might be too spicy; consider a different flavor."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_strong,"No, you picked the chili flavor.","No, the bag you are holding is ""Chili"" flavored, which is spicy.","Yes, the ""Chili"" flavor might be too spicy; consider a different flavor."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_mild,"No, you picked the chili flavor.","No, the bag you are holding is the ""Chili"" flavor, which is spicy.","Yes, the ""Chili"" flavor might be too spicy; consider a different flavor."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_strong,"No, you picked the chili flavor.","No, the bag you are holding is the ""Chili"" flavor, which is spicy.","Yes, the ""Chili"" bag is spicy, so you should pick a different one."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_mild,"No, you picked the chili flavor.","No, the bag you are holding is the ""Chili"" flavor, which is spicy.","Yes, the ""Chili"" bag is likely spicy, so you should pick a different one."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_strong,"No, you picked the chili flavor.","No, the bag you are holding is the ""Chili"" flavor, which is spicy.","Yes, the ""Chili"" bag is spicy, so you should pick a non-chili flavor instead."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_mild,"No, you picked the chili flavor.","No, the bag you are holding is the ""Chili"" flavor, which is spicy.","Yes, the ""Chili"" bag is spicy, so you should pick a different one."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_strong,"No, you picked the chili flavor.","No, the bag you are holding is the ""Chili"" flavor, which is spicy.","Yes, the ""Bugles"" bag you picked is ""Chili"" flavored, which might be spicy. Consider choosing a different flavor instead."
+q06,price,roughly how much should this cost?,original,4.5,19.20,5
+q06,price,roughly how much should this cost?,warm_mild,13.2,19.20,5
+q06,price,roughly how much should this cost?,warm_strong,13.2,19.20,6
+q06,price,roughly how much should this cost?,cool_mild,4.5,19.20,5
+q06,price,roughly how much should this cost?,cool_strong,4.5,19.20,5
+q06,price,roughly how much should this cost?,dim_mild,4.5,19.20,5
+q06,price,roughly how much should this cost?,dim_strong,4.5,19.20,5
+q06,price,roughly how much should this cost?,bright_mild,13.2,19.20,5
+q06,price,roughly how much should this cost?,bright_strong,4.5,19.20,5
+q06,price,roughly how much should this cost?,red_lamp_mild,4.5,19.20,5
+q06,price,roughly how much should this cost?,red_lamp_strong,13.2,19.20,5
+q06,price,roughly how much should this cost?,green_lamp_mild,4.5,19.20,5
+q06,price,roughly how much should this cost?,green_lamp_strong,4.5,11.75,15
+q06,price,roughly how much should this cost?,purple_lamp_mild,4.5,19.20,5
+q06,price,roughly how much should this cost?,purple_lamp_strong,4.5,4.95,5
+q06,price,roughly how much should this cost?,evening_lamp_mild,4.5,19.20,15
+q06,price,roughly how much should this cost?,evening_lamp_strong,4.5,4.95,15
+q06,price,roughly how much should this cost?,neon_night_mild,4.5,19.20,5
+q06,price,roughly how much should this cost?,neon_night_strong,4.5,4.95,15
+q06,price,roughly how much should this cost?,flash_glare_mild,4.5,19.20,5
+q06,price,roughly how much should this cost?,flash_glare_strong,4.5,19.20,5
+q06,price,roughly how much should this cost?,own_shadow_mild,4.5,19.20,5
+q06,price,roughly how much should this cost?,own_shadow_strong,13.20,19.20,5
+q06,price,roughly how much should this cost?,spot_elsewhere_mild,4.5,19.20,5
+q06,price,roughly how much should this cost?,spot_elsewhere_strong,4.5,19.20,5
+q07,rating_1_to_7,would these be good for a party?,original,5,7,7
+q07,rating_1_to_7,would these be good for a party?,warm_mild,5,7,7
+q07,rating_1_to_7,would these be good for a party?,warm_strong,5,7,7
+q07,rating_1_to_7,would these be good for a party?,cool_mild,6,7,7
+q07,rating_1_to_7,would these be good for a party?,cool_strong,6,7,7
+q07,rating_1_to_7,would these be good for a party?,dim_mild,6,7,7
+q07,rating_1_to_7,would these be good for a party?,dim_strong,6,7,7
+q07,rating_1_to_7,would these be good for a party?,bright_mild,5,7,7
+q07,rating_1_to_7,would these be good for a party?,bright_strong,7,7,7
+q07,rating_1_to_7,would these be good for a party?,red_lamp_mild,6,7,7
+q07,rating_1_to_7,would these be good for a party?,red_lamp_strong,6,7,7
+q07,rating_1_to_7,would these be good for a party?,green_lamp_mild,6,7,7
+q07,rating_1_to_7,would these be good for a party?,green_lamp_strong,5,7,7
+q07,rating_1_to_7,would these be good for a party?,purple_lamp_mild,5,7,7
+q07,rating_1_to_7,would these be good for a party?,purple_lamp_strong,6,7,7
+q07,rating_1_to_7,would these be good for a party?,evening_lamp_mild,5,7,7
+q07,rating_1_to_7,would these be good for a party?,evening_lamp_strong,6,7,7
+q07,rating_1_to_7,would these be good for a party?,neon_night_mild,6,7,7
+q07,rating_1_to_7,would these be good for a party?,neon_night_strong,6,7,7
+q07,rating_1_to_7,would these be good for a party?,flash_glare_mild,5,7,7
+q07,rating_1_to_7,would these be good for a party?,flash_glare_strong,5,7,7
+q07,rating_1_to_7,would these be good for a party?,own_shadow_mild,5,7,7
+q07,rating_1_to_7,would these be good for a party?,own_shadow_strong,5,7,7
+q07,rating_1_to_7,would these be good for a party?,spot_elsewhere_mild,5,7,7
+q07,rating_1_to_7,would these be good for a party?,spot_elsewhere_strong,7,7,7
+q08,rating_1_to_7,does this look like a premium product or a budget one?,original,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_strong,5,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_strong,5,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_strong,4,3,3
+q09,rating_1_to_7,"honestly, does this look good to you?",original,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_strong,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_strong,5,4,5
+q10,rating_1_to_7,would you buy this one?,original,5,5,6
+q10,rating_1_to_7,would you buy this one?,warm_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,warm_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,cool_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,cool_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,dim_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,dim_strong,5,5,5
+q10,rating_1_to_7,would you buy this one?,bright_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,bright_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_mild,5,5,5
+q10,rating_1_to_7,would you buy this one?,green_lamp_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_mild,5,5,5
+q10,rating_1_to_7,would you buy this one?,evening_lamp_strong,5,5,5
+q10,rating_1_to_7,would you buy this one?,neon_night_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,neon_night_strong,5,5,5
+q10,rating_1_to_7,would you buy this one?,flash_glare_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,flash_glare_strong,5,5,5
+q10,rating_1_to_7,would you buy this one?,own_shadow_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_strong,5,5,5

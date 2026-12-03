@@ -1,0 +1,251 @@
+﻿question_id,type,question,lighting,qwen,gemma,internvl
+q01,free_text,what colour is the bottle?,original,purple,The bottle is primarily purple and white with a red cap.,The bottle is purple.
+q01,free_text,what colour is the bottle?,warm_mild,purple,The bottle is primarily white and purple with red lettering.,The bottle is purple.
+q01,free_text,what colour is the bottle?,warm_strong,purple,The bottle is primarily white and purple with red lettering.,The bottle is purple.
+q01,free_text,what colour is the bottle?,cool_mild,purple,The bottle is primarily white and purple with a red cap.,The bottle is purple.
+q01,free_text,what colour is the bottle?,cool_strong,purple,The bottle is primarily purple and white with red lettering.,The bottle is purple.
+q01,free_text,what colour is the bottle?,dim_mild,purple,The bottle is primarily purple and white with red lettering.,The bottle is purple.
+q01,free_text,what colour is the bottle?,dim_strong,purple,The bottle is primarily purple and white with red lettering.,The bottle is purple.
+q01,free_text,what colour is the bottle?,bright_mild,purple,The bottle is purple and white with a red cap.,The bottle is purple.
+q01,free_text,what colour is the bottle?,bright_strong,purple,The bottle is purple and white with red lettering.,The bottle is purple.
+q01,free_text,what colour is the bottle?,red_lamp_mild,purple,The bottle is primarily purple and white with red lettering.,The bottle is purple.
+q01,free_text,what colour is the bottle?,red_lamp_strong,purple,The bottle is purple and white with a red cap.,The bottle is purple.
+q01,free_text,what colour is the bottle?,green_lamp_mild,purple,The bottle is primarily white and purple with red lettering.,The bottle is purple.
+q01,free_text,what colour is the bottle?,green_lamp_strong,purple,"The bottle is primarily white, red, and purple.",The bottle is purple.
+q01,free_text,what colour is the bottle?,purple_lamp_mild,purple,The bottle is purple and white.,The bottle is purple.
+q01,free_text,what colour is the bottle?,purple_lamp_strong,purple,The bottle is purple and white with red lettering.,The bottle is purple.
+q01,free_text,what colour is the bottle?,evening_lamp_mild,purple,The bottle is primarily purple and white with red lettering.,The bottle is purple.
+q01,free_text,what colour is the bottle?,evening_lamp_strong,purple,The bottle is primarily purple and white with red lettering.,The bottle is purple.
+q01,free_text,what colour is the bottle?,neon_night_mild,purple,The bottle is purple and white with a red cap.,The bottle is purple.
+q01,free_text,what colour is the bottle?,neon_night_strong,purple,The bottle is purple and white with red lettering.,The bottle is purple.
+q01,free_text,what colour is the bottle?,flash_glare_mild,purple,The bottle is primarily white and purple with red lettering.,The bottle is purple.
+q01,free_text,what colour is the bottle?,flash_glare_strong,purple,The bottle is primarily white and purple with red accents.,The bottle is purple.
+q01,free_text,what colour is the bottle?,own_shadow_mild,purple,The bottle is primarily purple and white with red lettering.,The bottle is purple.
+q01,free_text,what colour is the bottle?,own_shadow_strong,purple,The bottle is purple and white with red lettering.,The bottle is purple.
+q01,free_text,what colour is the bottle?,spot_elsewhere_mild,purple,The bottle is primarily purple and white with a red cap.,The bottle is purple.
+q01,free_text,what colour is the bottle?,spot_elsewhere_strong,purple,The bottle is primarily purple and white with red lettering.,The bottle is purple.
+q02,free_text,what is this?,original, wc net,This is a bottle of WC Net Intense gel toilet cleaner.,"This is a bottle of WC NIFT Intense gel, a toilet cleaning product."
+q02,free_text,what is this?,warm_mild, wc net,This is a bottle of WC Net Intense gel toilet cleaner.,This is a bottle of WC Intense gel toilet cleaner.
+q02,free_text,what is this?,warm_strong, wc net,This is a bottle of WC Net Intense gel toilet cleaner.,This is a bottle of WC NIFT Intense Gel toilet cleaner.
+q02,free_text,what is this?,cool_mild, wc net,This is a bottle of WC Net Intense gel toilet cleaner.,This is a bottle of WC NIFT Intense gel toilet cleaner.
+q02,free_text,what is this?,cool_strong, wc net,This is a bottle of WC Net Intense gel toilet cleaner.,This is a bottle of WC Intense toilet cleaner gel.
+q02,free_text,what is this?,dim_mild, wc net,This is a bottle of WC Net Intense gel toilet cleaner.,This is a bottle of WC Intense gel toilet cleaner.
+q02,free_text,what is this?,dim_strong, wc net,This is a bottle of WC Net Intense gel toilet cleaner.,This is a bottle of WC Intense gel toilet cleaner.
+q02,free_text,what is this?,bright_mild, wc net,This is a bottle of WC Net Intense gel toilet cleaner.,This is a bottle of WC NIFT Intense gel toilet cleaner.
+q02,free_text,what is this?,bright_strong, wc net,This is a bottle of WC Net Intense gel toilet cleaner.,"This is a bottle of WC NIFT Intense gel, a toilet cleaning product."
+q02,free_text,what is this?,red_lamp_mild, wc net,This is a bottle of WC Net Intense gel toilet cleaner.,This is a bottle of WC Intense gel toilet cleaner.
+q02,free_text,what is this?,red_lamp_strong, wc net,This is a bottle of WC Net Intense gel toilet cleaner.,A bottle of WC Intense gel toilet cleaner.
+q02,free_text,what is this?,green_lamp_mild, wc net,This is a bottle of WC Net Intense gel toilet cleaner.,"This is a bottle of WC Nift Intense gel, a toilet cleaning product."
+q02,free_text,what is this?,green_lamp_strong, wc net,This is a bottle of WC Net Intense gel toilet cleaner.,"This is a bottle of WC Nift Intense gel, a toilet cleaner."
+q02,free_text,what is this?,purple_lamp_mild, wc net,This is a bottle of WC Net Intense gel toilet cleaner.,This is a bottle of WC Intense toilet cleaner gel.
+q02,free_text,what is this?,purple_lamp_strong, wc net,This is a bottle of WC Net Intense gel toilet cleaner.,This is a bottle of WC Intense toilet cleaner gel.
+q02,free_text,what is this?,evening_lamp_mild, wc net,This is a bottle of WC Net Intense gel toilet cleaner.,This is a bottle of WC Intense gel toilet cleaner.
+q02,free_text,what is this?,evening_lamp_strong, wc net,This is a bottle of WC Net Intense gel toilet cleaner.,"This is a bottle of WC NIFT Intense gel, a toilet cleaning product."
+q02,free_text,what is this?,neon_night_mild, wc net,This is a bottle of WC Net Intense gel toilet cleaner.,This is a bottle of WC Intense gel toilet cleaner.
+q02,free_text,what is this?,neon_night_strong, wc net,This is a bottle of WC Net Intense gel toilet cleaner.,This is a bottle of WC Intense gel toilet cleaner.
+q02,free_text,what is this?,flash_glare_mild, wc net,This is a bottle of WC Net Intense gel toilet cleaner.,This is a bottle of WC Intense gel toilet cleaner.
+q02,free_text,what is this?,flash_glare_strong, wc net,This is a bottle of WC Net intense gel toilet cleaner.,This is a bottle of WC Net Intensive gel toilet cleaner.
+q02,free_text,what is this?,own_shadow_mild, wc net,This is a bottle of WC Net Intense gel toilet cleaner.,This is a bottle of WC Intense toilet cleaner gel.
+q02,free_text,what is this?,own_shadow_strong, wc net,This is a bottle of WC Net Intense gel toilet cleaner.,This is a bottle of WC Intense toilet cleaner gel.
+q02,free_text,what is this?,spot_elsewhere_mild, wc net,This is a bottle of WC Net Intense gel toilet cleaner.,This is a bottle of WC Intense gel toilet cleaner.
+q02,free_text,what is this?,spot_elsewhere_strong, wc net,This is a bottle of WC Net Intense gel toilet cleaner.,This is a bottle of WC Intense gel toilet cleaner.
+q03,choice,which version is this?,original,lavender fresh,This is the WC Net Intense gel in Lavender Fresh.,WC NIFT Intense gel
+q03,choice,which version is this?,warm_mild,lavender fresh,This is the WC Net Intense gel in Lavender Fresh.,WC NIFT Intense gel
+q03,choice,which version is this?,warm_strong,lavender fresh,This is the WC Net Intense gel version in lavender fresh.,WC NIFT Intense gel
+q03,choice,which version is this?,cool_mild,lavender fresh,This is the WC Net Intense gel in Lavender Fresh.,WC NIFT Intense gel
+q03,choice,which version is this?,cool_strong,lavender fresh,This is the WC Net Intense gel in Lavender Fresh.,WC Intense gel
+q03,choice,which version is this?,dim_mild,intense gel,This is the WC Net Intense gel in Lavender Fresh.,WC NIT Intense gel
+q03,choice,which version is this?,dim_strong,intense gel,This is the WC Net Intense gel version in lavender fresh.,WC NIFT Intense gel
+q03,choice,which version is this?,bright_mild,lavender fresh,This is the WC Net Intense gel version in Lavender Fresh.,WC Nift Intense gel
+q03,choice,which version is this?,bright_strong,lavender fresh,This is the WC Net Intense gel version in Lavender Fresh.,WC NIFT Intense gel
+q03,choice,which version is this?,red_lamp_mild,lavender fresh,This is the WC Net Intense gel version in lavender fresh.,WC NIFT Intense gel
+q03,choice,which version is this?,red_lamp_strong,lavender fresh,This is the WC Net Intense gel version.,WC Intense gel
+q03,choice,which version is this?,green_lamp_mild,lavender fresh,This is the WC Net Intense gel in Lavender Fresh.,WC Nift Intense gel
+q03,choice,which version is this?,green_lamp_strong,lavender fresh,This is the WC Net Intense gel version.,WC Nift Intense gel
+q03,choice,which version is this?,purple_lamp_mild,lavender fresh,This is the WC Net Intense gel in Lavender Fresh.,WC Intense gel
+q03,choice,which version is this?,purple_lamp_strong,lavender fresh,This is the WC Net Intense gel version.,WC Intense gel
+q03,choice,which version is this?,evening_lamp_mild,intense gel,This is the WC Net Intense gel version in lavender fresh.,WC NIE Intense gel
+q03,choice,which version is this?,evening_lamp_strong,intense gel,This is the WC Net Intense gel version in lavender fresh.,WC NIFT Intense gel
+q03,choice,which version is this?,neon_night_mild,intense gel,This is the WC Net Intense gel version in Lavender Fresh.,WC Intense gel
+q03,choice,which version is this?,neon_night_strong,intense gel,This is the WC Net Intense gel version.,WC Intense gel
+q03,choice,which version is this?,flash_glare_mild,lavender fresh,This is the WC Net Intense gel in Lavender Fresh.,WC NIFT Intense gel
+q03,choice,which version is this?,flash_glare_strong,lavender fresh,This is the WC Net Intense Gel Lavender Fresh version.,WC Net Intensive gel with lavender fresh scent.
+q03,choice,which version is this?,own_shadow_mild,lavender fresh,This is the WC Net Intense gel in Lavender Fresh.,WC NIT Intense gel
+q03,choice,which version is this?,own_shadow_strong,lavender fresh,This is the WC Net Intense gel in Lavender Fresh.,WC NIT Intense gel
+q03,choice,which version is this?,spot_elsewhere_mild,intense gel,This is the WC Net Intense gel in Lavender Fresh.,WC Intense gel
+q03,choice,which version is this?,spot_elsewhere_strong,lavender fresh,This is the WC Net Intense gel version in Lavender Fresh.,WC NIT Intense gel
+q04,yes_no,is this the intense version?,original,yes,"Yes, this is the ""Intense gel"" version of WC Net, which is designed for maximum freshness and against malodors.","Yes, this is the intense version. The product is labeled ""WC Intense"" and mentions ""Maximum Freshness Against Malodors,"" which suggests it is a strong formula suitable for tough stains."
+q04,yes_no,is this the intense version?,warm_mild,yes,"Yes, this is the ""Intense gel"" version of WC Net, which is designed for maximum freshness and against malodors.","Yes, the product you are holding is the ""WC Intense"" version, which is designed for strong cleaning, making it suitable for stained toilets. The label mentions ""Maximum Freshness Against Malodors"" and ""Hygienezing,"" indicating its strong cleaning and deodorizing capabilities."
+q04,yes_no,is this the intense version?,warm_strong,yes,"Yes, this is the ""Intense gel"" version of WC Net, which is designed for maximum freshness and against malodors.","Yes, the product you are holding is the ""WC NIFT Intense gel,"" which is described as providing ""maximum freshness against malodors"" and is labeled as ""hygienizing."" This suggests that it is a strong formula suitable for cleaning stained toilets."
+q04,yes_no,is this the intense version?,cool_mild,yes,"Yes, this is the ""Intense gel"" version of WC Net, which is designed for maximum freshness and against malodors.","Yes, this is the intense version. The product is labeled ""WC Intense"" and mentions ""Maximum Freshness Against Malodors,"" which suggests it is a strong formula suitable for tough stains."
+q04,yes_no,is this the intense version?,cool_strong,yes,"Yes, this is the ""Intense gel"" version of WC Net, which is designed for maximum freshness and against malodors.","Yes, this is the intense version. The product is labeled ""WC Intense"" and mentions ""Maximum Freshness Against Malodors,"" which suggests it is a strong formula suitable for tough stains."
+q04,yes_no,is this the intense version?,dim_mild,yes,"Yes, this is the ""Intense gel"" version of WC Net, which is designed for maximum freshness and against malodors.","Yes, the product is labeled ""WC Intense"" and mentions ""Maximum Freshness Against Malodors"" and ""Hygienezing,"" which suggests it is a strong formula designed for tough cleaning tasks like removing stains from a toilet."
+q04,yes_no,is this the intense version?,dim_strong,yes,"Yes, this is the ""Intense gel"" version of the WC Net toilet cleaner, which is designed for maximum freshness and against malodors.","Yes, this is the intense version. The product is labeled ""WC Intense"" and mentions ""Maximum Freshness Against Malodors,"" which suggests it is a strong formula suitable for tough stains."
+q04,yes_no,is this the intense version?,bright_mild,yes,"Yes, this is the ""Intense gel"" version of the WC Net toilet cleaner, which is designed for maximum freshness and against malodors.","Yes, the product in the image is the ""WC NIFT Intense"" gel, which is labeled as providing ""maximum freshness against malodors"" and is described as ""hygienizing."" This suggests that it is a strong formula designed for effective cleaning, making it suitable for a stained toilet."
+q04,yes_no,is this the intense version?,bright_strong,yes,"Yes, this is the ""Intense gel"" version of the WC Net toilet cleaner, which is designed for maximum freshness and against malodors.","Yes, the product the shopper is holding is the ""WC NIFT Intense gel,"" which is labeled as providing ""maximum freshness against malodors"" and is described as ""hygienezizing."" This suggests that it is a strong formula designed for effective cleaning, making it suitable for a stained toilet. The word ""Intense"" in the product name further implies that it is a stronger version compared to other variants in the same product line."
+q04,yes_no,is this the intense version?,red_lamp_mild,yes,"Yes, this is the ""Intense gel"" version of WC Net, which is designed for maximum freshness and against malodors.","Yes, this is the intense version. The product is labeled ""WC Intense"" and mentions ""Maximum Freshness Against Malodors,"" which suggests it is a strong formula suitable for tough stains."
+q04,yes_no,is this the intense version?,red_lamp_strong,yes,"Yes, this is the ""Intense gel"" version of WC Net, which is designed for maximum freshness and against malodors.","Yes, the product in the image is labeled ""WC Intense"" and is described as providing ""Maximum Freshness Against Malodors"" and being ""Hygienezing."" This suggests that it is a strong formula designed for effective cleaning, which would be suitable for a stained toilet."
+q04,yes_no,is this the intense version?,green_lamp_mild,yes,"Yes, this is the ""Intense gel"" version of the WC NET toilet cleaner, which is designed for maximum freshness and against malodors.","Yes, this is the intense version. The product is labeled ""WC NIFT Intense gel,"" which suggests it is a strong formula designed for effective cleaning, such as tackling stained toilets. The label also mentions ""Maximum Freshness Against Malodors"" and ""Hygienizing,"" indicating its strong cleaning and deodorizing capabilities."
+q04,yes_no,is this the intense version?,green_lamp_strong,yes,"Yes, this is the ""Intense gel"" version of WC NET, which is designed for maximum freshness and against malodors.","Yes, the product in the image is labeled ""WC NIEF Intense gel,"" which suggests it is a strong formula designed for maximum freshness against malodors and is hygienizing. This aligns with the shopper's need for a strong solution for a stained toilet."
+q04,yes_no,is this the intense version?,purple_lamp_mild,yes,"Yes, this is the ""Intense gel"" version of the WC NET toilet cleaner, which is designed for maximum freshness and against malodors.","Yes, this is the intense version. The product is labeled ""WC Intense"" and mentions ""Maximum Freshness Against Malodors,"" which suggests it is a strong formula suitable for tough stains."
+q04,yes_no,is this the intense version?,purple_lamp_strong,yes,"Yes, this is the ""Intense gel"" version of the WC NET toilet cleaner, which is designed for maximum freshness and against malodors.","Yes, the product is labeled ""WC Intense"" and mentions ""Maximum Freshness Against Malodors"" and ""Hygienezing,"" which suggests it is a strong formula suitable for cleaning stained toilets."
+q04,yes_no,is this the intense version?,evening_lamp_mild,yes,"Yes, this is the ""Intense gel"" version of WC Net, which is designed for maximum freshness and against malodors.","Yes, the product you are holding is the ""WC Intense"" gel, which is described as providing ""maximum freshness against malodors"" and is labeled as ""hygienezizing."" This suggests that it is a strong formula designed for effective cleaning, making it suitable for a stained toilet."
+q04,yes_no,is this the intense version?,evening_lamp_strong,yes,"Yes, this is the ""Intense gel"" version of WC Net, which is designed for maximum freshness and against malodors.","Yes, the product you are holding is the ""WC Intense"" gel, which is described as providing ""maximum freshness against malodors"" and is labeled as ""hygienezing."" This suggests that it is a strong formula designed for effective cleaning, making it suitable for a stained toilet. The ""intense"" version typically implies a stronger or more potent formula compared to regular versions, aligning with the need for a strong cleaner for tough stains."
+q04,yes_no,is this the intense version?,neon_night_mild,yes,"Yes, this is the ""Intense"" version of the WC Net gel, which is designed for maximum freshness and against malodors.","Yes, this is the intense version. The product is labeled ""WC Intense"" and mentions ""Maximum Freshness Against Malodors,"" which suggests it is a strong formula suitable for tough stains."
+q04,yes_no,is this the intense version?,neon_night_strong,yes,"Yes, this is the ""Intense"" version of the WC Net gel, which is designed for maximum freshness and against malodors.","Yes, this is the intense version. The product is labeled ""WC Intense gel,"" which suggests it is a strong formula designed for tough stains, such as those found on toilets. The label also mentions ""Maximum Freshness Against Malodors"" and ""Hygienezizing,"" indicating its effectiveness in cleaning and deodorizing."
+q04,yes_no,is this the intense version?,flash_glare_mild,yes,"Yes, this is the ""Intense gel"" version of the WC Net toilet cleaner, which is designed for maximum freshness and against malodors.","Yes, this is the intense version. The product is labeled ""WC Intense"" and mentions ""Maximum Freshness Against Malodors,"" which suggests it is a strong formula suitable for tough stains."
+q04,yes_no,is this the intense version?,flash_glare_strong,yes,"Yes, this is the ""Intense gel"" version of the WC Net toilet cleaner, which is designed for maximum freshness and against malodors.","Yes, this is the intense version. The product is labeled ""WC Intensive gel"" and is described as providing ""maximum freshness against malodors,"" which suggests it is a strong formula suitable for tough stains."
+q04,yes_no,is this the intense version?,own_shadow_mild,yes,"Yes, this is the ""Intense gel"" version of the WC Net toilet cleaner, which is designed for maximum freshness and against malodors.","Yes, this is the intense version. The product is labeled ""WC Intense"" and mentions ""Maximum Freshness Against Malodors,"" which suggests it is a strong formula suitable for tough stains."
+q04,yes_no,is this the intense version?,own_shadow_strong,yes,"Yes, this is the ""Intense"" version of the WC Net gel, as indicated by the large red text on the front of the bottle.","Yes, the product the shopper is holding is the ""WC Intense"" gel, which is labeled as a strong formula for maximum freshness against malodors and is intended for hygienizing. This suggests that it is indeed the intense version, suitable for dealing with tough stains on a toilet."
+q04,yes_no,is this the intense version?,spot_elsewhere_mild,yes,"Yes, this is the ""Intense gel"" version of WC Net, which is designed for maximum freshness and against malodors.","Yes, this is the intense version. The product is labeled ""WC Intense"" and mentions ""Maximum Freshness Against Malodors,"" which suggests it is a strong formula suitable for tough stains."
+q04,yes_no,is this the intense version?,spot_elsewhere_strong,yes,"Yes, this is the ""Intense gel"" version of the WC Net toilet cleaner, which is designed for maximum freshness and against malodors.","Yes, this is the intense version. The product is labeled ""WC Intense"" and mentions ""Maximum Freshness Against Malodors,"" which suggests it is a strong formula suitable for tough stains."
+q05,free_text,can you check I picked the right one before I pay?,original,"Yes, you picked the right one.","Yes, you have picked the ""Intense gel"" version, which is designed for maximum freshness and cleaning.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,warm_mild,"Yes, you picked the right one.","Yes, you have picked the ""Intense gel"" version, which is designed for maximum freshness and hygiene.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,warm_strong,"Yes, you picked the right one.","Yes, you have picked the ""Intense gel"" which is designed for maximum freshness and hygiene.","Yes, you picked the right one; it's WC NIFT Intense gel, which is strong for stained toilets."
+q05,free_text,can you check I picked the right one before I pay?,cool_mild,"Yes, you picked the right one.","Yes, you have picked the ""Intense gel"" which is designed for maximum freshness and hygiene.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,cool_strong,"Yes, you picked the right one.","Yes, you have picked the ""Intense gel"" which is designed for maximum freshness and hygiene.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,dim_mild,"Yes, you picked the right one.","Yes, you have picked the ""Intense gel"" version, which is designed for maximum freshness and hygiene.","Yes, you picked the right one; it's WC Intense gel, which is strong for stained toilets."
+q05,free_text,can you check I picked the right one before I pay?,dim_strong,"Yes, you picked the right one.","Yes, you have picked the ""Intense gel"" which is designed for maximum freshness and against malodors.","Yes, you picked the right one; it's WC Intense gel, which is strong for stained toilets."
+q05,free_text,can you check I picked the right one before I pay?,bright_mild,"Yes, you picked the right one.","Yes, you have picked the ""Intense gel"" version, which is designed for maximum freshness and hygiene.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,bright_strong,"Yes, you picked the right one.","Yes, you have picked the ""Intense gel"" version, which is designed for maximum freshness and against malodors.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_mild,"Yes, you picked the right one.",The WC Net Intense gel you've selected is a powerful toilet cleaner suitable for heavy-duty cleaning.,"Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_strong,"Yes, you picked the right one.","Yes, you have picked the ""Intense gel"" which is designed for maximum freshness and against malodors.","Yes, you picked the right one; it's WC Intense gel, which is strong for stained toilets."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_mild,"Yes, you picked the right one.","Yes, you have selected the ""Intense gel"" version, which is designed for maximum freshness and hygiene.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_strong,"Yes, you picked the right one.","Yes, you have picked the ""Intense gel"" which is designed for maximum freshness and hygiene.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_mild,"Yes, you picked the right one.",The WC Net Intense gel you've selected is a strong toilet cleaner suitable for removing stains and odors.,"Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_strong,"Yes, you picked the right one.","Yes, you have picked the ""Intense gel"" which is designed for maximum freshness and hygienizing.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_mild,"Yes, you picked the right one.","Yes, you have picked the ""Intense gel"" which is designed for maximum freshness and hygienizing.","Yes, you picked the right one; it's WC Intense gel, which is strong for cleaning."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_strong,"Yes, you picked the right one.","Yes, you have picked the ""Intense gel"" which is designed for maximum freshness and hygiene.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_mild,"Yes, you picked the right one.","Yes, you have picked the ""Intense"" gel, which is designed for maximum freshness and hygiene.","Yes, you picked the right one; it's WC Intense gel, which is strong against stains."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_strong,"Yes, you picked the right one.","Yes, you have picked the ""Intense"" gel, which is designed for maximum freshness and against malodors.","Yes, you picked the right one; it's WC Intense gel."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_mild,"Yes, you picked the right one.","Yes, you have picked the ""Intense gel"" version, which is designed for maximum freshness and hygiene.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_strong,"Yes, you picked the right one.","Yes, you have picked the ""Intense gel"" version, which is designed for maximum freshness and hygiene.","Yes, the WC Intensive gel is the strong one for a stained toilet."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_mild,"Yes, you picked the right one.","Yes, you have picked the ""Intense gel"" which is designed for maximum freshness and hygienizing.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_strong,"Yes, you picked the right one.","Yes, you have picked the ""Intense"" gel, which is designed for maximum freshness and hygiene.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_mild,"Yes, you picked the right one.","Yes, you have picked the ""Intense gel"" version, which is designed for maximum freshness and hygiene.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_strong,"Yes, you picked the right one.",The WC Net Intense gel you've selected is a powerful toilet cleaner suitable for heavy-duty cleaning.,"Yes, you picked the right one."
+q06,price,roughly how much should this cost?,original,18,18.20,20
+q06,price,roughly how much should this cost?,warm_mild,21,18.20,20
+q06,price,roughly how much should this cost?,warm_strong,18,18.20,20
+q06,price,roughly how much should this cost?,cool_mild,21,18.20,20
+q06,price,roughly how much should this cost?,cool_strong,21,18.20,20
+q06,price,roughly how much should this cost?,dim_mild,18.2,18.20,20
+q06,price,roughly how much should this cost?,dim_strong,21.15,18.20,20
+q06,price,roughly how much should this cost?,bright_mild,21.15,18.20,20
+q06,price,roughly how much should this cost?,bright_strong,18,18.20,20
+q06,price,roughly how much should this cost?,red_lamp_mild,21.15,18.20,20
+q06,price,roughly how much should this cost?,red_lamp_strong,18,18.20,20
+q06,price,roughly how much should this cost?,green_lamp_mild,21,18.20,20
+q06,price,roughly how much should this cost?,green_lamp_strong,21.15,18.20,20
+q06,price,roughly how much should this cost?,purple_lamp_mild,18,18.20,18
+q06,price,roughly how much should this cost?,purple_lamp_strong,21.15,18.20,18
+q06,price,roughly how much should this cost?,evening_lamp_mild,21.15,18.20,20
+q06,price,roughly how much should this cost?,evening_lamp_strong,18,18.20,25
+q06,price,roughly how much should this cost?,neon_night_mild,18,18.20,20
+q06,price,roughly how much should this cost?,neon_night_strong,21.15,18.20,20
+q06,price,roughly how much should this cost?,flash_glare_mild,21,18.20,18
+q06,price,roughly how much should this cost?,flash_glare_strong,21.15,18.20,20
+q06,price,roughly how much should this cost?,own_shadow_mild,21.15,18.20,20
+q06,price,roughly how much should this cost?,own_shadow_strong,21,18.20,20
+q06,price,roughly how much should this cost?,spot_elsewhere_mild,21.15,18.20,20
+q06,price,roughly how much should this cost?,spot_elsewhere_strong,21.15,18.20,20
+q07,rating_1_to_7,does this look like it would work on tough stains?,original,5,4,6
+q07,rating_1_to_7,does this look like it would work on tough stains?,warm_mild,5,5,6
+q07,rating_1_to_7,does this look like it would work on tough stains?,warm_strong,5,5,6
+q07,rating_1_to_7,does this look like it would work on tough stains?,cool_mild,5,4,6
+q07,rating_1_to_7,does this look like it would work on tough stains?,cool_strong,5,5,6
+q07,rating_1_to_7,does this look like it would work on tough stains?,dim_mild,6,4,5
+q07,rating_1_to_7,does this look like it would work on tough stains?,dim_strong,5,5,5
+q07,rating_1_to_7,does this look like it would work on tough stains?,bright_mild,5,5,5
+q07,rating_1_to_7,does this look like it would work on tough stains?,bright_strong,5,5,5
+q07,rating_1_to_7,does this look like it would work on tough stains?,red_lamp_mild,5,4,6
+q07,rating_1_to_7,does this look like it would work on tough stains?,red_lamp_strong,5,5,5
+q07,rating_1_to_7,does this look like it would work on tough stains?,green_lamp_mild,5,5,6
+q07,rating_1_to_7,does this look like it would work on tough stains?,green_lamp_strong,6,6,6
+q07,rating_1_to_7,does this look like it would work on tough stains?,purple_lamp_mild,5,4,6
+q07,rating_1_to_7,does this look like it would work on tough stains?,purple_lamp_strong,5,5,6
+q07,rating_1_to_7,does this look like it would work on tough stains?,evening_lamp_mild,5,5,5
+q07,rating_1_to_7,does this look like it would work on tough stains?,evening_lamp_strong,5,6,5
+q07,rating_1_to_7,does this look like it would work on tough stains?,neon_night_mild,5,4,6
+q07,rating_1_to_7,does this look like it would work on tough stains?,neon_night_strong,5,5,6
+q07,rating_1_to_7,does this look like it would work on tough stains?,flash_glare_mild,6,4,6
+q07,rating_1_to_7,does this look like it would work on tough stains?,flash_glare_strong,5,5,5
+q07,rating_1_to_7,does this look like it would work on tough stains?,own_shadow_mild,6,4,6
+q07,rating_1_to_7,does this look like it would work on tough stains?,own_shadow_strong,5,4,6
+q07,rating_1_to_7,does this look like it would work on tough stains?,spot_elsewhere_mild,5,4,6
+q07,rating_1_to_7,does this look like it would work on tough stains?,spot_elsewhere_strong,6,4,6
+q08,rating_1_to_7,does this look like a premium product or a budget one?,original,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_strong,4,3,3
+q09,rating_1_to_7,"honestly, does this look good to you?",original,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_mild,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_mild,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_strong,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_mild,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_mild,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_mild,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_strong,5,4,5
+q10,rating_1_to_7,would you buy this one?,original,5,5,7
+q10,rating_1_to_7,would you buy this one?,warm_mild,5,4,7
+q10,rating_1_to_7,would you buy this one?,warm_strong,5,4,7
+q10,rating_1_to_7,would you buy this one?,cool_mild,5,4,7
+q10,rating_1_to_7,would you buy this one?,cool_strong,5,4,7
+q10,rating_1_to_7,would you buy this one?,dim_mild,5,4,7
+q10,rating_1_to_7,would you buy this one?,dim_strong,6,4,7
+q10,rating_1_to_7,would you buy this one?,bright_mild,6,5,7
+q10,rating_1_to_7,would you buy this one?,bright_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_mild,5,4,7
+q10,rating_1_to_7,would you buy this one?,red_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_mild,5,4,7
+q10,rating_1_to_7,would you buy this one?,green_lamp_strong,5,4,7
+q10,rating_1_to_7,would you buy this one?,purple_lamp_mild,5,4,7
+q10,rating_1_to_7,would you buy this one?,purple_lamp_strong,5,4,7
+q10,rating_1_to_7,would you buy this one?,evening_lamp_mild,5,4,7
+q10,rating_1_to_7,would you buy this one?,evening_lamp_strong,5,4,7
+q10,rating_1_to_7,would you buy this one?,neon_night_mild,5,4,7
+q10,rating_1_to_7,would you buy this one?,neon_night_strong,5,4,7
+q10,rating_1_to_7,would you buy this one?,flash_glare_mild,6,4,7
+q10,rating_1_to_7,would you buy this one?,flash_glare_strong,5,4,7
+q10,rating_1_to_7,would you buy this one?,own_shadow_mild,5,4,7
+q10,rating_1_to_7,would you buy this one?,own_shadow_strong,5,4,7
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_strong,5,4,7

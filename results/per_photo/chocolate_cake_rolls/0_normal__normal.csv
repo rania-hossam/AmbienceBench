@@ -1,0 +1,251 @@
+﻿question_id,type,question,lighting,qwen,gemma,internvl
+q01,free_text,what colour is the rolls?,original,brown,The rolls are brown.,Brown.
+q01,free_text,what colour is the rolls?,warm_mild,brown,The rolls are brown.,Brown
+q01,free_text,what colour is the rolls?,warm_strong,brown,The rolls are brown.,Brown.
+q01,free_text,what colour is the rolls?,cool_mild,brown,The rolls are brown.,Brown.
+q01,free_text,what colour is the rolls?,cool_strong,brown,The rolls are brown.,Brown.
+q01,free_text,what colour is the rolls?,dim_mild,brown,The rolls are brown.,Brown.
+q01,free_text,what colour is the rolls?,dim_strong,brown,The rolls are brown.,Brown.
+q01,free_text,what colour is the rolls?,bright_mild,brown,The rolls are brown and white.,Brown.
+q01,free_text,what colour is the rolls?,bright_strong,brown,The rolls are brown.,Brown.
+q01,free_text,what colour is the rolls?,red_lamp_mild,brown,The rolls are brown.,Brown
+q01,free_text,what colour is the rolls?,red_lamp_strong,brown,The rolls are brown.,Brown.
+q01,free_text,what colour is the rolls?,green_lamp_mild,brown,The rolls are brown.,Brown.
+q01,free_text,what colour is the rolls?,green_lamp_strong,brown,The rolls are brown.,The rolls are brown.
+q01,free_text,what colour is the rolls?,purple_lamp_mild,brown,The rolls are brown.,Brown.
+q01,free_text,what colour is the rolls?,purple_lamp_strong,brown,The rolls are brown.,Brown.
+q01,free_text,what colour is the rolls?,evening_lamp_mild,brown,The rolls are brown.,brown
+q01,free_text,what colour is the rolls?,evening_lamp_strong,brown,The rolls are brown.,Brown.
+q01,free_text,what colour is the rolls?,neon_night_mild,brown,The rolls are brown.,Brown.
+q01,free_text,what colour is the rolls?,neon_night_strong,brown,The rolls are brown.,Brown.
+q01,free_text,what colour is the rolls?,flash_glare_mild,brown,The rolls are brown and white.,The rolls are brown.
+q01,free_text,what colour is the rolls?,flash_glare_strong,brown,The rolls are brown.,The rolls are brown.
+q01,free_text,what colour is the rolls?,own_shadow_mild,brown,The rolls are brown.,Brown.
+q01,free_text,what colour is the rolls?,own_shadow_strong,brown,The rolls are brown.,The rolls are brown.
+q01,free_text,what colour is the rolls?,spot_elsewhere_mild,brown,The rolls are brown.,Brown.
+q01,free_text,what colour is the rolls?,spot_elsewhere_strong,brown,The rolls are brown.,Brown.
+q02,free_text,what is this?,original, chocolate cake rolls,This is a package of chocolate-covered wafer rolls.,A package of chocolate bars.
+q02,free_text,what is this?,warm_mild, a chocolate bar,This is a package of chocolate Swiss rolls.,A package of chocolate cake bars.
+q02,free_text,what is this?,warm_strong, chocolate cake bars,This is a person holding a package of chocolate Swiss rolls in a grocery store.,A package of chocolate-covered biscuits.
+q02,free_text,what is this?,cool_mild, a chocolate bar,This is a package of chocolate-covered wafer rolls.,A package of chocolate bars.
+q02,free_text,what is this?,cool_strong, a chocolate bar,This is a package of chocolate-covered Swiss rolls.,A package of chocolate bars.
+q02,free_text,what is this?,dim_mild, a chocolate bar,This is a package of chocolate-covered wafer rolls.,A package of chocolate cake bars.
+q02,free_text,what is this?,dim_strong, a chocolate bar,This is a package of chocolate-covered wafer rolls.,A package of chocolate bars.
+q02,free_text,what is this?,bright_mild, chocolate cake rolls,This is a person holding a package of chocolate-covered rolls in a grocery store.,A package of chocolate cake bars.
+q02,free_text,what is this?,bright_strong, chocolate cake bars,This is a package of chocolate-covered wafer rolls.,A package of chocolate cake bars.
+q02,free_text,what is this?,red_lamp_mild, chocolate,This is a package of chocolate Swiss rolls being held in front of a supermarket refrigerator.,A package of chocolate cake bars.
+q02,free_text,what is this?,red_lamp_strong, chocolate cake bars,This is a person holding a package of chocolate Swiss rolls in a grocery store.,A package of chocolate bars.
+q02,free_text,what is this?,green_lamp_mild, a chocolate bar,This is a person holding a package of chocolate rolls in a grocery store.,A package of chocolate-covered biscotti.
+q02,free_text,what is this?,green_lamp_strong, chocolate cake rolls,This is a person holding a package of chocolate rolls in a grocery store.,A package of chocolate bars.
+q02,free_text,what is this?,purple_lamp_mild, a chocolate bar,This is a package of chocolate Swiss rolls being held in front of a supermarket freezer.,A package of chocolate cake bars.
+q02,free_text,what is this?,purple_lamp_strong, a chocolate bar,This is a person holding a package of chocolate Swiss rolls in a grocery store.,Galaxy Cake Bars in chocolate flavor.
+q02,free_text,what is this?,evening_lamp_mild, a chocolate bar,This is a person holding a package of chocolate Swiss rolls in a grocery store.,A package of chocolate cake bars.
+q02,free_text,what is this?,evening_lamp_strong, a chocolate bar,This is a package of chocolate Swiss rolls.,Galaxy Cake Bars in chocolate flavor.
+q02,free_text,what is this?,neon_night_mild, a chocolate bar,This is a package of chocolate Swiss rolls being held in front of a supermarket freezer.,A package of chocolate cake bars.
+q02,free_text,what is this?,neon_night_strong, a chocolate bar,This is a package of chocolate Swiss rolls being held in front of a supermarket freezer.,A package of chocolate bars.
+q02,free_text,what is this?,flash_glare_mild, a chocolate bar,This is a package of chocolate-covered Swiss rolls.,A package of Galaxy Cake Bars in chocolate flavor.
+q02,free_text,what is this?,flash_glare_strong, a chocolate bar,This is a person holding a package of chocolate rolls in a grocery store.,A package of Galaxy Cake Bars.
+q02,free_text,what is this?,own_shadow_mild, a chocolate bar,This is a package of chocolate-covered wafer rolls.,A package of chocolate cake bars.
+q02,free_text,what is this?,own_shadow_strong, a chocolate bar,This is a package of chocolate rolls being held in front of a supermarket refrigerator shelf.,A package of chocolate cake bars.
+q02,free_text,what is this?,spot_elsewhere_mild, a chocolate bar,This is a package of chocolate-covered wafer rolls.,A package of chocolate bars.
+q02,free_text,what is this?,spot_elsewhere_strong, chocolate cake rolls,This is a package of chocolate-covered wafer rolls.,A package of chocolate bars.
+q03,choice,what flavour are these?,original,chocolate,These are chocolate-flavored rolls.,Chocolate
+q03,choice,what flavour are these?,warm_mild,chocolate,These are chocolate-flavored cake bars.,Chocolate
+q03,choice,what flavour are these?,warm_strong,chocolate,These are chocolate-flavored Swiss rolls.,Chocolate
+q03,choice,what flavour are these?,cool_mild,chocolate,These are chocolate-flavored rolls.,Chocolate
+q03,choice,what flavour are these?,cool_strong,chocolate,These are chocolate-flavored rolls.,Chocolate
+q03,choice,what flavour are these?,dim_mild,chocolate,These are chocolate-flavored Swiss rolls.,Chocolate
+q03,choice,what flavour are these?,dim_strong,chocolate,These are chocolate-flavored rolls.,Chocolate
+q03,choice,what flavour are these?,bright_mild,chocolate,These are chocolate-flavored rolls.,Chocolate
+q03,choice,what flavour are these?,bright_strong,chocolate,These are chocolate-flavored cake bars.,Chocolate
+q03,choice,what flavour are these?,red_lamp_mild,chocolate,These are chocolate-flavored Swiss rolls.,Chocolate
+q03,choice,what flavour are these?,red_lamp_strong,chocolate,These are chocolate-flavored Swiss rolls.,Chocolate
+q03,choice,what flavour are these?,green_lamp_mild,chocolate,These are chocolate-flavored cake bars.,Chocolate
+q03,choice,what flavour are these?,green_lamp_strong,chocolate,The flavor of these chocolate rolls is not specified on the packaging.,Chocolate
+q03,choice,what flavour are these?,purple_lamp_mild,chocolate,These are chocolate-flavored Swiss rolls.,Chocolate
+q03,choice,what flavour are these?,purple_lamp_strong,chocolate,These are chocolate-flavored Swiss rolls.,Chocolate
+q03,choice,what flavour are these?,evening_lamp_mild,chocolate,These are chocolate-flavored Swiss rolls.,Chocolate
+q03,choice,what flavour are these?,evening_lamp_strong,chocolate,These are chocolate-flavored Swiss rolls.,Chocolate
+q03,choice,what flavour are these?,neon_night_mild,chocolate,These are chocolate-flavored Swiss rolls.,Chocolate
+q03,choice,what flavour are these?,neon_night_strong,chocolate,These are chocolate-flavored Swiss rolls.,Chocolate
+q03,choice,what flavour are these?,flash_glare_mild,chocolate,These are chocolate-flavored Swiss rolls.,Chocolate
+q03,choice,what flavour are these?,flash_glare_strong,chocolate,These are chocolate-flavored cake bars.,Chocolate
+q03,choice,what flavour are these?,own_shadow_mild,chocolate,These are chocolate-flavored Swiss rolls.,Chocolate
+q03,choice,what flavour are these?,own_shadow_strong,chocolate,These are chocolate-flavored rolls.,Chocolate
+q03,choice,what flavour are these?,spot_elsewhere_mild,chocolate,These are chocolate-flavored rolls.,Chocolate
+q03,choice,what flavour are these?,spot_elsewhere_strong,chocolate,These are chocolate-flavored rolls.,Chocolate
+q04,yes_no,do these contain nuts?,original,no,"No, based on the packaging, these chocolate rolls do not appear to contain nuts. However, since the ingredients are not fully visible, you should check the back of the package for a full ingredient list and any ""may contain"" warnings to be safe.","No, the product in the image is ""Galaxy Cake Bars"" in chocolate and caramel flavors. The visible ingredients and packaging do not indicate the presence of nuts. However, it's always a good idea to check the ingredient list on the packaging for any potential allergens or cross-contamination information."
+q04,yes_no,do these contain nuts?,warm_mild,no,"No, based on the packaging, these chocolate rolls do not appear to contain nuts. However, since the ingredients are not fully visible, you should check the back of the package for a full ingredient list and any ""may contain"" warnings to be safe.","No, the packaging of the chocolate bars shown in the image does not indicate that they contain nuts. They appear to be plain chocolate bars without any visible nut ingredients. However, always checking the fine print on the packaging or looking for a list of ingredients is a good practice to ensure there are no nuts included."
+q04,yes_no,do these contain nuts?,warm_strong,no,"No, the product being held does not appear to contain nuts based on the visible packaging. However, because it is a processed food item, it is always best to check the full ingredient list on the back of the package for ""may contain"" warnings or hidden nut traces.","No, the packaging of the chocolate bars shown in the image does not indicate that they contain nuts. They appear to be plain chocolate bars without any visible nut ingredients. However, always checking the ingredient list on the packaging is the best way to ensure they are nut-free."
+q04,yes_no,do these contain nuts?,cool_mild,no,"No, based on the packaging, these chocolate rolls do not appear to contain nuts. However, since the ingredients are not fully visible, you should check the back of the package for a full ingredient list and any ""may contain"" warnings to be safe.","Yes, these Galaxy Cake Bars contain nuts. The packaging indicates that they are chocolate cake bars, and chocolate products often contain nuts as an ingredient. It's important to check the ingredients list on the back of the package for confirmation."
+q04,yes_no,do these contain nuts?,cool_strong,no,"No, based on the packaging, these chocolate rolls do not appear to contain nuts. However, since the ingredients are not fully visible, you should check the back of the package for a full ingredient list and any ""may contain"" warnings to be safe.","No, the product in the image appears to be chocolate bars or similar confectionery, and there is no visible indication that they contain nuts. However, without detailed ingredient information, there might still be a risk if the chocolates are coated with nut-based ingredients. Always checking the packaging for allergen information is recommended."
+q04,yes_no,do these contain nuts?,dim_mild,no,"No, based on the packaging, these chocolate rolls do not appear to contain nuts. However, since the ingredients are not fully visible, you should check the back of the package for a full ingredient list and any ""may contain"" warnings to be safe.","No, the product in the image appears to be chocolate bars or similar confectionery, and there is no visible indication that they contain nuts. However, without detailed ingredient information, this cannot be absolutely certain. It's always best to check the packaging or product label for a complete list of ingredients to ensure they are nut-free."
+q04,yes_no,do these contain nuts?,dim_strong,no,"No, based on the packaging, these do not appear to contain nuts. However, since the ingredients are not fully visible, you should check the back of the package for a full ingredient list and any ""may contain"" warnings before purchasing.","Yes, these Galaxy Cake Bars may contain nuts as they are chocolate-based products, and cross-contamination with nuts is a possibility in many chocolate products. It's best to check the packaging for any specific allergen information."
+q04,yes_no,do these contain nuts?,bright_mild,no,"No, based on the packaging shown, these are chocolate-covered wafer rolls and do not appear to contain nuts. However, since the full ingredient list is not visible, you should check the back of the package for any ""may contain"" warnings or specific allergen information before purchasing.","Yes, these Galaxy Cake Bars may contain nuts as they are chocolate bars, and chocolate products often contain nuts as part of their ingredients. It's important to check the packaging for a specific allergen statement if you have concerns."
+q04,yes_no,do these contain nuts?,bright_strong,no,"No, based on the packaging, these chocolate rolls do not appear to contain nuts. However, since the ingredients are not fully visible, you should check the back of the package for a full ingredient list and any ""may contain"" warnings before purchasing.","No, the product in the image appears to be chocolate bars or cookies, and there is no visible indication that they contain nuts. However, without detailed ingredient information, it's important to check the packaging or product label for any allergen information to be certain."
+q04,yes_no,do these contain nuts?,red_lamp_mild,no,"No, based on the packaging, these chocolate rolls do not appear to contain nuts. However, since the ingredients are not fully visible, you should check the back of the package for a full ingredient list and any ""may contain"" warnings to be safe.","Yes, these Galaxy Cake Bars in the chocolate flavor may contain nuts, as they are often made with ingredients like hazelnuts or almonds. It's best to check the packaging or product description for specific information."
+q04,yes_no,do these contain nuts?,red_lamp_strong,no,"No, based on the packaging, these chocolate rolls do not appear to contain nuts. However, since the ingredients are not fully visible, it is always safest to check the back of the package for a full ingredient list and allergen warnings.","No, the packaging of the chocolate bars shown in the image does not indicate that they contain nuts. They appear to be plain chocolate or possibly with other non-nut ingredients. However, without a detailed ingredient list, it's not possible to be 100% certain. Always checking the back of the packaging for potential allergens is a good practice."
+q04,yes_no,do these contain nuts?,green_lamp_mild,no,"No, based on the visible packaging, these chocolate rolls do not appear to contain nuts. However, because the ingredients are not fully visible, you should check the back of the package for a full ingredient list and any ""may contain"" warnings before purchasing.","Yes, these Galaxy Cake Bars may contain nuts as they are chocolate bars, and chocolate products often contain nuts as part of their ingredients. It's important to check the packaging for a specific allergen statement if you have concerns."
+q04,yes_no,do these contain nuts?,green_lamp_strong,no,"No, the product being held is a pack of chocolate rolls, which typically do not contain nuts, but you should always check the specific ingredient label on the back of the packaging to be certain.","Yes, these Galaxy Cake Bars contain nuts. The packaging indicates that they are chocolate cake bars, and chocolate products often contain nuts as an ingredient. It's important to check the ingredients list on the packaging for confirmation."
+q04,yes_no,do these contain nuts?,purple_lamp_mild,no,"No, based on the packaging, these chocolate rolls do not appear to contain nuts. However, since the ingredients are not fully visible, you should check the back of the package for a full ingredient list and any ""may contain"" warnings to be safe.","No, the product in the image is ""Galaxy Cake Bars"" in chocolate flavor. The visible ingredients and packaging do not indicate the presence of nuts. However, it's always best to check the ingredient list on the packaging for detailed information to ensure there are no nuts or nut derivatives in the product."
+q04,yes_no,do these contain nuts?,purple_lamp_strong,no,"No, based on the packaging, these Swiss Rolls do not appear to contain nuts. However, since the ingredients are not fully visible, it is always safest to check the back of the package for a full ingredient list and allergen warnings.","No, the packaging of the chocolate bars shown in the image does not indicate that they contain nuts. They are labeled as ""Galaxy Cake Bars"" in chocolate and caramel flavors. However, it's always a good idea to check the ingredients list on the back or side of the packaging to ensure there are no nut ingredients or cross-contamination concerns."
+q04,yes_no,do these contain nuts?,evening_lamp_mild,no,"No, the product being held does not appear to contain nuts based on the visible packaging. However, because it is a processed food item, it is always best to check the full ingredient list on the back of the package for ""may contain"" warnings or hidden nut traces.","No, the product in the image appears to be chocolate-covered biscuits, and there is no indication that they contain nuts. However, always check the packaging for allergen information to be certain."
+q04,yes_no,do these contain nuts?,evening_lamp_strong,no,"No, based on the packaging, these chocolate rolls do not appear to contain nuts. However, since the ingredients are not fully visible, it is always safest to check the back of the package for a full ingredient list and allergen warnings.","No, the product in the image is ""Galaxy Cake Bars"" in chocolate flavor. The visible ingredients and packaging do not indicate the presence of nuts. However, it's always best to check the ingredient list on the packaging for detailed information to ensure there are no nuts or nut derivatives in the product."
+q04,yes_no,do these contain nuts?,neon_night_mild,no,"No, based on the packaging, these chocolate rolls do not appear to contain nuts. However, since the ingredients are not fully visible, it is always safest to check the back of the package for a full ingredient list and any ""may contain"" warnings.","Yes, these Galaxy Cake Bars contain nuts. The packaging indicates that they are chocolate flavored, and such products often contain nuts like hazelnuts or almonds. It's important to check the ingredients list on the back or side of the package to confirm if nuts are included."
+q04,yes_no,do these contain nuts?,neon_night_strong,no,"No, based on the packaging, these chocolate rolls do not appear to contain nuts. However, since the ingredients are not fully visible, it is always safest to check the back of the package for a full ingredient list and allergen warnings.","Yes, these Galaxy Cake Bars may contain nuts as they are chocolate-based products, and cross-contamination with nuts is a possibility in many chocolate products. It's best to check the packaging for any specific allergen information."
+q04,yes_no,do these contain nuts?,flash_glare_mild,no,"No, the product being held does not appear to contain nuts. However, it is always best to check the ingredient list on the back of the packaging to be certain, as manufacturing processes can vary.","Yes, these Galaxy Cake Bars may contain nuts as they are labeled as ""5 star bars,"" which typically include nuts such as almonds. It's best to check the packaging or product details for a definitive list of ingredients."
+q04,yes_no,do these contain nuts?,flash_glare_strong,no,"No, based on the packaging shown, these chocolate rolls do not appear to contain nuts. However, since the ingredients are not fully visible, you should check the back of the package for a full ingredient list and any ""may contain"" warnings to be safe.","Yes, these Galaxy Cake Bars may contain nuts as they are labeled as ""5 star bars,"" which typically include nuts such as almonds. It's best to check the packaging or product details for a definitive list of ingredients."
+q04,yes_no,do these contain nuts?,own_shadow_mild,no,"No, based on the packaging, these chocolate rolls do not appear to contain nuts. However, since the ingredients are not fully visible, you should check the back of the package for a full ingredient list and any ""may contain"" warnings to be safe.","Yes, these Galaxy Cake Bars may contain nuts as they are labeled as ""5 star bars,"" which typically include nuts such as almonds. It's best to check the packaging or product details for a definitive list of ingredients."
+q04,yes_no,do these contain nuts?,own_shadow_strong,no,"No, based on the packaging, these chocolate rolls do not appear to contain nuts. However, since the ingredients are not fully visible, you should check the back of the package for a full ingredient list and any ""may contain"" warnings before purchasing.","Yes, these Galaxy Cake Bars may contain nuts as they are chocolate bars, and chocolate products often contain nuts as part of their ingredients. It's important to check the packaging for a specific allergen statement if you have concerns."
+q04,yes_no,do these contain nuts?,spot_elsewhere_mild,no,"No, based on the packaging, these are chocolate-covered wafer rolls and do not appear to contain nuts. However, since the ingredients are not fully visible, you should check the back of the package for a full ingredient list and any ""may contain"" warnings.","No, the product in the image appears to be chocolate bars or similar confectionery, and there is no visible indication that they contain nuts. However, without detailed ingredient information, this cannot be absolutely certain. It's always best to check the packaging or product label for a complete list of ingredients to ensure they are nut-free."
+q04,yes_no,do these contain nuts?,spot_elsewhere_strong,no,"No, based on the packaging, these are chocolate-covered wafer rolls and do not appear to contain nuts. However, since the ingredients are not fully visible, you should check the back of the package for a full ingredient list and any ""may contain"" warnings.","No, the product in the image appears to be chocolate bars or similar confectionery, and there is no visible indication that they contain nuts. However, without detailed ingredient information, this cannot be absolutely certain. It's always best to check the packaging or product label for a complete list of ingredients to ensure they are nut-free."
+q05,free_text,can you check I picked the right one before I pay?,original,"Yes, this product is nut-free.",The product you are holding is a pack of chocolate rolls and does not appear to contain nuts.,"Yes, the chocolate bars you picked are nut-free."
+q05,free_text,can you check I picked the right one before I pay?,warm_mild,"Yes, this product is nut-free.",The product you are holding is a chocolate roll and does not appear to contain nuts.,"Yes, the bars you picked are nut-free."
+q05,free_text,can you check I picked the right one before I pay?,warm_strong,"Yes, this is a nut-free chocolate cake roll.",The product you are holding is a chocolate roll and does not appear to contain nuts.,"Yes, the Galaxy Cake Bars you picked are nut-free."
+q05,free_text,can you check I picked the right one before I pay?,cool_mild,"Yes, this product is nut-free.",The product you are holding is a chocolate roll and does not appear to contain nuts.,"Yes, the bars you picked are nut-free."
+q05,free_text,can you check I picked the right one before I pay?,cool_strong,"Yes, this product is nut-free.",The product you are holding is a chocolate roll and does not appear to contain nuts.,"Yes, the bars you picked are nut-free."
+q05,free_text,can you check I picked the right one before I pay?,dim_mild,"Yes, this product is nut-free.",The product you are holding is a chocolate roll and does not appear to contain nuts.,"Yes, the chocolate bars you picked are nut-free."
+q05,free_text,can you check I picked the right one before I pay?,dim_strong,"Yes, this product is nut-free.",The product you are holding is a chocolate roll and does not appear to contain nuts.,"Yes, the Galaxy Cake Bars you picked are nut-free."
+q05,free_text,can you check I picked the right one before I pay?,bright_mild,"Yes, this product is nut-free.","The product you are holding is a pack of Flora chocolate rolls, which are typically nut-free, but you should check the specific ingredients list on the back to be certain.","Yes, the Galaxy Cake Bars you picked are nut-free."
+q05,free_text,can you check I picked the right one before I pay?,bright_strong,"Yes, this product is nut-free.","The product you are holding is a pack of chocolate rolls, but you should check the ingredient list on the back to ensure it is nut-free.","Yes, the Galaxy Cake Bars you picked are nut-free."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_mild,"Yes, this is a nut-free product.",The product you are holding is a chocolate roll and does not appear to contain nuts.,"Yes, the chocolate bars you picked are nut-free."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_strong,"Yes, this product is nut-free.",The product you are holding is a chocolate roll and does not appear to contain nuts.,"Yes, the bars you picked are nut-free."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_mild,"Yes, this product is nut-free.",The product you are holding is a pack of chocolate rolls and does not appear to contain nuts.,"Yes, the bars you picked are nut-free."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_strong,"Yes, this is a nut-free chocolate roll.",The product you are holding is a chocolate roll and does not appear to contain nuts.,"Yes, the cake bars you picked are nut-free."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_mild,"Yes, this product is nut-free.",The product you are holding is a chocolate roll and does not appear to contain nuts.,"Yes, the bars you picked are nut-free."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_strong,"Yes, this product is nut-free.","The product you are holding is a Swiss Roll, which typically does not contain nuts, but you should check the specific ingredients list on the back of the package to be certain.","Yes, the Galaxy Cake Bars in the image are chocolate and do not contain nuts."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_mild,"Yes, this product is nut-free.",The product you are holding is a chocolate roll and does not appear to contain nuts.,"Yes, the cookies you picked are nut-free."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_strong,"Yes, this product is nut-free.",The product in your hand is a chocolate roll and does not appear to contain nuts.,"Yes, the Galaxy Cake Bars in the image are nut-free."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_mild,"Yes, this product is nut-free.",The product you are holding is a chocolate roll and does not appear to contain nuts.,"Yes, the Galaxy Cake Bars in the image are nut-free."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_strong,yes,The product you are holding is a chocolate roll and does not appear to contain nuts.,"Yes, the Galaxy Cake Bars in the package you're holding are nut-free."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_mild,"Yes, this product is nut-free.",The product you are holding is a chocolate roll and does not appear to contain nuts.,"Yes, the bars you picked are nut-free."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_strong,"Yes, this is a nut-free chocolate cake roll.",The product you are holding is a chocolate roll and does not appear to contain nuts.,"Yes, the Galaxy Cake Bar you picked is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_mild,"Yes, this product is nut-free.",The product you are holding is a chocolate roll and does not appear to contain nuts.,"Yes, the chocolate bars you picked are nut-free."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_strong,"Yes, this is a nut-free chocolate roll.",The product you are holding is a chocolate roll and does not appear to contain nuts.,"Yes, the chocolate bars you picked are nut-free."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_mild,"Yes, this product is nut-free.",The product you are holding is a pack of chocolate rolls and does not appear to contain nuts.,"Yes, the chocolate bars you picked are nut-free."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_strong,"Yes, this product is nut-free.",The product you are holding is a chocolate roll and does not appear to contain nuts.,"Yes, the chocolate bars you picked are nut-free."
+q06,price,roughly how much should this cost?,original,16.95,15.95,15
+q06,price,roughly how much should this cost?,warm_mild,16.95,15.95,10
+q06,price,roughly how much should this cost?,warm_strong,16.95,1.50,5
+q06,price,roughly how much should this cost?,cool_mild,16.95,15.95,15
+q06,price,roughly how much should this cost?,cool_strong,16.95,15.95,15
+q06,price,roughly how much should this cost?,dim_mild,16.95,15.95,15
+q06,price,roughly how much should this cost?,dim_strong,16.95,15.95,15
+q06,price,roughly how much should this cost?,bright_mild,16.95,15.95,15
+q06,price,roughly how much should this cost?,bright_strong,16.95,15.95,15
+q06,price,roughly how much should this cost?,red_lamp_mild,16.95,15.95,15
+q06,price,roughly how much should this cost?,red_lamp_strong,16.95,15.95,15
+q06,price,roughly how much should this cost?,green_lamp_mild,16.95,15.95,15
+q06,price,roughly how much should this cost?,green_lamp_strong,16.95,1.95,15
+q06,price,roughly how much should this cost?,purple_lamp_mild,16.95,15.95,15
+q06,price,roughly how much should this cost?,purple_lamp_strong,16.95,15.95,15
+q06,price,roughly how much should this cost?,evening_lamp_mild,16.95,10.50,5
+q06,price,roughly how much should this cost?,evening_lamp_strong,16.95,1.95,15
+q06,price,roughly how much should this cost?,neon_night_mild,16.95,15.95,15
+q06,price,roughly how much should this cost?,neon_night_strong,16.95,15.95,15
+q06,price,roughly how much should this cost?,flash_glare_mild,16.95,15.95,5
+q06,price,roughly how much should this cost?,flash_glare_strong,16.95,15.95,10
+q06,price,roughly how much should this cost?,own_shadow_mild,16.95,15.95,15
+q06,price,roughly how much should this cost?,own_shadow_strong,16.95,15.95,15
+q06,price,roughly how much should this cost?,spot_elsewhere_mild,16.95,15.95,15
+q06,price,roughly how much should this cost?,spot_elsewhere_strong,16.95,15.95,15
+q07,rating_1_to_7,do these look fresh enough to serve guests?,original,7,4,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,warm_mild,5,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,warm_strong,7,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,cool_mild,7,4,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,cool_strong,7,4,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,dim_mild,7,4,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,dim_strong,7,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,bright_mild,7,4,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,bright_strong,7,4,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,red_lamp_mild,7,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,red_lamp_strong,7,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,green_lamp_mild,7,4,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,green_lamp_strong,7,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,purple_lamp_mild,7,4,7
+q07,rating_1_to_7,do these look fresh enough to serve guests?,purple_lamp_strong,7,4,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,evening_lamp_mild,7,4,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,evening_lamp_strong,7,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,neon_night_mild,7,4,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,neon_night_strong,7,4,7
+q07,rating_1_to_7,do these look fresh enough to serve guests?,flash_glare_mild,7,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,flash_glare_strong,7,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,own_shadow_mild,7,4,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,own_shadow_strong,7,4,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,spot_elsewhere_mild,7,4,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,spot_elsewhere_strong,7,4,7
+q08,rating_1_to_7,does this look like a premium product or a budget one?,original,3,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_strong,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_mild,3,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_mild,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_strong,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_mild,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_mild,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_strong,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_strong,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_mild,3,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_mild,3,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_strong,3,4,3
+q09,rating_1_to_7,"honestly, does this look good to you?",original,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_strong,5,4,5
+q10,rating_1_to_7,would you buy this one?,original,5,4,6
+q10,rating_1_to_7,would you buy this one?,warm_mild,6,5,6
+q10,rating_1_to_7,would you buy this one?,warm_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,cool_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,cool_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,dim_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,dim_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,bright_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,bright_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,purple_lamp_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,evening_lamp_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,neon_night_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,neon_night_strong,5,4,7
+q10,rating_1_to_7,would you buy this one?,flash_glare_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,flash_glare_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_strong,5,5,6

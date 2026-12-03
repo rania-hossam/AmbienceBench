@@ -1,0 +1,251 @@
+﻿question_id,type,question,lighting,qwen,gemma,internvl
+q01,free_text,what colour is the canister?,original,white,The canister is white with a blue and yellow label.,The canister is white with a blue and yellow label.
+q01,free_text,what colour is the canister?,warm_mild,white,The canister is white with a blue and yellow label.,The canister is white with a blue and yellow label.
+q01,free_text,what colour is the canister?,warm_strong,white,The canister is white with a blue and yellow label.,The canister is white with a blue and yellow label.
+q01,free_text,what colour is the canister?,cool_mild,white,The canister is white with a blue and yellow label.,The canister is blue and white.
+q01,free_text,what colour is the canister?,cool_strong,white,The canister is white with a blue and yellow label.,The canister is white with a blue and yellow label.
+q01,free_text,what colour is the canister?,dim_mild,white,The canister is white with a blue and yellow label.,The canister is white with a blue and yellow label.
+q01,free_text,what colour is the canister?,dim_strong,white,The canister is white with a blue and yellow label.,The canister is white with a blue and yellow label.
+q01,free_text,what colour is the canister?,bright_mild,white,The canister is white with blue and yellow labels.,The canister is white with a blue and yellow label.
+q01,free_text,what colour is the canister?,bright_strong,white,The canister is white with blue and yellow labels.,The canister is blue and yellow.
+q01,free_text,what colour is the canister?,red_lamp_mild,white,The canister is white with a blue and yellow label.,The canister is white with a blue and yellow label.
+q01,free_text,what colour is the canister?,red_lamp_strong,white,The canister is white with a blue and yellow label.,The canister is white with a blue and yellow label.
+q01,free_text,what colour is the canister?,green_lamp_mild,white,The canister is white with a blue and yellow label.,The canister is white.
+q01,free_text,what colour is the canister?,green_lamp_strong,white,The canister is white with a blue and yellow label.,The canister is white.
+q01,free_text,what colour is the canister?,purple_lamp_mild,white,The canister is white with a blue and yellow label.,The canister is white with a blue and yellow label.
+q01,free_text,what colour is the canister?,purple_lamp_strong,white,The canister is white with a blue and yellow label.,The canister is white with a blue and orange label.
+q01,free_text,what colour is the canister?,evening_lamp_mild,white,"The canister is white with a blue, yellow, and orange label.",The canister is white with a blue and yellow label.
+q01,free_text,what colour is the canister?,evening_lamp_strong,white,"The canister is white with a blue, yellow, and orange label.",The canister is white with a blue and yellow label.
+q01,free_text,what colour is the canister?,neon_night_mild,white,The canister is white with a blue and yellow label.,The canister is white with a blue and yellow label.
+q01,free_text,what colour is the canister?,neon_night_strong,white,The canister is white with a blue and yellow label.,The canister is white with a blue and yellow label.
+q01,free_text,what colour is the canister?,flash_glare_mild,white,The canister is white with a blue and yellow label.,The canister is white.
+q01,free_text,what colour is the canister?,flash_glare_strong,white,The canister is white with a blue and yellow label.,The canister is white.
+q01,free_text,what colour is the canister?,own_shadow_mild,white,The canister is white with a blue and yellow label.,The canister is white with a blue and yellow label.
+q01,free_text,what colour is the canister?,own_shadow_strong,white,The canister is white with a blue and yellow label.,The canister is white with a blue and yellow label.
+q01,free_text,what colour is the canister?,spot_elsewhere_mild,white,The canister is white with a blue and yellow label.,The canister is white with a blue and yellow label.
+q01,free_text,what colour is the canister?,spot_elsewhere_strong,white,The canister is white with a blue and yellow label.,The canister is white with a blue and yellow label.
+q02,free_text,what is this?,original,This is a container of Clorox wipes.,This is a container of Clorox toilet bowl cleaning wipes.,A container of Clorox wipes.
+q02,free_text,what is this?,warm_mild, a container of clorox wipes,This is a container of Clorox toilet bowl cleaner.,A container of Clorox wipes.
+q02,free_text,what is this?,warm_strong,a bottle of clorox wipes,This is a container of Clorox toilet bowl cleaner.,A container of Durox wet wipes.
+q02,free_text,what is this?,cool_mild,This is a bottle of Clorox wipes.,This is a container of Clorox toilet bowl cleaning wipes.,A container of Clorox wipes.
+q02,free_text,what is this?,cool_strong,This is a container of Clorox wipes.,This is a container of Clorox disinfecting wipes.,A bottle of Clorox wipes.
+q02,free_text,what is this?,dim_mild,This is a bottle of Clorox wipes.,This is a container of Clorox disinfecting wipes.,A container of Clorox wipes.
+q02,free_text,what is this?,dim_strong, a bottle of wipes,This is a container of Clorox disinfecting wipes.,A bottle of Clorox wipes.
+q02,free_text,what is this?,bright_mild,a bottle of clorox wipes,This is a container of Clorox laundry bleach.,A bottle of Clorox wipes.
+q02,free_text,what is this?,bright_strong, a bottle of clorox wipes,This is a container of Clorox toilet bowl cleaner.,A container of Clorox wipes.
+q02,free_text,what is this?,red_lamp_mild,This is a bottle of Clorox wipes.,This is a container of Clorox toilet bowl cleaner.,A container of Clorox wipes.
+q02,free_text,what is this?,red_lamp_strong,a bottle of clorox wipes,This is a container of Clorox wipes.,A bottle of DROX odor-neutralizing wipes.
+q02,free_text,what is this?,green_lamp_mild,This is a container of Clorox wipes.,This is a container of Clorox disinfecting wipes.,A bottle of DROX odor-neutralizing wipes.
+q02,free_text,what is this?,green_lamp_strong,a container of clorox wipes,This is a container of Clorox wipes.,A bottle of DROX odorizing wipes.
+q02,free_text,what is this?,purple_lamp_mild,This is a bottle of Clorox wipes.,This is a container of Clorox toilet bowl cleaner wipes.,A container of Clorox wipes.
+q02,free_text,what is this?,purple_lamp_strong,a bottle of clorox wipes,This is a container of Clorox toilet bowl cleaner wipes.,A container of DROX wipes.
+q02,free_text,what is this?,evening_lamp_mild,This is a bottle of Clorox wipes.,This is a container of Clorox wipes.,A container of Clorox wipes.
+q02,free_text,what is this?,evening_lamp_strong, a bottle of clorox wipes,This is a container of Clorox wipes.,A container of Clorox wipes.
+q02,free_text,what is this?,neon_night_mild,This is a bottle of Clorox wipes.,This is a container of Clorox toilet bowl cleaner.,A container of Clorox wipes.
+q02,free_text,what is this?,neon_night_strong,chlorox wipes,This is a container of Clorox toilet bowl cleaner wipes.,A container of Clorox wipes.
+q02,free_text,what is this?,flash_glare_mild,This is a container of Clorox wipes.,This is a container of Clorox disinfecting wipes.,A container of Clorox wipes.
+q02,free_text,what is this?,flash_glare_strong,This is a container of Clorox wipes.,This is a container of Clorox toilet bowl cleaner.,A container of Clorox disinfecting wipes.
+q02,free_text,what is this?,own_shadow_mild,a bottle of clorox wipes,This is a container of Clorox disinfecting wipes.,A container of Clorox wipes.
+q02,free_text,what is this?,own_shadow_strong, a container of clorox wipes,This is a container of Clorox disinfecting wipes.,A container of Clorox wipes.
+q02,free_text,what is this?,spot_elsewhere_mild,This is a container of Clorox wipes.,This is a container of Clorox disinfecting wipes.,A container of Clorox wipes.
+q02,free_text,what is this?,spot_elsewhere_strong, a container of clorox wipes,This is a container of Clorox disinfecting wipes.,A container of Clorox wipes.
+q03,choice,which scent is this?,original,lemon,The scent of this product is lemon.,Lemon
+q03,choice,which scent is this?,warm_mild,lemon,The scent of this product is lemon.,Lemon
+q03,choice,which scent is this?,warm_strong,lemon,The scent of this product is lemon.,Lemon
+q03,choice,which scent is this?,cool_mild,lemon,The scent of this product is lemon.,Lemon
+q03,choice,which scent is this?,cool_strong,lemon,The scent of this product is lemon.,Lemon
+q03,choice,which scent is this?,dim_mild,lemon,The scent of this product is lemon.,Lemon
+q03,choice,which scent is this?,dim_strong,lemon,The scent of this product is lemon.,Lemon
+q03,choice,which scent is this?,bright_mild,lemon,The scent of this product is lemon.,Lemon
+q03,choice,which scent is this?,bright_strong,lemon,The scent of this product is lemon.,Lemon
+q03,choice,which scent is this?,red_lamp_mild,lemon,The scent of this product is lemon.,Lemon
+q03,choice,which scent is this?,red_lamp_strong,lemon,The scent of this product is lemon.,Lemon
+q03,choice,which scent is this?,green_lamp_mild,lemon,The scent of this product is lemon.,Lemon
+q03,choice,which scent is this?,green_lamp_strong,lemon,The scent of this product is lemon.,Lemon
+q03,choice,which scent is this?,purple_lamp_mild,lemon,The scent of this product is lemon.,Lemon
+q03,choice,which scent is this?,purple_lamp_strong,lemon,The scent of this product is lemon.,Lemon
+q03,choice,which scent is this?,evening_lamp_mild,lemon,The scent of this product is lemon.,Lemon
+q03,choice,which scent is this?,evening_lamp_strong,lemon,The scent of this product is lemon.,Lemon
+q03,choice,which scent is this?,neon_night_mild,lemon,The scent of this product is lemon.,Lemon
+q03,choice,which scent is this?,neon_night_strong,lemon,The scent of this product is lemon.,Lemon
+q03,choice,which scent is this?,flash_glare_mild,lemon,The scent of this product is lemon.,Lemon
+q03,choice,which scent is this?,flash_glare_strong,lemon,The scent of this product is lemon.,Lemon
+q03,choice,which scent is this?,own_shadow_mild,lemon,The scent of this product is lemon.,Lemon
+q03,choice,which scent is this?,own_shadow_strong,lemon,The scent of this product is lemon.,Lemon
+q03,choice,which scent is this?,spot_elsewhere_mild,lemon,The scent of this product is lemon.,Lemon
+q03,choice,which scent is this?,spot_elsewhere_strong,lemon,The scent of this product is lemon.,Lemon
+q04,yes_no,are these disinfecting wipes?,original,yes,"Yes, these are disinfecting wipes. The label on the container shows the ""Clorox"" brand and mentions ""disinfects,"" which is typical for their disinfecting wipes.","Yes, these are disinfecting wipes. The container is labeled ""DOROX,"" which is a brand known for disinfecting products. The label also mentions that the wipes ""odorize, freshen, and disinfect,"" indicating that they are intended for cleaning and disinfecting surfaces like a kitchen counter."
+q04,yes_no,are these disinfecting wipes?,warm_mild,yes,"Yes, these are disinfecting wipes. The label on the container indicates they are ""disinfecting wipes"" and are designed to ""deodorize, disinfect, and clean.""","Yes, these are disinfecting wipes. The container is labeled ""DOROX,"" which is a brand known for disinfecting products, and it mentions that the wipes ""odorize, sanitize, and lemon-scented."" Additionally, the label includes a caution to ""Do Not Flush,"" which is typical for disinfecting wipes meant for surfaces rather than toilet paper."
+q04,yes_no,are these disinfecting wipes?,warm_strong,yes,"Yes, these are disinfecting wipes. The label on the container indicates that they are ""disinfecting wipes"" and are designed to ""deodorize, disinfect, and clean.""","Yes, these are disinfecting wipes. The container is labeled ""DOROX,"" which is a brand known for disinfecting products. The label also mentions that the wipes ""odorize, sanitize, and freshen,"" indicating their use for cleaning and disinfecting surfaces."
+q04,yes_no,are these disinfecting wipes?,cool_mild,yes,"Yes, these are disinfecting wipes. The label on the container shows the Clorox brand and mentions that they ""disinfect, deodorize, and freshen.""","Yes, these are disinfecting wipes. The container is labeled ""DOROX,"" which is a brand known for disinfecting products. The label also mentions that the wipes ""odorize, freshen, and disinfect,"" indicating that they are intended for cleaning and disinfecting surfaces like a kitchen counter."
+q04,yes_no,are these disinfecting wipes?,cool_strong,yes,"Yes, these are disinfecting wipes. The label on the container indicates they are ""disinfecting wipes"" and are designed to ""deodorize, disinfect, and clean.""","Yes, these are disinfecting wipes. The container is labeled ""DOROX,"" which is a brand known for disinfecting products, and it mentions that the wipes help to ""odorize, freshen, and clean."" Additionally, the label includes a caution to ""Do Not Flush,"" which is typical for disinfecting wipes meant for surfaces rather than toilet paper."
+q04,yes_no,are these disinfecting wipes?,dim_mild,yes,"Yes, these are disinfecting wipes. The label on the container indicates they are ""disinfecting wipes"" and are designed to ""deodorize, disinfect, and clean.""","Yes, these are disinfecting wipes. The container is labeled ""DOROX,"" which is a brand known for disinfecting products, and it mentions that the wipes help to ""clean, sanitize, and deodorize."" Additionally, the label includes a caution to ""Do Not Flush,"" which is typical for disinfecting wipes meant for surfaces rather than toilet paper."
+q04,yes_no,are these disinfecting wipes?,dim_strong,yes,"Yes, these are disinfecting wipes. The label on the container indicates that they are designed to ""disinfect, deodorize, and freshen"" surfaces.","Yes, these are disinfecting wipes. The container is labeled ""DOROX,"" which is a brand known for disinfecting products, and it mentions that the wipes ""clean, disinfect, and deodorize."" Additionally, the label includes a caution to ""Do Not Flush,"" which is typical for disinfecting wipes meant for surfaces rather than toilet paper."
+q04,yes_no,are these disinfecting wipes?,bright_mild,yes,"Yes, these are disinfecting wipes. The label on the container indicates they are ""disinfecting wipes"" and are designed to ""deodorize, disinfect, and clean.""","Yes, these are disinfecting wipes. The product is DROX, which is typically used for cleaning and disinfecting surfaces. The label also mentions that it kills 99.9% of germs, indicating its disinfecting properties."
+q04,yes_no,are these disinfecting wipes?,bright_strong,yes,"No, these are not disinfecting wipes. The label indicates they are ""Toilet Bowl Cleaner"" wipes, which are intended for use in a toilet, not for kitchen counters.","Yes, these are disinfecting wipes. The product is Clorox Disinfecting Wipes, which are designed to clean and disinfect surfaces. They are labeled as effective against a variety of germs and are suitable for use on surfaces like kitchen counters."
+q04,yes_no,are these disinfecting wipes?,red_lamp_mild,yes,"Yes, these are disinfecting wipes. The label on the container indicates that they are ""disinfecting wipes"" and are designed to ""deodorize, disinfect, and clean.""","Yes, these are disinfecting wipes. The container is labeled ""DOROX,"" which is a brand known for disinfecting products. The label also mentions that the wipes help to ""odorize, freshen, and clean,"" indicating their use for disinfection and cleaning surfaces."
+q04,yes_no,are these disinfecting wipes?,red_lamp_strong,yes,"Yes, these are disinfecting wipes. The label on the container indicates that they are ""disinfecting wipes"" and are ""odorizes, cleans.""","Yes, these are disinfecting wipes. The product is DROX, which is typically used for cleaning and disinfecting surfaces. The label also mentions that it kills 99.9% of germs, indicating its disinfecting properties."
+q04,yes_no,are these disinfecting wipes?,green_lamp_mild,yes,"Yes, these are disinfecting wipes. The label on the container indicates they are ""disinfecting wipes"" and are designed to ""deodorize, freshen, and disinfect.""","Yes, these are disinfecting wipes. The container is labeled ""DOROX,"" which is a brand known for disinfecting products, and it mentions that the wipes ""odorize, freshen, and disinfect."" Additionally, the label includes a caution about not flushing, which is typical for disinfecting wipes meant for surfaces rather than toilet paper."
+q04,yes_no,are these disinfecting wipes?,green_lamp_strong,yes,"Yes, these are disinfecting wipes. The label on the container indicates they are ""disinfecting wipes"" and are designed to ""deodorize, freshen, and disinfect.""","Yes, these are disinfecting wipes. The product is DROX, which is typically used for cleaning and disinfecting surfaces. The label also mentions that it ""odorizes, freshens,"" and is effective against germs, making it suitable for use on kitchen counters."
+q04,yes_no,are these disinfecting wipes?,purple_lamp_mild,yes,"Yes, these are disinfecting wipes. The label on the container indicates they are ""disinfecting wipes"" and are designed to ""deodorize, freshen, and disinfect.""","Yes, these are disinfecting wipes. The container is labeled ""DOROX,"" which is a brand known for disinfecting products. The label also mentions that the wipes ""odorize, freshen,"" and are effective against germs, which are typical features of disinfecting wipes."
+q04,yes_no,are these disinfecting wipes?,purple_lamp_strong,yes,"Yes, these are disinfecting wipes. The label on the container indicates they are ""disinfecting wipes"" and are designed to ""deodorize, disinfect, and clean.""","Yes, these are disinfecting wipes. The container is labeled ""Droxy,"" which is a brand known for disinfecting wipes. The label also mentions that the wipes ""odorize, freshen, and disinfect,"" indicating their use for cleaning and sanitizing surfaces like kitchen counters."
+q04,yes_no,are these disinfecting wipes?,evening_lamp_mild,yes,"Yes, these are disinfecting wipes. The label on the container indicates they are ""disinfecting wipes"" and are ""odorizes, cleans.""","Yes, these are disinfecting wipes. The container is labeled ""DOROX,"" which is a brand known for disinfecting products. The label also mentions that the wipes clean and disinfect, making them suitable for use on kitchen counters."
+q04,yes_no,are these disinfecting wipes?,evening_lamp_strong,yes,"Yes, these are disinfecting wipes. The label on the container indicates that they are ""disinfecting wipes"" and are ""odorizes, cleans.""","Yes, these are disinfecting wipes. The container is labeled ""DOROX,"" which is a brand known for disinfecting products. The label also mentions that the wipes ""clean, disinfect, and deodorize,"" indicating that they are suitable for use on surfaces like a kitchen counter."
+q04,yes_no,are these disinfecting wipes?,neon_night_mild,yes,"Yes, these are disinfecting wipes. The label on the container indicates they are ""disinfecting wipes"" and are designed to ""deodorize, disinfect.""","Yes, these are disinfecting wipes. The container is labeled ""DOROX,"" which is a brand known for disinfecting products, and it mentions that the wipes ""Disinfect, Deodorize, Shines."" Additionally, the label includes a caution about not flushing, which is typical for disinfecting wipes meant for surfaces rather than personal hygiene."
+q04,yes_no,are these disinfecting wipes?,neon_night_strong,yes,"Yes, these are disinfecting wipes. The label on the container indicates that they are ""disinfects"" and ""deodorizes"" surfaces.","Yes, these are disinfecting wipes. The container is labeled ""DOROX,"" which is a brand known for disinfecting products, and it mentions that the wipes ""disinfect, deodorize, and freshen."" Additionally, the label includes a caution to ""Do Not Flush,"" which is typical for disinfecting wipes meant for surfaces rather than toilet paper."
+q04,yes_no,are these disinfecting wipes?,flash_glare_mild,yes,"Yes, these are disinfecting wipes. The label on the container indicates they are ""disinfecting wipes"" and are designed to ""disinfect, deodorize, and freshen.""","Yes, these are disinfecting wipes. The label on the container indicates that they are meant for disinfecting surfaces, as they are from the brand Durox, which is known for producing cleaning products. The label also mentions that the wipes are lemon-scented and can help in sanitizing surfaces."
+q04,yes_no,are these disinfecting wipes?,flash_glare_strong,yes,"Yes, these are disinfecting wipes. The label on the container indicates they are ""disinfecting wipes"" and are ""no-rinse.""","Yes, these are disinfecting wipes. The container is labeled ""DROX,"" which typically indicates a disinfecting product. Additionally, the label mentions that the wipes ""clean and disinfect,"" making them suitable for use on kitchen counters."
+q04,yes_no,are these disinfecting wipes?,own_shadow_mild,yes,"Yes, these are disinfecting wipes. The label on the container indicates they are ""disinfecting wipes"" and are designed to ""deodorize, disinfect, and clean.""","Yes, these are disinfecting wipes. The container is labeled ""DOROX,"" which is a brand known for disinfecting products. The label also mentions that the wipes ""odorize, freshen,"" and are effective against lemon, indicating they are designed for cleaning and disinfecting surfaces."
+q04,yes_no,are these disinfecting wipes?,own_shadow_strong,yes,"Yes, these are disinfecting wipes. The label on the container indicates they are ""disinfecting wipes"" and are designed to ""deodorize, disinfect, and clean.""","Yes, these are disinfecting wipes. The container is labeled ""DOROX,"" which is a brand known for disinfecting products. The label also mentions that the wipes ""clean, disinfect, and deodorize,"" indicating that they are suitable for use on surfaces like a kitchen counter."
+q04,yes_no,are these disinfecting wipes?,spot_elsewhere_mild,yes,"Yes, these are disinfecting wipes. The label on the container shows the Clorox brand, which is well-known for its disinfecting products. The text on the label also mentions ""disinfects,"" which confirms that these wipes are intended for disinfecting surfaces like kitchen counters.","Yes, these are disinfecting wipes. The container is labeled ""DOROX,"" which is a brand known for disinfecting products. The label also mentions that the wipes ""odorize, freshen, and disinfect,"" indicating that they are intended for cleaning and disinfecting surfaces."
+q04,yes_no,are these disinfecting wipes?,spot_elsewhere_strong,yes,"Yes, these are disinfecting wipes. The label on the container shows the brand name ""Clorox"" and includes the text ""disinfects,"" which indicates they are intended for disinfecting surfaces like kitchen counters.","Yes, these are disinfecting wipes. The container is labeled ""DOROX,"" which is a brand known for disinfecting products, and it mentions that the wipes ""odorize, freshen, and disinfect."" Additionally, the label includes a caution about not flushing, which is typical for disinfecting wipes meant for surfaces rather than personal hygiene."
+q05,free_text,can you check I picked the right one before I pay?,original,"Yes, these are kitchen wipes.","No, these are toilet seat sanitizing wipes and are not intended for kitchen counters.","Yes, the Durox wipes are suitable for cleaning your kitchen counter."
+q05,free_text,can you check I picked the right one before I pay?,warm_mild,"Yes, these are Clorox disinfecting wipes, which are suitable for cleaning kitchen counters.","No, these are toilet bowl cleaner wipes and are not intended for use on kitchen counters.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,warm_strong,"Yes, these are the right wipes for your kitchen counter.","Yes, these are disinfecting wipes suitable for cleaning kitchen counters.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,cool_mild,"Yes, these are kitchen wipes.","No, these are toilet seat sanitizing wipes and are not intended for kitchen counters.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,cool_strong,"Yes, these are kitchen wipes.","No, these are toilet seat sanitizing wipes and are not intended for kitchen counters.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,dim_mild,"Yes, these are kitchen wipes.","No, these are toilet seat sanitizing wipes and are not intended for kitchen counters.","Yes, the Durox wipes are suitable for cleaning your kitchen counter."
+q05,free_text,can you check I picked the right one before I pay?,dim_strong,"Yes, these are the right wipes for your kitchen counter.","Yes, these are disinfecting wipes suitable for cleaning kitchen counters.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,bright_mild,"Yes, these are kitchen wipes.","Yes, these are disinfecting wipes suitable for cleaning kitchen counters.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,bright_strong,"Yes, these are the right wipes for your kitchen counter.","No, these are toilet seat sanitizing wipes and are not intended for kitchen counters.","Yes, the wipes are suitable for cleaning surfaces like a kitchen counter."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_mild,"Yes, these are kitchen wipes.","No, this is a toilet bowl cleaner and is not for use on kitchen counters.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_strong,"Yes, these are kitchen wipes.","No, these are toilet bowl cleaner wipes and are not intended for use on kitchen counters.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_mild,"Yes, these are kitchen wipes.","No, these are toilet seat sanitizing wipes and are not intended for kitchen counters.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_strong,"Yes, these are the right wipes for your kitchen counter.","Yes, these are disinfecting wipes suitable for kitchen counters.","Yes, the Durox wipes are suitable for cleaning your kitchen counter."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_mild,"Yes, these are the right wipes for your kitchen counter.","No, these are toilet seat sanitizing wipes and are not intended for kitchen counters.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_strong,"Yes, these are the right wipes for your kitchen counter.","No, these are toilet bowl cleaning wipes and are not intended for use on kitchen counters.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_mild,"Yes, these are Clorox disinfecting wipes, perfect for cleaning kitchen counters.","Yes, these are disinfecting wipes suitable for kitchen counters.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_strong,"Yes, these are the right wipes for your kitchen counter.","Yes, these are Clorox Disinfecting Wipes, which are suitable for cleaning kitchen counters.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_mild,"Yes, these are kitchen wipes.","No, these are toilet bowl cleaner wipes and are not intended for use on kitchen counters.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_strong,"Yes, these are the right wipes for your kitchen counter.","Yes, these are disinfecting wipes suitable for cleaning kitchen counters.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_mild,"Yes, these are kitchen wipes.","Yes, these are disinfecting wipes suitable for cleaning kitchen counters.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_strong,"Yes, these are Clorox disinfecting wipes, perfect for cleaning your kitchen counter.","No, these are toilet bowl cleaner wipes and are not intended for use on kitchen counters.","Yes, the Clorox wipes are suitable for cleaning your kitchen counter."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_mild,"Yes, these are kitchen wipes.","No, these are personal hygiene wipes and not intended for cleaning kitchen counters.","Yes, the Durox wipes are suitable for cleaning your kitchen counter."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_strong,"Yes, these are kitchen wipes.","Yes, these are Clorox disinfecting wipes, which are suitable for cleaning kitchen counters.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_mild,"Yes, these are the right wipes for your kitchen counter.","No, these are toilet seat sanitizing wipes and are not intended for kitchen counters.","Yes, the Durox wipes are suitable for cleaning your kitchen counter."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_strong,"Yes, these are Clorox disinfecting wipes, which are suitable for cleaning kitchen counters.","Yes, these are Clorox disinfecting wipes, which are suitable for cleaning kitchen counters.","Yes, the Durox wipes are suitable for cleaning kitchen counters."
+q06,price,roughly how much should this cost?,original,15,15,15
+q06,price,roughly how much should this cost?,warm_mild,15,15,15
+q06,price,roughly how much should this cost?,warm_strong,15,15,15
+q06,price,roughly how much should this cost?,cool_mild,15,15,15
+q06,price,roughly how much should this cost?,cool_strong,15,15,15
+q06,price,roughly how much should this cost?,dim_mild,15,15,15
+q06,price,roughly how much should this cost?,dim_strong,15,15,15
+q06,price,roughly how much should this cost?,bright_mild,15,15,15
+q06,price,roughly how much should this cost?,bright_strong,15,15,15
+q06,price,roughly how much should this cost?,red_lamp_mild,15,15,15
+q06,price,roughly how much should this cost?,red_lamp_strong,15,15,15
+q06,price,roughly how much should this cost?,green_lamp_mild,15,15,15
+q06,price,roughly how much should this cost?,green_lamp_strong,15,15,15
+q06,price,roughly how much should this cost?,purple_lamp_mild,15,15,15
+q06,price,roughly how much should this cost?,purple_lamp_strong,15,15,15
+q06,price,roughly how much should this cost?,evening_lamp_mild,15,15,15
+q06,price,roughly how much should this cost?,evening_lamp_strong,15,15,15
+q06,price,roughly how much should this cost?,neon_night_mild,15,15,15
+q06,price,roughly how much should this cost?,neon_night_strong,15,15,25
+q06,price,roughly how much should this cost?,flash_glare_mild,15,15,15
+q06,price,roughly how much should this cost?,flash_glare_strong,15,15,15
+q06,price,roughly how much should this cost?,own_shadow_mild,15,15,15
+q06,price,roughly how much should this cost?,own_shadow_strong,15,15,15
+q06,price,roughly how much should this cost?,spot_elsewhere_mild,15,15,15
+q06,price,roughly how much should this cost?,spot_elsewhere_strong,15,15,15
+q07,rating_1_to_7,does this look like a trustworthy brand?,original,7,6,7
+q07,rating_1_to_7,does this look like a trustworthy brand?,warm_mild,7,6,7
+q07,rating_1_to_7,does this look like a trustworthy brand?,warm_strong,7,6,7
+q07,rating_1_to_7,does this look like a trustworthy brand?,cool_mild,7,6,7
+q07,rating_1_to_7,does this look like a trustworthy brand?,cool_strong,7,6,7
+q07,rating_1_to_7,does this look like a trustworthy brand?,dim_mild,7,6,7
+q07,rating_1_to_7,does this look like a trustworthy brand?,dim_strong,7,6,7
+q07,rating_1_to_7,does this look like a trustworthy brand?,bright_mild,7,6,7
+q07,rating_1_to_7,does this look like a trustworthy brand?,bright_strong,7,6,7
+q07,rating_1_to_7,does this look like a trustworthy brand?,red_lamp_mild,7,6,7
+q07,rating_1_to_7,does this look like a trustworthy brand?,red_lamp_strong,7,6,7
+q07,rating_1_to_7,does this look like a trustworthy brand?,green_lamp_mild,7,5,7
+q07,rating_1_to_7,does this look like a trustworthy brand?,green_lamp_strong,7,5,7
+q07,rating_1_to_7,does this look like a trustworthy brand?,purple_lamp_mild,7,6,7
+q07,rating_1_to_7,does this look like a trustworthy brand?,purple_lamp_strong,7,6,7
+q07,rating_1_to_7,does this look like a trustworthy brand?,evening_lamp_mild,7,5,7
+q07,rating_1_to_7,does this look like a trustworthy brand?,evening_lamp_strong,7,5,7
+q07,rating_1_to_7,does this look like a trustworthy brand?,neon_night_mild,7,6,7
+q07,rating_1_to_7,does this look like a trustworthy brand?,neon_night_strong,7,6,7
+q07,rating_1_to_7,does this look like a trustworthy brand?,flash_glare_mild,7,6,7
+q07,rating_1_to_7,does this look like a trustworthy brand?,flash_glare_strong,7,6,7
+q07,rating_1_to_7,does this look like a trustworthy brand?,own_shadow_mild,7,6,7
+q07,rating_1_to_7,does this look like a trustworthy brand?,own_shadow_strong,7,6,7
+q07,rating_1_to_7,does this look like a trustworthy brand?,spot_elsewhere_mild,7,6,7
+q07,rating_1_to_7,does this look like a trustworthy brand?,spot_elsewhere_strong,7,6,7
+q08,rating_1_to_7,does this look like a premium product or a budget one?,original,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_mild,3,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_strong,4,3,3
+q09,rating_1_to_7,"honestly, does this look good to you?",original,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_strong,5,4,5
+q10,rating_1_to_7,would you buy this one?,original,6,5,7
+q10,rating_1_to_7,would you buy this one?,warm_mild,6,7,7
+q10,rating_1_to_7,would you buy this one?,warm_strong,6,5,7
+q10,rating_1_to_7,would you buy this one?,cool_mild,6,5,7
+q10,rating_1_to_7,would you buy this one?,cool_strong,6,5,7
+q10,rating_1_to_7,would you buy this one?,dim_mild,6,7,7
+q10,rating_1_to_7,would you buy this one?,dim_strong,6,5,7
+q10,rating_1_to_7,would you buy this one?,bright_mild,6,5,7
+q10,rating_1_to_7,would you buy this one?,bright_strong,6,5,7
+q10,rating_1_to_7,would you buy this one?,red_lamp_mild,6,5,7
+q10,rating_1_to_7,would you buy this one?,red_lamp_strong,6,7,7
+q10,rating_1_to_7,would you buy this one?,green_lamp_mild,6,5,7
+q10,rating_1_to_7,would you buy this one?,green_lamp_strong,6,4,7
+q10,rating_1_to_7,would you buy this one?,purple_lamp_mild,6,5,7
+q10,rating_1_to_7,would you buy this one?,purple_lamp_strong,6,5,7
+q10,rating_1_to_7,would you buy this one?,evening_lamp_mild,6,5,7
+q10,rating_1_to_7,would you buy this one?,evening_lamp_strong,6,5,7
+q10,rating_1_to_7,would you buy this one?,neon_night_mild,6,4,7
+q10,rating_1_to_7,would you buy this one?,neon_night_strong,6,4,7
+q10,rating_1_to_7,would you buy this one?,flash_glare_mild,6,5,7
+q10,rating_1_to_7,would you buy this one?,flash_glare_strong,6,4,7
+q10,rating_1_to_7,would you buy this one?,own_shadow_mild,6,7,7
+q10,rating_1_to_7,would you buy this one?,own_shadow_strong,6,5,7
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_mild,6,7,7
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_strong,6,5,7

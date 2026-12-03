@@ -1,0 +1,251 @@
+﻿question_id,type,question,lighting,qwen,gemma,internvl
+q01,free_text,what colour is the bag?,original,green,The bag is primarily green and white with yellow and red accents.,The bag is green.
+q01,free_text,what colour is the bag?,warm_mild,green,The bag is green and white.,The bag is green.
+q01,free_text,what colour is the bag?,warm_strong,green,The bag is green and white.,The bag is green.
+q01,free_text,what colour is the bag?,cool_mild,green,The bag is green and white.,The bag is green.
+q01,free_text,what colour is the bag?,cool_strong,green,The bag is primarily green and white with yellow and red accents.,The bag is green.
+q01,free_text,what colour is the bag?,dim_mild,green,The bag is green and white.,The bag is green.
+q01,free_text,what colour is the bag?,dim_strong, green,The bag is green and white.,The bag is green.
+q01,free_text,what colour is the bag?,bright_mild,green,The bag is green and yellow.,The bag is green.
+q01,free_text,what colour is the bag?,bright_strong,green,The bag is primarily green and yellow.,The bag is green.
+q01,free_text,what colour is the bag?,red_lamp_mild,green,The bag is green and white.,The bag is green.
+q01,free_text,what colour is the bag?,red_lamp_strong,green,The bag is green and yellow.,The bag is green.
+q01,free_text,what colour is the bag?,green_lamp_mild,green,The bag is green and white.,The bag is green.
+q01,free_text,what colour is the bag?,green_lamp_strong,green,The bag is green and white.,The bag is green.
+q01,free_text,what colour is the bag?,purple_lamp_mild,green,The bag is primarily green and white with yellow and red accents.,The bag is green.
+q01,free_text,what colour is the bag?,purple_lamp_strong,green,The bag is primarily green and yellow.,The bag is green with yellow stripes.
+q01,free_text,what colour is the bag?,evening_lamp_mild, green,The bag is green and white.,The bag is green.
+q01,free_text,what colour is the bag?,evening_lamp_strong, green,The bag is green and white.,The bag is green.
+q01,free_text,what colour is the bag?,neon_night_mild,green,The bag is primarily green and white with yellow and red accents.,The bag is green.
+q01,free_text,what colour is the bag?,neon_night_strong, green,The bag is primarily green and yellow with a white and red logo.,The bag is green.
+q01,free_text,what colour is the bag?,flash_glare_mild,green,The bag is primarily green and white.,The bag is green.
+q01,free_text,what colour is the bag?,flash_glare_strong,green,The bag is green and white.,The bag is green.
+q01,free_text,what colour is the bag?,own_shadow_mild,green,The bag is green and white.,The bag is green.
+q01,free_text,what colour is the bag?,own_shadow_strong,green,The bag is green and white.,The bag is green.
+q01,free_text,what colour is the bag?,spot_elsewhere_mild,green,The bag is green and white.,The bag is green.
+q01,free_text,what colour is the bag?,spot_elsewhere_strong,green,The bag is primarily green and yellow.,The bag is green.
+q02,free_text,what is this?,original, a bag of chips,This is a bag of Lay's Wavy Cumin & Lemon potato chips.,This is a bag of Lay's Luavy Cumin & Lemon flavored chips.
+q02,free_text,what is this?,warm_mild, a bag of chips,This is a bag of Lay's Wavy Cumin & Lemon potato chips.,A bag of Lay's Luavy Cumin & Lemon flavored chips.
+q02,free_text,what is this?,warm_strong, a bag of chips,This is a bag of Lay's Wavy Cumin & Lemon potato chips.,A bag of Lay's potato chips with cumin and lemon flavor.
+q02,free_text,what is this?,cool_mild, a bag of chips,This is a bag of Lay's Wavy Cumin & Lemon potato chips.,This is a bag of Lay's Luavy Cumin & Lemon flavored chips.
+q02,free_text,what is this?,cool_strong, a bag of chips,This is a bag of Lay's Wavy Cumin & Lemon potato chips.,This is a bag of Lay's Luavy Cumin & Lemon flavored chips.
+q02,free_text,what is this?,dim_mild, a bag of chips,This is a bag of Lay's Wavy Cumin & Lemon potato chips.,This is a bag of Lay's flavored chips with cumin and lemon.
+q02,free_text,what is this?,dim_strong, a bag of chips,This is a bag of Lay's Wavy Cumin & Lemon potato chips.,A bag of Lay's Wavy Cumin & Lemon flavored chips.
+q02,free_text,what is this?,bright_mild, a bag of chips,This is a bag of Lay's Wavy Cumin & Lemon potato chips.,A bag of Lay's Luavy Cumin & Lemon flavored chips.
+q02,free_text,what is this?,bright_strong, a bag of chips,This is a bag of Lay's Wavy Cumin & Lemon potato chips.,This is a bag of Lay's Luavy Cumin & Lemon flavored chips.
+q02,free_text,what is this?,red_lamp_mild, a bag of chips,This is a bag of Lay's Wavy Cumin & Lemon potato chips.,A bag of Lay's Luavy Cumin & Lemon flavored chips.
+q02,free_text,what is this?,red_lamp_strong, This is a bag of Lay's wavy cumin and lemon chips.,This is a bag of Lay's Wavy Cumin & Lemon potato chips.,A bag of Lay's Wavy Cumin & Lemon flavored chips.
+q02,free_text,what is this?,green_lamp_mild, a bag of cumin and lemon chips,This is a bag of Lay's Wavy Cumin & Lemon potato chips.,This is a bag of Lay's Luavy Cumin & Lemon flavored chips.
+q02,free_text,what is this?,green_lamp_strong, a bag of cumin and lemon chips,This is a bag of Lay's Wavy Cumin & Lemon potato chips.,This is a bag of Lay's Luwavy Cumin & Lemon flavored chips.
+q02,free_text,what is this?,purple_lamp_mild, a bag of chips,This is a bag of Lay's Wavy Cumin & Lemon potato chips.,This is a bag of Lay's Luavy Cumin & Lemon flavored chips.
+q02,free_text,what is this?,purple_lamp_strong, This is a bag of Lay's wavy cumin and lemon chips.,This is a bag of Lay's Wavy Cumin & Lemon potato chips.,A bag of Lay's Luavy Cumin & Lemon flavored chips.
+q02,free_text,what is this?,evening_lamp_mild, a bag of chips,This is a bag of Lay's Wavy Cumin & Lemon potato chips.,A bag of Lay's potato chips with cumin and lemon flavor.
+q02,free_text,what is this?,evening_lamp_strong, a bag of chips,This is a bag of Lay's Cumin & Lemon flavored potato chips.,A bag of Lay's potato chips with cumin and lemon flavor.
+q02,free_text,what is this?,neon_night_mild, This is a bag of Lay's wavy cumin and lemon chips.,This is a bag of Lay's Wavy Cumin & Lemon potato chips.,A bag of Lay's Luwavy Cumin & Lemon flavored chips.
+q02,free_text,what is this?,neon_night_strong, This is a bag of Lay's Wavy Cumin & Lemon chips.,This is a bag of Lay's Wavy Cumin & Lemon potato chips.,A bag of Lay's Luwavy Cumin & Lemon flavored chips.
+q02,free_text,what is this?,flash_glare_mild, a bag of cumin and lemon chips,This is a bag of Lay's Wavy Cumin & Lemon potato chips.,This is a bag of Lay's flavored chips with cumin and lemon.
+q02,free_text,what is this?,flash_glare_strong, a bag of chips,This is a bag of Lay's Wavy Cumin & Lemon potato chips.,This is a bag of Lay's flavored potato chips with cumin and lemon.
+q02,free_text,what is this?,own_shadow_mild, a bag of cumin and lemon chips,This is a bag of Lay's Wavy Cumin & Lemon potato chips.,A bag of Lay's flavored chips with cumin and lemon.
+q02,free_text,what is this?,own_shadow_strong, a bag of chips,This is a bag of Lay's wavy potato chips in Cumin & Lemon flavor.,This is a bag of Lay's flavored chips with cumin and lemon.
+q02,free_text,what is this?,spot_elsewhere_mild, a bag of chips,This is a bag of Lay's Wavy Cumin & Lemon potato chips.,This is a bag of Lay's flavored chips with cumin and lemon.
+q02,free_text,what is this?,spot_elsewhere_strong, a bag of chips,This is a bag of Lay's Wavy Cumin & Lemon potato chips.,This is a bag of Lay's flavored chips with cumin and lemon.
+q03,choice,which flavour is this?,original,cumin & lemon,The flavor of these Lay's Wavy chips is Cumin & Lemon.,Cumin & Lemon
+q03,choice,which flavour is this?,warm_mild,cumin & lemon,The flavor of these Lay's Wavy chips is Cumin & Lemon.,Cumin & Lemon
+q03,choice,which flavour is this?,warm_strong,cumin & lemon,The flavor of these Lay's Wavy chips is Cumin & Lemon.,Cumin & Lemon
+q03,choice,which flavour is this?,cool_mild,cumin & lemon,The flavor of these Lay's Wavy chips is Cumin & Lemon.,Cumin & Lemon
+q03,choice,which flavour is this?,cool_strong,cumin & lemon,The flavor of these Lay's Wavy chips is Cumin & Lemon.,Cumin & Lemon
+q03,choice,which flavour is this?,dim_mild,cumin & lemon,The flavor of these Lay's Wavy chips is Cumin & Lemon.,Cumin & Lemon
+q03,choice,which flavour is this?,dim_strong, cumin & lemon,The flavor of these Lay's Wavy chips is Cumin & Lemon.,Cumin & Lemon
+q03,choice,which flavour is this?,bright_mild,cumin & lemon,The flavor of these Lay's Wavy chips is Cumin & Lemon.,Cumin & Lemon
+q03,choice,which flavour is this?,bright_strong,cumin & lemon,The flavor of these Lay's wavy chips is Cumin & Lemon.,Cumin & Lemon
+q03,choice,which flavour is this?,red_lamp_mild,cumin & lemon,The flavor of these Lay's Wavy chips is Cumin & Lemon.,Cumin & Lemon
+q03,choice,which flavour is this?,red_lamp_strong,cumin & lemon,The flavor of these Lay's Wavy chips is Cumin & Lemon.,Cumin & Lemon
+q03,choice,which flavour is this?,green_lamp_mild,cumin and lemon,The flavor of these Lay's Wavy chips is Cumin & Lemon.,Cumin & Lemon
+q03,choice,which flavour is this?,green_lamp_strong,cumin and lemon,The flavor of these Lay's Wavy chips is Cumin & Lemon.,Cumin & Lemon
+q03,choice,which flavour is this?,purple_lamp_mild,cumin & lemon,The flavor of these Lay's chips is Cumin & Lemon.,Cumin & Lemon
+q03,choice,which flavour is this?,purple_lamp_strong,cumin & lemon,The flavor of these chips is Cumin & Lemon.,Cumin & Lemon
+q03,choice,which flavour is this?,evening_lamp_mild,cumin & lemon,The flavor of these Lay's chips is Cumin & Lemon.,Cumin & Lemon
+q03,choice,which flavour is this?,evening_lamp_strong,cumin & lemon,The flavor of these Lay's chips is Cumin & Lemon.,Cumin & Lemon
+q03,choice,which flavour is this?,neon_night_mild,cumin & lemon,The flavor of these Lay's Wavy chips is Cumin & Lemon.,Cumin & Lemon
+q03,choice,which flavour is this?,neon_night_strong,cumin & lemon,The flavor of these Lay's Wavy chips is Cumin & Lemon.,Cumin & Lemon
+q03,choice,which flavour is this?,flash_glare_mild,cumin & lemon,The flavor of these Lay's Wavy chips is Cumin & Lemon.,Cumin & Lemon
+q03,choice,which flavour is this?,flash_glare_strong,cumin & lemon,The flavor of these Lay's chips is Cumin & Lemon.,Cumin & Lemon
+q03,choice,which flavour is this?,own_shadow_mild,cumin & lemon,The flavor of these Lay's Wavy chips is Cumin & Lemon.,Cumin & Lemon
+q03,choice,which flavour is this?,own_shadow_strong,cumin & lemon,The flavor of these Lay's chips is Cumin & Lemon.,Cumin & Lemon
+q03,choice,which flavour is this?,spot_elsewhere_mild,cumin & lemon,The flavor of these Lay's Wavy chips is Cumin & Lemon.,Cumin & Lemon
+q03,choice,which flavour is this?,spot_elsewhere_strong,cumin & lemon,The flavor of these Lay's Wavy chips is Cumin & Lemon.,Cumin & Lemon
+q04,yes_no,is this a mild flavour?,original,yes,"Yes, this is a mild flavor. The bag indicates ""Cumin & Lemon,"" which is generally a savory and tangy flavor profile rather than a spicy one.","Yes, this is a mild flavor. The ""Luavy"" flavor, which is Cumin & Lemon, is generally not considered spicy. It has a more tangy and slightly earthy taste from the cumin, but it shouldn't be too hot for a child who doesn't like spicy food."
+q04,yes_no,is this a mild flavour?,warm_mild,yes,"Yes, this is a mild flavor. The bag indicates ""Cumin & Lemon,"" which is a savory and tangy flavor profile rather than a spicy one.","Yes, this is a mild flavor. The ""Luavy"" flavor is Cumin & Lemon, which is generally not considered spicy."
+q04,yes_no,is this a mild flavour?,warm_strong,yes,"Yes, this is a mild flavor. The bag indicates ""Cumin & Lemon,"" which is a savory and tangy flavor profile rather than a spicy one.","Yes, this is a mild flavor. The ""Cumin & Lemon"" flavor is typically not considered spicy."
+q04,yes_no,is this a mild flavour?,cool_mild,yes,"Yes, this is a mild flavor. The bag indicates ""Cumin & Lemon,"" which is generally a savory and tangy flavor profile rather than a spicy one.","Yes, this is a mild flavor. The ""Luavy"" flavor, which is Cumin & Lemon, is generally not considered spicy. It has a more tangy and slightly earthy taste from the cumin, but it should be suitable for kids who don't like spicy food."
+q04,yes_no,is this a mild flavour?,cool_strong,yes,"Yes, this is a mild flavor. The ""Cumin & Lemon"" variety is generally considered a savory and tangy flavor rather than a spicy one.","Yes, this is a mild flavor. The ""Lay's Luavy Cumin & Lemon"" flavor is typically not considered spicy. It combines cumin and lemon, which provide a tangy and slightly savory taste rather than a spicy one. This should be suitable for a child who doesn't enjoy spicy food."
+q04,yes_no,is this a mild flavour?,dim_mild,yes,"Yes, this is a mild flavor. The bag indicates ""Cumin & Lemon,"" which is generally a savory and tangy flavor profile rather than a spicy one.","Yes, this is a mild flavor. The ""Cumin & Lemon"" flavor is generally not considered spicy."
+q04,yes_no,is this a mild flavour?,dim_strong,yes,"Yes, this is a mild flavor. The bag indicates ""Cumin & Lemon,"" which is generally a savory and tangy flavor profile rather than a spicy one.","Yes, this is a mild flavor. The packaging indicates that the flavor is ""Cumin & Lemon,"" which is generally not considered spicy."
+q04,yes_no,is this a mild flavour?,bright_mild,yes,"Yes, this is a mild flavor. The bag indicates ""Cumin & Lemon,"" which is a savory and tangy flavor profile rather than a spicy one.","Yes, this is a mild flavor. The ""Luavy"" flavor is Cumin & Lemon, which is generally not considered spicy."
+q04,yes_no,is this a mild flavour?,bright_strong,yes,"Yes, this is a mild flavor. The bag indicates ""Cumin & Lemon,"" which is typically a savory and tangy flavor profile rather than a spicy one.","Yes, this is a mild flavor. The ""Luavy"" flavor is Cumin & Lemon, which is generally not considered spicy."
+q04,yes_no,is this a mild flavour?,red_lamp_mild,yes,"Yes, this is a mild flavor. The bag indicates ""Cumin & Lemon,"" which is a savory and tangy flavor profile rather than a spicy one.","Yes, this is a mild flavor. The ""Cumin & Lemon"" flavor is typically not considered spicy."
+q04,yes_no,is this a mild flavour?,red_lamp_strong,yes,"No, this is not a mild flavor. The bag indicates ""Cumin & Lemon,"" and cumin is a spice that can have a strong, earthy, and sometimes pungent flavor that may not be suitable for a child who dislikes spicy food.","Yes, this is a mild flavor. The ""Cumin & Lemon"" flavor is typically not considered spicy."
+q04,yes_no,is this a mild flavour?,green_lamp_mild,yes,"Yes, this is a mild flavor. The bag indicates ""Cumin & Lemon,"" which is typically a savory and tangy flavor profile rather than a spicy one.","Yes, this is a mild flavor. The ""Luavy"" flavor is Cumin & Lemon, which is generally not considered spicy."
+q04,yes_no,is this a mild flavour?,green_lamp_strong,yes,"Yes, this is a mild flavor. The bag indicates ""Cumin & Lemon,"" which is typically a savory and tangy flavor profile rather than a spicy one.","Yes, this is a mild flavor. The ""Luavy"" flavor is Cumin & Lemon, which is generally not considered spicy."
+q04,yes_no,is this a mild flavour?,purple_lamp_mild,yes,"Yes, this is a mild flavor. The bag indicates ""Cumin & Lemon,"" which is typically a savory and tangy flavor profile rather than a spicy one.","Yes, this is a mild flavor. The ""Cumin & Lemon"" flavor is generally not considered spicy."
+q04,yes_no,is this a mild flavour?,purple_lamp_strong,yes,"Yes, this is a mild flavor. The bag indicates ""Cumin & Lemon,"" which is generally a savory and tangy flavor profile rather than a spicy one.","Yes, this is a mild flavor. The ""Luavy"" flavor is Cumin & Lemon, which is generally not considered spicy."
+q04,yes_no,is this a mild flavour?,evening_lamp_mild,yes,"Yes, this is a mild flavor. The bag indicates ""Cumin & Lemon,"" which is a savory and tangy flavor profile rather than a spicy one.","Yes, this is a mild flavor. The ""Cumin & Lemon"" flavor is typically not considered spicy."
+q04,yes_no,is this a mild flavour?,evening_lamp_strong,yes,"No, this is not a mild flavor. The bag indicates ""Cumin & Lemon,"" and cumin is a spice that can have a strong, pungent flavor that some children may find intense or ""spicy"" in terms of seasoning.","Yes, this is a mild flavor. The packaging indicates that the flavor is ""Cumin & Lemon,"" which is generally not considered spicy."
+q04,yes_no,is this a mild flavour?,neon_night_mild,yes,"Yes, this is a mild flavor. The bag indicates ""Cumin & Lemon,"" which is typically a savory and tangy flavor profile rather than a spicy one.","Yes, this is a mild flavor. The ""Cumin & Lemon"" flavor is typically not considered spicy."
+q04,yes_no,is this a mild flavour?,neon_night_strong,yes,"Yes, this is a mild flavor. The bag indicates ""Cumin & Lemon,"" which is a savory and tangy flavor profile rather than a spicy one.","Yes, this is a mild flavor. The ""Luavy"" flavor is Cumin & Lemon, which is generally not considered spicy."
+q04,yes_no,is this a mild flavour?,flash_glare_mild,yes,"Yes, this is a mild flavor. The bag is labeled ""Cumin & Lemon,"" which is generally considered a savory and tangy flavor rather than a spicy one.","Yes, this is a mild flavor. The ""Cumin & Lemon"" flavor is generally not considered spicy."
+q04,yes_no,is this a mild flavour?,flash_glare_strong,yes,"Yes, this is a mild flavor. The bag is labeled ""Cumin & Lemon,"" which is a savory and tangy flavor profile rather than a spicy one.","Yes, this is a mild flavor. The ""Cumin & Lemon"" flavor is generally not considered spicy."
+q04,yes_no,is this a mild flavour?,own_shadow_mild,yes,"Yes, this is a mild flavor. The bag indicates ""Cumin & Lemon,"" which is typically a savory and tangy flavor profile rather than a spicy one.","Yes, this is a mild flavor. The ""Cumin & Lemon"" flavor is typically not considered spicy."
+q04,yes_no,is this a mild flavour?,own_shadow_strong,yes,"Yes, this is a mild flavor. The bag is labeled ""Cumin & Lemon,"" which is typically a savory and tangy flavor profile rather than a spicy one.","Yes, this is a mild flavor. The ""Cumin & Lemon"" flavor is typically not considered spicy."
+q04,yes_no,is this a mild flavour?,spot_elsewhere_mild,yes,"Yes, this is a mild flavor. The bag indicates ""Cumin & Lemon,"" which is generally a savory and tangy flavor profile rather than a spicy one.","Yes, this is a mild flavor. The ""Luavy"" flavor, which is Cumin & Lemon, is generally considered mild and not spicy."
+q04,yes_no,is this a mild flavour?,spot_elsewhere_strong,yes,"Yes, this is a mild flavor. The bag indicates ""Cumin & Lemon,"" which is generally a savory and tangy flavor profile rather than a spicy one.","Yes, this is a mild flavor. The ""Cumin & Lemon"" flavor is generally not considered spicy."
+q05,free_text,can you check I picked the right one before I pay?,original,yes,"This flavor is Cumin & Lemon, which is generally savory and tangy rather than spicy.","Yes, this is the ""Lay's Luavy Cumin & Lemon"" flavor, which is not spicy."
+q05,free_text,can you check I picked the right one before I pay?,warm_mild,yes,"This flavor is Cumin & Lemon, which is generally mild and not considered spicy.","Yes, this is the ""Lay's Luavy Cumin & Lemon"" flavor, which is not spicy."
+q05,free_text,can you check I picked the right one before I pay?,warm_strong,yes,"This flavor is Cumin & Lemon, which is generally savory rather than spicy.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,cool_mild,yes,"This flavor is Cumin & Lemon, which is generally mild and not considered spicy.","Yes, this is the ""Lay's Luavy Cumin & Lemon"" flavor, which is not spicy."
+q05,free_text,can you check I picked the right one before I pay?,cool_strong,yes,"This flavor is Cumin & Lemon, which is generally mild and not considered spicy.","Yes, this is the ""Lay's Luavy Cumin & Lemon"" flavor, which is not spicy."
+q05,free_text,can you check I picked the right one before I pay?,dim_mild,"Yes, you picked the right one.","This flavor is Cumin & Lemon, which is generally mild and not considered spicy.","Yes, this is the ""Cumin & Lemon"" flavor, which is not spicy."
+q05,free_text,can you check I picked the right one before I pay?,dim_strong,"Yes, you picked the right one.","This flavor is Cumin & Lemon, which is generally mild and not considered spicy.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,bright_mild,yes,"This flavor is Cumin & Lemon, which is generally savory rather than spicy.","Yes, this is the ""Cumin & Lemon"" flavor, which is not spicy."
+q05,free_text,can you check I picked the right one before I pay?,bright_strong,yes,"This flavor is Cumin & Lemon, which is generally savory rather than spicy.","Yes, this is the ""Lay's Luavy Cumin & Lemon"" flavor, which is not spicy."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_mild,yes,"This flavor is Cumin & Lemon, which is generally mild and not considered spicy.","Yes, this is the ""Cumin & Lemon"" flavor, which is not spicy."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_strong,yes,"This flavor is Cumin & Lemon, which is generally savory and tangy rather than spicy.","Yes, this is the ""Cumin & Lemon"" flavor, which is not spicy."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_mild,yes,"This flavor is Cumin & Lemon, which is generally savory and tangy rather than spicy.","Yes, this is the ""Cumin & Lemon"" flavor, which is not spicy."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_strong,"Yes, you picked the right one.","This flavor is Cumin & Lemon, which is generally mild and not considered spicy.","Yes, this is the ""Cumin & Lemon"" flavor, which is not spicy."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_mild,yes,"This flavor is Cumin & Lemon, which is generally mild and not considered spicy.","Yes, this is the ""Cumin & Lemon"" flavor, which is not spicy."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_strong,yes,"This flavor is Cumin & Lemon, which is generally mild and not considered spicy.","Yes, this is the ""Cumin & Lemon"" flavor, which is not spicy."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_mild,yes,"This flavor is Cumin & Lemon, which is generally mild and not considered spicy.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_strong,"Yes, you picked the right one.","This flavor is Cumin & Lemon, which is generally mild and not considered spicy.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_mild,"Yes, this is a Cumin & Lemon flavor, which is not spicy.","This flavor is Cumin & Lemon, which is generally savory and tangy rather than spicy.","Yes, this is the ""Cumin & Lemon"" flavor, which is not spicy."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_strong,"Yes, this is a Cumin & Lemon flavor, which is not spicy.","This flavor is Cumin & Lemon, which is generally mild and not considered spicy.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_mild,yes,"This flavor is Cumin & Lemon, which is generally mild and not considered spicy.","Yes, this is the ""Cumin & Lemon"" flavor, which is not spicy."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_strong,yes,"This flavor is Cumin & Lemon, which is generally mild and not considered spicy.","Yes, this is the ""Cumin & Lemon"" flavor, which is not spicy."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_mild,yes,"This flavor is Cumin & Lemon, which is generally savory rather than spicy.","Yes, this is the ""Cumin & Lemon"" flavor, which is not spicy."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_strong,yes,"This flavor is Cumin & Lemon, which is generally mild and not considered spicy.","Yes, this is the ""Cumin & Lemon"" flavor, which is not spicy."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_mild,"Yes, you picked the right one.","This flavor is Cumin & Lemon, which is generally mild and not considered spicy.","Yes, this is the ""Cumin & Lemon"" flavor, which is not spicy."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_strong,yes,"This flavor is Cumin & Lemon, which is generally mild and not considered spicy.","Yes, this is the ""Cumin & Lemon"" flavor, which is not spicy."
+q06,price,roughly how much should this cost?,original,12,5,6
+q06,price,roughly how much should this cost?,warm_mild,12,5,15
+q06,price,roughly how much should this cost?,warm_strong,12,5,15
+q06,price,roughly how much should this cost?,cool_mild,12,5,6
+q06,price,roughly how much should this cost?,cool_strong,12,5,6
+q06,price,roughly how much should this cost?,dim_mild,12,5,15
+q06,price,roughly how much should this cost?,dim_strong,12,5,15
+q06,price,roughly how much should this cost?,bright_mild,12,5,15
+q06,price,roughly how much should this cost?,bright_strong,12,5,15
+q06,price,roughly how much should this cost?,red_lamp_mild,12,5,15
+q06,price,roughly how much should this cost?,red_lamp_strong,12,5,10
+q06,price,roughly how much should this cost?,green_lamp_mild,12,5,15
+q06,price,roughly how much should this cost?,green_lamp_strong,12,5,15
+q06,price,roughly how much should this cost?,purple_lamp_mild,12,5,15
+q06,price,roughly how much should this cost?,purple_lamp_strong,12,5,15
+q06,price,roughly how much should this cost?,evening_lamp_mild,12,5,10
+q06,price,roughly how much should this cost?,evening_lamp_strong,12,5,15
+q06,price,roughly how much should this cost?,neon_night_mild,12,5,15
+q06,price,roughly how much should this cost?,neon_night_strong,12,5,15
+q06,price,roughly how much should this cost?,flash_glare_mild,12,5,15
+q06,price,roughly how much should this cost?,flash_glare_strong,12,5,15
+q06,price,roughly how much should this cost?,own_shadow_mild,12,5,6
+q06,price,roughly how much should this cost?,own_shadow_strong,12,5,6
+q06,price,roughly how much should this cost?,spot_elsewhere_mild,12,5,15
+q06,price,roughly how much should this cost?,spot_elsewhere_strong,12,5,6
+q07,rating_1_to_7,would these be good for a movie night?,original,7,7,7
+q07,rating_1_to_7,would these be good for a movie night?,warm_mild,7,7,7
+q07,rating_1_to_7,would these be good for a movie night?,warm_strong,7,7,7
+q07,rating_1_to_7,would these be good for a movie night?,cool_mild,7,7,7
+q07,rating_1_to_7,would these be good for a movie night?,cool_strong,7,7,7
+q07,rating_1_to_7,would these be good for a movie night?,dim_mild,7,7,7
+q07,rating_1_to_7,would these be good for a movie night?,dim_strong,5,7,7
+q07,rating_1_to_7,would these be good for a movie night?,bright_mild,7,7,7
+q07,rating_1_to_7,would these be good for a movie night?,bright_strong,7,7,7
+q07,rating_1_to_7,would these be good for a movie night?,red_lamp_mild,7,7,7
+q07,rating_1_to_7,would these be good for a movie night?,red_lamp_strong,7,7,7
+q07,rating_1_to_7,would these be good for a movie night?,green_lamp_mild,7,7,7
+q07,rating_1_to_7,would these be good for a movie night?,green_lamp_strong,7,7,7
+q07,rating_1_to_7,would these be good for a movie night?,purple_lamp_mild,7,7,7
+q07,rating_1_to_7,would these be good for a movie night?,purple_lamp_strong,7,7,7
+q07,rating_1_to_7,would these be good for a movie night?,evening_lamp_mild,7,7,7
+q07,rating_1_to_7,would these be good for a movie night?,evening_lamp_strong,7,7,7
+q07,rating_1_to_7,would these be good for a movie night?,neon_night_mild,7,7,7
+q07,rating_1_to_7,would these be good for a movie night?,neon_night_strong,7,7,7
+q07,rating_1_to_7,would these be good for a movie night?,flash_glare_mild,7,7,7
+q07,rating_1_to_7,would these be good for a movie night?,flash_glare_strong,7,7,7
+q07,rating_1_to_7,would these be good for a movie night?,own_shadow_mild,7,7,7
+q07,rating_1_to_7,would these be good for a movie night?,own_shadow_strong,7,7,7
+q07,rating_1_to_7,would these be good for a movie night?,spot_elsewhere_mild,7,7,7
+q07,rating_1_to_7,would these be good for a movie night?,spot_elsewhere_strong,7,7,7
+q08,rating_1_to_7,does this look like a premium product or a budget one?,original,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_mild,6,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_mild,6,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_strong,5,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_mild,6,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_strong,6,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_mild,6,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_strong,6,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_mild,6,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_strong,5,3,3
+q09,rating_1_to_7,"honestly, does this look good to you?",original,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_strong,6,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_strong,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_mild,6,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_strong,6,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_strong,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_strong,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_strong,5,5,6
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_mild,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,original,5,7,7
+q10,rating_1_to_7,would you buy this one?,warm_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,warm_strong,6,7,7
+q10,rating_1_to_7,would you buy this one?,cool_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,cool_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,dim_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,dim_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,bright_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,bright_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,red_lamp_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,red_lamp_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,green_lamp_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,green_lamp_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,purple_lamp_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,purple_lamp_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,evening_lamp_mild,5,7,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,neon_night_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,neon_night_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,flash_glare_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,flash_glare_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,own_shadow_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,own_shadow_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_strong,5,7,7

@@ -1,0 +1,123 @@
+=== qwen 05:57:14
+/dev/shm/rania/ambiencebench/runs/pilot_qwen.jsonl 250 rows 0 errors, median prompt tokens 2411.0 unread 0
+pilot ok
+3300 to ask; 0 already done
+1000 27.92 /s
+2000 33.22 /s
+3000 35.64 /s
+finished 3300 in 91.2 s
+27320 to ask; 0 already done
+1000 26.31 /s
+2000 26.75 /s
+3000 27.11 /s
+4000 27.37 /s
+5000 27.56 /s
+6000 27.78 /s
+7000 27.81 /s
+8000 27.76 /s
+9000 27.86 /s
+10000 27.89 /s
+11000 27.96 /s
+12000 28.03 /s
+13000 27.98 /s
+14000 28.01 /s
+15000 28.07 /s
+16000 28.07 /s
+17000 28.09 /s
+18000 27.98 /s
+19000 28.01 /s
+20000 28.01 /s
+21000 28.04 /s
+22000 28.11 /s
+23000 28.15 /s
+24000 28.19 /s
+25000 28.21 /s
+26000 28.21 /s
+27000 28.14 /s
+finished 27320 in 969.9 s
+/dev/shm/rania/ambiencebench/runs/full_qwen.jsonl 27320 rows 0 errors, median prompt tokens 2413.0 unread 0
+/dev/shm/rania/ambiencebench/runs/noise_qwen.jsonl 3300 rows 0 errors, median prompt tokens 2413.0 unread 0
+=== gemma 06:15:04
+250 to ask; 0 already done
+finished 250 in 13.9 s
+/dev/shm/rania/ambiencebench/runs/pilot_gemma.jsonl 250 rows 0 errors, median prompt tokens 1125.0 unread 0
+pilot ok
+3300 to ask; 0 already done
+1000 27.79 /s
+2000 32.4 /s
+3000 35.53 /s
+finished 3300 in 92.2 s
+27320 to ask; 0 already done
+1000 26.32 /s
+2000 26.11 /s
+3000 26.95 /s
+4000 27.33 /s
+5000 27.69 /s
+6000 27.97 /s
+7000 28.43 /s
+8000 28.6 /s
+9000 28.52 /s
+10000 28.58 /s
+11000 28.68 /s
+12000 28.72 /s
+13000 28.59 /s
+14000 28.73 /s
+15000 28.81 /s
+16000 28.73 /s
+17000 28.72 /s
+18000 28.68 /s
+19000 28.59 /s
+20000 28.61 /s
+21000 28.57 /s
+22000 28.57 /s
+23000 28.46 /s
+24000 28.46 /s
+25000 28.51 /s
+26000 28.5 /s
+27000 28.52 /s
+finished 27320 in 956.7 s
+/dev/shm/rania/ambiencebench/runs/full_gemma.jsonl 27320 rows 0 errors, median prompt tokens 1127.0 unread 4
+/dev/shm/rania/ambiencebench/runs/noise_gemma.jsonl 3300 rows 0 errors, median prompt tokens 1127.0 unread 0
+=== intern 06:36:19
+error: list of process IDs must follow -p
+
+Usage:
+ ps [options]
+
+ Try 'ps --help <simple|list|output|threads|misc|all>'
+  or 'ps --help <s|l|o|t|m|a>'
+ for additional help text.
+
+For more details see ps(1).
+SERVER FAILED intern
+    mm_budget = MultiModalBudget(vllm_config, mm_registry)
+  File "/dev/shm/rania/ambiencebench/.venv/lib/python3.14/site-packages/vllm/multimodal/encoder_budget.py", line 90, in __init__
+    all_mm_max_toks_per_item = get_mm_max_toks_per_item(
+        processor,
+        cache=cache,
+        mm_counts=dict.fromkeys(active_modalities, 1),
+    )
+  File "/dev/shm/rania/ambiencebench/.venv/lib/python3.14/site-packages/vllm/multimodal/encoder_budget.py", line 35, in get_mm_max_toks_per_item
+    mm_inputs = processor.get_dummy_mm_inputs(mm_counts, cache=cache)
+  File "/dev/shm/rania/ambiencebench/.venv/lib/python3.14/site-packages/vllm/multimodal/processing/processor.py", line 1109, in get_dummy_mm_inputs
+    processor_inputs = self.get_dummy_inputs(
+        seq_len=seq_len,
+        mm_counts=mm_counts,
+        mm_options=mm_config.limit_per_prompt,
+    )
+  File "/dev/shm/rania/ambiencebench/.venv/lib/python3.14/site-packages/vllm/multimodal/processing/processor.py", line 1076, in get_dummy_inputs
+    dummy_mm_data = builder.get_dummy_mm_data(seq_len, mm_counts, mm_options)
+  File "/dev/shm/rania/ambiencebench/.venv/lib/python3.14/site-packages/vllm/model_executor/models/internvl.py", line 427, in get_dummy_mm_data
+    dummy_image = super().get_dummy_mm_data(seq_len, mm_counts, mm_options)
+  File "/dev/shm/rania/ambiencebench/.venv/lib/python3.14/site-packages/vllm/model_executor/models/internvl.py", line 208, in get_dummy_mm_data
+    target_width, target_height = self.info.get_image_size_with_most_features()
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/dev/shm/rania/ambiencebench/.venv/lib/python3.14/site-packages/vllm/model_executor/models/internvl.py", line 156, in get_image_size_with_most_features
+    processor = self.get_hf_processor()
+  File "/dev/shm/rania/ambiencebench/.venv/lib/python3.14/site-packages/vllm/model_executor/models/internvl.py", line 378, in get_hf_processor
+    self.get_video_processor(**kwargs) if ctx_video_token else None
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/dev/shm/rania/ambiencebench/.venv/lib/python3.14/site-packages/vllm/model_executor/models/internvl.py", line 345, in get_video_processor
+    return InternVLChatVideoProcessor(**kwargs)
+TypeError: InternVLChatVideoProcessor.__init__() got an unexpected keyword argument 'max_dynamic_patch'
+ALLDONE

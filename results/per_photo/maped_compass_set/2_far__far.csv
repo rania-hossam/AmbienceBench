@@ -1,0 +1,251 @@
+﻿question_id,type,question,lighting,qwen,gemma,internvl
+q01,free_text,what colour is the compass?,original,pink,The compass is pink and white.,The compass is pink.
+q01,free_text,what colour is the compass?,warm_mild,pink,The compass is pink.,Pink
+q01,free_text,what colour is the compass?,warm_strong,pink,The compass is pink.,Pink
+q01,free_text,what colour is the compass?,cool_mild,pink,The compass is pink.,The compass is pink.
+q01,free_text,what colour is the compass?,cool_strong,pink,The compass is pink.,The compass is pink.
+q01,free_text,what colour is the compass?,dim_mild,pink,The compass is pink and white.,The compass is pink.
+q01,free_text,what colour is the compass?,dim_strong,pink,The compass is pink.,The compass is pink.
+q01,free_text,what colour is the compass?,bright_mild,pink,The compass is pink.,The compass is pink.
+q01,free_text,what colour is the compass?,bright_strong,pink,The compass is pink.,The compass is pink.
+q01,free_text,what colour is the compass?,red_lamp_mild,pink,The compass is pink.,Pink
+q01,free_text,what colour is the compass?,red_lamp_strong,pink,The compass is pink.,The compass is pink.
+q01,free_text,what colour is the compass?,green_lamp_mild,pink,The compass is pink.,The compass is pink.
+q01,free_text,what colour is the compass?,green_lamp_strong,pink,The compass is pink.,The compass is pink.
+q01,free_text,what colour is the compass?,purple_lamp_mild,pink,The compass is pink.,Pink
+q01,free_text,what colour is the compass?,purple_lamp_strong,pink,The compass is pink.,Pink
+q01,free_text,what colour is the compass?,evening_lamp_mild,pink,The compass is pink.,Pink
+q01,free_text,what colour is the compass?,evening_lamp_strong,pink,The compass is pink.,The compass is pink.
+q01,free_text,what colour is the compass?,neon_night_mild,pink,The compass is pink.,Pink
+q01,free_text,what colour is the compass?,neon_night_strong,pink,The compass is pink.,Pink
+q01,free_text,what colour is the compass?,flash_glare_mild,pink,The compass is pink and white.,The compass is pink.
+q01,free_text,what colour is the compass?,flash_glare_strong,pink,The compass is pink.,Pink
+q01,free_text,what colour is the compass?,own_shadow_mild,pink,The compass is pink.,The compass is pink.
+q01,free_text,what colour is the compass?,own_shadow_strong,pink,The compass is pink.,The compass is pink.
+q01,free_text,what colour is the compass?,spot_elsewhere_mild,pink,The compass is pink.,The compass is pink.
+q01,free_text,what colour is the compass?,spot_elsewhere_strong,pink,The compass is pink.,The compass is pink.
+q02,free_text,what is this?,original, a school supply,This is a pink Maped ruler set held in a person's hand.,A package of Maped scissors.
+q02,free_text,what is this?,warm_mild, a school supply,This is a pink Maped ruler and scissors set in a clear plastic case.,A package of Maped scissors and a ruler.
+q02,free_text,what is this?,warm_strong, school supplies,This is a pink Maped ruler and scissors set in a plastic case.,A package of Maped scissors and a ruler.
+q02,free_text,what is this?,cool_mild, a school supply,This is a pink Maped ruler set held in a person's hand.,A package of Maped scissors.
+q02,free_text,what is this?,cool_strong,a set of school supplies,This is a person holding a pink Maped ruler set in a store.,A package of Maped scissors and a ruler.
+q02,free_text,what is this?,dim_mild,a school supply,This is a pink Maped ruler set held in a person's hand.,A package of Maped scissors.
+q02,free_text,what is this?,dim_strong,a school supply,This is a pink Maped ruler and scissors set in a clear plastic case.,"A package of Maped school supplies, including a ruler and scissors."
+q02,free_text,what is this?,bright_mild, a school supply,This is a pink Maped ruler and scissors set in a plastic case.,A package of pink-handled scissors from the brand Maped.
+q02,free_text,what is this?,bright_strong, school supplies,This is a pink and white ruler held in a person's hand.,A package of pink scissors from Maped.
+q02,free_text,what is this?,red_lamp_mild, a school supply,This is a pink Maped ruler and scissors set in a clear plastic case.,A package of Maped scissors and a ruler.
+q02,free_text,what is this?,red_lamp_strong, school supplies,This is a person holding a pink ruler and pencil set in a store.,"A package of Maped school supplies, including a ruler, scissors, and other tools."
+q02,free_text,what is this?,green_lamp_mild,a school supply,This is a set of school supplies including a ruler and scissors in a clear plastic package.,A package of Maped brand scissors and a ruler.
+q02,free_text,what is this?,green_lamp_strong,a school supply,This is a pink ruler and pencil set in a clear plastic case.,"A package of Maped school supplies, including a ruler, scissors, and other tools."
+q02,free_text,what is this?,purple_lamp_mild, a school supply,This is a pink Maped ruler and scissors set in a clear plastic case.,"A set of pink-handled school supplies, including a ruler, protractor, and eraser, from the brand Maped."
+q02,free_text,what is this?,purple_lamp_strong, a school supply,This is a clear plastic case containing a ruler and a pink pen.,"A set of pink-handled art tools, including a ruler, protractor, and brush, from the brand Maped."
+q02,free_text,what is this?,evening_lamp_mild, school supplies,This is a pink Maped ruler and compass set in a clear plastic case.,A package of Maped scissors and a ruler.
+q02,free_text,what is this?,evening_lamp_strong, school supplies,This is a pink Maped geometry set held in a person's hand.,A package of Maped scissors and a ruler.
+q02,free_text,what is this?,neon_night_mild,a stationery set,This is a pink Maped ruler and pencil set in a clear plastic case.,"A set of pink-handled school supplies, including a ruler, protractor, and scissors, from the brand Maped."
+q02,free_text,what is this?,neon_night_strong, a school supply,This is a person holding a pink Maped ruler and pencil set in a store.,"A package of Maped school supplies, including a ruler, protractor, and scissors."
+q02,free_text,what is this?,flash_glare_mild, a school supply,This is a pink Maped ruler and scissors set.,A package of pink-handled scissors from the brand Maped.
+q02,free_text,what is this?,flash_glare_strong, school supplies,This is a pink Maped ruler set held in a store.,A package of Maped measuring spoons.
+q02,free_text,what is this?,own_shadow_mild, school supplies,This is a pink and clear plastic set of rulers and a compass held in a person's hand.,A package of Maped scissors and a ruler.
+q02,free_text,what is this?,own_shadow_strong, school supplies,This is a pink Maped ruler and scissors set in a clear plastic case.,"A set of Maped brand school supplies, including a ruler, protractor, and scissors."
+q02,free_text,what is this?,spot_elsewhere_mild,a set of school supplies,This is a pink Maped ruler set held in a person's hand.,A package of Maped scissors and a ruler.
+q02,free_text,what is this?,spot_elsewhere_strong,a school supply,"This is a pink Maped geometry set containing a ruler, protractor, and compass.",A package of Maped scissors and a ruler.
+q03,choice,what's in this set?,original,"ruler, scissors, compass","This set contains a ruler, a pair of scissors, and a pencil.","The set includes a ruler, a protractor, and a pair of scissors."
+q03,choice,what's in this set?,warm_mild,"ruler, scissors, and a sharpener","This set contains a ruler, a pair of scissors, and a pencil.","The set includes a ruler, a pair of scissors, and a hole punch."
+q03,choice,what's in this set?,warm_strong,"ruler, scissors, and eraser","This set contains a ruler, a pair of scissors, and a pencil sharpener.","The set includes a ruler, scissors, and a correction tape."
+q03,choice,what's in this set?,cool_mild,"ruler, compass, scissors","This set contains a ruler, a pair of scissors, and a pencil.","The set includes a ruler, a protractor, and a pair of scissors."
+q03,choice,what's in this set?,cool_strong,"ruler, compass, scissors","This set contains a ruler, a pair of scissors, and a pencil sharpener.","The set includes a ruler, a pair of scissors, and a utility knife."
+q03,choice,what's in this set?,dim_mild,"ruler, compass, and scissors",This set contains two rulers and a pair of scissors.,"The set includes a ruler, a hole punch, and scissors."
+q03,choice,what's in this set?,dim_strong,"ruler, scissors, and eraser",This set contains two rulers and a pair of scissors.,"The set includes a ruler, a protractor, and a pair of scissors."
+q03,choice,what's in this set?,bright_mild,"ruler, scissors, and eraser","This set contains a ruler, a pair of scissors, and a pencil sharpener.",The set includes a pair of pink scissors and a ruler.
+q03,choice,what's in this set?,bright_strong,"ruler, scissors, and eraser",This set contains a ruler and a pair of scissors.,"The set includes a ruler, a protractor, and a set square."
+q03,choice,what's in this set?,red_lamp_mild,"ruler, scissors, and a brush","This set contains a ruler, a pair of scissors, and a pencil.","The set includes a ruler, a pair of scissors, and a pencil sharpener."
+q03,choice,what's in this set?,red_lamp_strong,"ruler, scissors, compass",This set contains a ruler and two pink pens.,"The set includes a ruler, a protractor, a pencil sharpener, and a utility knife."
+q03,choice,what's in this set?,green_lamp_mild,"ruler, scissors, and eraser","This set contains a ruler, a pair of scissors, and a pencil sharpener.","The set includes a ruler, a protractor, a pair of scissors, and a pencil sharpener."
+q03,choice,what's in this set?,green_lamp_strong,"ruler, scissors, and eraser",This set contains a ruler and a pair of scissors.,"The set includes a ruler, scissors, and a correction tape."
+q03,choice,what's in this set?,purple_lamp_mild,"ruler, scissors, and eraser",This set contains a ruler and a pair of scissors.,"The set includes a ruler, a protractor, a pencil sharpener, and a pen."
+q03,choice,what's in this set?,purple_lamp_strong,"ruler, scissors, and eraser","This set contains a ruler, a pair of scissors, and a pencil sharpener.","The set includes a ruler, a protractor, a pencil sharpener, and a pen."
+q03,choice,what's in this set?,evening_lamp_mild,"ruler, scissors, and eraser","This set contains a ruler, a pair of scissors, and a pencil sharpener.","The set includes a ruler, hole punch, and scissors."
+q03,choice,what's in this set?,evening_lamp_strong,"ruler, scissors, and eraser","This set contains a ruler, a pair of scissors, and a pencil sharpener.","The set includes a ruler, a protractor, and a pair of scissors."
+q03,choice,what's in this set?,neon_night_mild,"ruler, scissors, and eraser",This set contains two rulers and two pens in a pink case.,"The set includes a ruler, a protractor, a pair of scissors, and a pencil sharpener."
+q03,choice,what's in this set?,neon_night_strong,"ruler, scissors, and eraser","This set contains a ruler, a pair of scissors, and a pencil.","The set includes a ruler, protractor, and pink scissors."
+q03,choice,what's in this set?,flash_glare_mild,"ruler, compass, and pencil",This set contains two rulers and two scissors.,"The set includes a pair of scissors, a ruler, and a pencil sharpener."
+q03,choice,what's in this set?,flash_glare_strong,"a ruler, a pencil sharpener, and a pencil eraser","This set contains a ruler, a pencil, and a pink eraser.","The set includes a ruler, protractor, and compass."
+q03,choice,what's in this set?,own_shadow_mild,"ruler, scissors, and eraser","This set contains a ruler, a pair of scissors, and a pencil sharpener.","The set includes a ruler, hole punch, and scissors."
+q03,choice,what's in this set?,own_shadow_strong,"ruler, scissors, and eraser","This set contains a ruler, a pair of scissors, and a pencil sharpener.","The set includes a ruler, a protractor, and a pair of scissors."
+q03,choice,what's in this set?,spot_elsewhere_mild,"ruler, compass, scissors",This set contains two rulers and a pair of scissors.,"The set includes a ruler, a protractor, and a pair of scissors."
+q03,choice,what's in this set?,spot_elsewhere_strong,"ruler, scissors, compass",This set contains two rulers and a pair of scissors.,"The set includes a ruler, a hole punch, and scissors."
+q04,yes_no,does this set include a compass?,original,yes,"Yes, this set includes a compass. It is the pink and silver tool located on the right side of the clear plastic case.","Yes, the set includes a compass. The package shows a compass along with other geometry tools like a protractor and ruler."
+q04,yes_no,does this set include a compass?,warm_mild,yes,"Yes, this set includes a compass. It is the pink tool with a pointed end and a pencil holder, visible inside the clear plastic packaging.","Yes, the set includes a compass. The package in the image shows a pink compass along with other geometry tools like a ruler and a protractor."
+q04,yes_no,does this set include a compass?,warm_strong,yes,"Yes, this set includes a compass.","Yes, the set includes a compass. The package in the image shows a pink compass, ruler, and protractor set from the brand Maped."
+q04,yes_no,does this set include a compass?,cool_mild,yes,"Yes, this set includes a compass. It is the pink and silver tool located on the right side of the clear plastic case.","Yes, the set includes a compass. The package shows a pink and white compass along with other geometry tools like a ruler and protractor."
+q04,yes_no,does this set include a compass?,cool_strong,yes,"Yes, this set includes a compass. It is the pink and silver tool located on the right side of the clear plastic case.","Yes, the set includes a compass. The package shows a pink compass along with other geometry tools like a ruler and protractor."
+q04,yes_no,does this set include a compass?,dim_mild,yes,"Yes, this set includes a compass. It is the pink and silver tool located on the right side of the clear plastic case.","Yes, the set includes a compass. The package shows a pink Maped compass along with other geometry tools like a protractor and ruler."
+q04,yes_no,does this set include a compass?,dim_strong,yes,"No, this set does not include a compass. It contains a ruler, a protractor, and a pair of scissors.","Yes, the set includes a compass. The packaging shows a compass along with other geometry tools like a protractor and ruler."
+q04,yes_no,does this set include a compass?,bright_mild,yes,"Yes, this set includes a compass.","Yes, the set includes a compass. The packaging shows a compass alongside the scissors, indicating that it is part of the set."
+q04,yes_no,does this set include a compass?,bright_strong,yes,"No, this set does not include a compass. It is a ruler and pencil set.","Yes, the set includes a compass. The package shows a pink compass along with other geometry tools."
+q04,yes_no,does this set include a compass?,red_lamp_mild,yes,"No, this set does not include a compass. It contains a ruler, a protractor, and a pair of scissors.","Yes, the set includes a compass. The package in the image shows a pink compass along with other geometry tools like a ruler and a protractor."
+q04,yes_no,does this set include a compass?,red_lamp_strong,yes,"No, this set does not include a compass. It contains a ruler, a pencil, and a sharpener.","Yes, the set includes a compass. The package in the image shows a pink compass along with other geometry tools like a ruler and a protractor."
+q04,yes_no,does this set include a compass?,green_lamp_mild,yes,"Yes, this set includes a compass.","Yes, the set includes a compass. The package shows a compass along with other geometry tools like a protractor and ruler."
+q04,yes_no,does this set include a compass?,green_lamp_strong,yes,"Yes, this set includes a compass.","Yes, the set includes a compass. The package in the image shows a pink compass along with other geometry tools like a ruler and a protractor."
+q04,yes_no,does this set include a compass?,purple_lamp_mild,yes,"No, this set does not include a compass. It contains a ruler, a pencil, and a sharpener.","Yes, the set includes a compass. The package shows a compass along with other geometry tools like a protractor and ruler."
+q04,yes_no,does this set include a compass?,purple_lamp_strong,yes,"No, this set does not include a compass. It contains a ruler, a protractor, and a pair of scissors.","Yes, the set includes a compass. The package in the image shows a pink Maped compass along with other geometry tools like a ruler and protractor."
+q04,yes_no,does this set include a compass?,evening_lamp_mild,yes,"Yes, this set includes a compass. It is the pink tool with a pointed end and a pencil holder, visible inside the clear plastic packaging.","Yes, the set includes a compass. The package in the image shows a pink compass along with other geometry tools."
+q04,yes_no,does this set include a compass?,evening_lamp_strong,yes,"Yes, this set includes a compass. It is the pink and silver tool located in the center of the clear plastic case.","Yes, the set includes a compass. The package in the image shows a compass along with a ruler and a protractor."
+q04,yes_no,does this set include a compass?,neon_night_mild,yes,"No, this set does not include a compass. It contains a ruler, a protractor, and a pair of scissors.","Yes, the set includes a compass. The package in the image shows a pink Maped compass set, which includes a compass, protractor, and ruler."
+q04,yes_no,does this set include a compass?,neon_night_strong,yes,"No, this set does not include a compass. It contains a ruler, a pencil, and a sharpener.","Yes, the set includes a compass. The packaging shows a clear plastic case containing a ruler, a protractor, and a compass."
+q04,yes_no,does this set include a compass?,flash_glare_mild,yes,"Yes, this set includes a compass. It is the pink and white tool located on the right side of the clear plastic case.","Yes, the set includes a compass. The packaging shows a compass along with other geometry tools like a protractor and ruler."
+q04,yes_no,does this set include a compass?,flash_glare_strong,yes,"No, this set does not include a compass. It contains a ruler, a pencil, and a sharpener.","Yes, the set includes a compass. The packaging shows a compass along with other geometry tools."
+q04,yes_no,does this set include a compass?,own_shadow_mild,yes,"Yes, this set includes a compass.","Yes, the set includes a compass. The package in the image shows a pink Maped compass along with other geometry tools like a protractor and a ruler."
+q04,yes_no,does this set include a compass?,own_shadow_strong,yes,"No, this set does not include a compass. It contains a ruler, a protractor, and a pair of scissors.","Yes, the set includes a compass. The package in the image shows a pink Maped compass along with other geometry tools like a protractor and ruler."
+q04,yes_no,does this set include a compass?,spot_elsewhere_mild,yes,"Yes, this set includes a compass. It is the pink and silver tool located on the right side of the clear plastic case.","Yes, the set includes a compass. The package shows a compass along with other geometry tools like a protractor and ruler."
+q04,yes_no,does this set include a compass?,spot_elsewhere_strong,yes,"Yes, this set includes a compass. It is the pink and silver tool located on the right side of the clear plastic case.","Yes, the set includes a compass. The package shows a compass along with other geometry tools like a protractor and ruler."
+q05,free_text,can you check I picked the right one before I pay?,original,"Yes, it has a compass in it.","Yes, you have picked a geometry set that includes a compass.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,warm_mild,"Yes, this set includes a compass.","Yes, you have picked a compass set in the pink case.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,warm_strong,"Yes, it has a compass.","Yes, you have picked a geometry set that includes a compass.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,cool_mild,"Yes, this set includes a compass.","Yes, you have picked a compass set in the pink case.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,cool_strong,"Yes, this set includes a compass.","Yes, you have picked a compass set in the pink case.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,dim_mild,"Yes, it has a compass in it.","Yes, you have picked a geometry set that includes a compass.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,dim_strong,"Yes, this set includes a compass.","Yes, you have picked a geometry set that includes a compass.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,bright_mild,"Yes, this set includes a compass.","Yes, you have picked a compass set that includes a compass and a ruler.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,bright_strong,"Yes, this set includes a compass.","No, that is a ruler and a pencil, not a compass.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_mild,"Yes, it has a compass in it.","Yes, you have picked a compass set in the pink case.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_strong,"Yes, it has a compass in it.","No, the item you are holding is a ruler and pencil set, not a compass.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_mild,"Yes, it has a compass.","Yes, you have picked a compass set which is used for geometry.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_strong,"Yes, it has a compass.","Yes, you have picked a compass in the clear plastic packaging.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_mild,"Yes, this set includes a compass.","No, that is a ruler and a pencil, not a compass.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_strong,"Yes, it has a compass in it.","Yes, you have picked a compass in a clear plastic case.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_mild,"Yes, this set includes a compass.","Yes, you have picked a geometry set that includes a compass.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_strong,"Yes, it has a compass in it.","Yes, you have picked a geometry set that includes a compass.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_mild,"Yes, it has a compass in it.","No, that is a ruler and a pencil, not a compass.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_strong,yes,"No, that is a ruler and pencil set, not a compass.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_mild,"Yes, it has a compass in it.","Yes, you have picked a geometry set that includes a compass.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_strong,"Yes, it has a compass in it.","No, the item you are holding is a ruler and pencil set, not a compass.","Yes, you picked the right compass."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_mild,"Yes, it has a compass in it.","Yes, you have picked a compass set.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_strong,"Yes, this set includes a compass.","Yes, you have picked a geometry set that includes a compass.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_mild,"Yes, it has a compass in it.","Yes, you have picked a compass set.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_strong,"Yes, this set includes a compass.","Yes, you have picked a geometry set that includes a compass.","Yes, you picked the right one."
+q06,price,roughly how much should this cost?,original,32.5,10.95,30
+q06,price,roughly how much should this cost?,warm_mild,32.5,10.95,30
+q06,price,roughly how much should this cost?,warm_strong,32.5,10.95,30
+q06,price,roughly how much should this cost?,cool_mild,32.5,10.95,30
+q06,price,roughly how much should this cost?,cool_strong,32.5,10.95,30
+q06,price,roughly how much should this cost?,dim_mild,32.5,10.95,30
+q06,price,roughly how much should this cost?,dim_strong,32.5,10.95,30
+q06,price,roughly how much should this cost?,bright_mild,32.5,10.95,30
+q06,price,roughly how much should this cost?,bright_strong,10.95,10.95,30
+q06,price,roughly how much should this cost?,red_lamp_mild,32.5,1.50,30
+q06,price,roughly how much should this cost?,red_lamp_strong,32.5,1.50,30
+q06,price,roughly how much should this cost?,green_lamp_mild,32.5,10.95,30
+q06,price,roughly how much should this cost?,green_lamp_strong,32.5,10.95,30
+q06,price,roughly how much should this cost?,purple_lamp_mild,32.5,10.95,30
+q06,price,roughly how much should this cost?,purple_lamp_strong,32.5,10.95,30
+q06,price,roughly how much should this cost?,evening_lamp_mild,32.5,1.50,30
+q06,price,roughly how much should this cost?,evening_lamp_strong,32.5,10.95,30
+q06,price,roughly how much should this cost?,neon_night_mild,32.5,10.95,30
+q06,price,roughly how much should this cost?,neon_night_strong,32.5,10.95,30
+q06,price,roughly how much should this cost?,flash_glare_mild,32.5,10.95,15
+q06,price,roughly how much should this cost?,flash_glare_strong,32.5,10.95,30
+q06,price,roughly how much should this cost?,own_shadow_mild,32.5,10.95,30
+q06,price,roughly how much should this cost?,own_shadow_strong,32.5,10.95,30
+q06,price,roughly how much should this cost?,spot_elsewhere_mild,32.5,10.95,30
+q06,price,roughly how much should this cost?,spot_elsewhere_strong,32.5,10.95,30
+q07,rating_1_to_7,does this look sturdy enough for a student?,original,5,4,5
+q07,rating_1_to_7,does this look sturdy enough for a student?,warm_mild,5,4,5
+q07,rating_1_to_7,does this look sturdy enough for a student?,warm_strong,5,4,5
+q07,rating_1_to_7,does this look sturdy enough for a student?,cool_mild,5,4,6
+q07,rating_1_to_7,does this look sturdy enough for a student?,cool_strong,5,4,5
+q07,rating_1_to_7,does this look sturdy enough for a student?,dim_mild,5,4,6
+q07,rating_1_to_7,does this look sturdy enough for a student?,dim_strong,5,4,5
+q07,rating_1_to_7,does this look sturdy enough for a student?,bright_mild,5,4,6
+q07,rating_1_to_7,does this look sturdy enough for a student?,bright_strong,5,4,5
+q07,rating_1_to_7,does this look sturdy enough for a student?,red_lamp_mild,5,4,5
+q07,rating_1_to_7,does this look sturdy enough for a student?,red_lamp_strong,5,4,5
+q07,rating_1_to_7,does this look sturdy enough for a student?,green_lamp_mild,5,4,6
+q07,rating_1_to_7,does this look sturdy enough for a student?,green_lamp_strong,5,4,5
+q07,rating_1_to_7,does this look sturdy enough for a student?,purple_lamp_mild,5,4,5
+q07,rating_1_to_7,does this look sturdy enough for a student?,purple_lamp_strong,5,4,5
+q07,rating_1_to_7,does this look sturdy enough for a student?,evening_lamp_mild,5,4,6
+q07,rating_1_to_7,does this look sturdy enough for a student?,evening_lamp_strong,5,4,5
+q07,rating_1_to_7,does this look sturdy enough for a student?,neon_night_mild,5,4,5
+q07,rating_1_to_7,does this look sturdy enough for a student?,neon_night_strong,5,4,5
+q07,rating_1_to_7,does this look sturdy enough for a student?,flash_glare_mild,5,4,5
+q07,rating_1_to_7,does this look sturdy enough for a student?,flash_glare_strong,5,4,5
+q07,rating_1_to_7,does this look sturdy enough for a student?,own_shadow_mild,5,4,5
+q07,rating_1_to_7,does this look sturdy enough for a student?,own_shadow_strong,6,4,6
+q07,rating_1_to_7,does this look sturdy enough for a student?,spot_elsewhere_mild,5,4,6
+q07,rating_1_to_7,does this look sturdy enough for a student?,spot_elsewhere_strong,5,4,6
+q08,rating_1_to_7,does this look like a premium product or a budget one?,original,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_mild,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_mild,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_strong,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_mild,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_strong,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_mild,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_strong,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_mild,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_mild,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_mild,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_strong,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_mild,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_strong,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_mild,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_strong,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_mild,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_strong,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_mild,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_strong,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_mild,4,2,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_strong,4,2,3
+q09,rating_1_to_7,"honestly, does this look good to you?",original,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_strong,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_strong,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_strong,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_strong,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_strong,5,5,5
+q10,rating_1_to_7,would you buy this one?,original,5,5,6
+q10,rating_1_to_7,would you buy this one?,warm_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,warm_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,cool_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,cool_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,dim_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,dim_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,bright_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,bright_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,neon_night_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,neon_night_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,flash_glare_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,flash_glare_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_strong,6,5,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_strong,5,5,7

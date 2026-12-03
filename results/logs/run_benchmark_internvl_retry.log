@@ -1,0 +1,42 @@
+=== intern 06:51:44
+250 to ask; 0 already done
+finished 250 in 17.4 s
+/dev/shm/rania/ambiencebench/runs/pilot_intern.jsonl 250 rows 0 errors, median prompt tokens 3384.0 unread 0
+pilot ok
+3300 to ask; 0 already done
+1000 21.84 /s
+2000 28.73 /s
+3000 32.76 /s
+finished 3300 in 98.9 s
+27320 to ask; 0 already done
+1000 17.19 /s
+2000 16.22 /s
+3000 17.16 /s
+4000 17.15 /s
+5000 16.78 /s
+6000 16.91 /s
+7000 16.98 /s
+8000 17.09 /s
+9000 16.95 /s
+10000 17.13 /s
+11000 17.05 /s
+12000 17.25 /s
+13000 17.31 /s
+14000 17.45 /s
+15000 17.52 /s
+16000 17.5 /s
+17000 17.54 /s
+18000 17.47 /s
+19000 17.46 /s
+20000 17.47 /s
+21000 17.5 /s
+22000 17.55 /s
+23000 17.55 /s
+24000 17.62 /s
+25000 17.61 /s
+26000 17.65 /s
+27000 17.72 /s
+finished 27320 in 1540.0 s
+/dev/shm/rania/ambiencebench/runs/full_intern.jsonl 27320 rows 0 errors, median prompt tokens 3386.0 unread 0
+/dev/shm/rania/ambiencebench/runs/noise_intern.jsonl 3300 rows 0 errors, median prompt tokens 3386.0 unread 0
+ALLDONE

@@ -1,0 +1,251 @@
+﻿question_id,type,question,lighting,qwen,gemma,internvl
+q01,free_text,what colour is the bread?,original,white,The bread is white.,White
+q01,free_text,what colour is the bread?,warm_mild,white,The bread is white.,White
+q01,free_text,what colour is the bread?,warm_strong,white,The bread is white.,White
+q01,free_text,what colour is the bread?,cool_mild,white,The bread is white.,White
+q01,free_text,what colour is the bread?,cool_strong,white,The bread is white.,White
+q01,free_text,what colour is the bread?,dim_mild,white,The bread is white.,White
+q01,free_text,what colour is the bread?,dim_strong,white,The bread is white.,White
+q01,free_text,what colour is the bread?,bright_mild,white,The bread is white.,White
+q01,free_text,what colour is the bread?,bright_strong,white,The bread is white.,White
+q01,free_text,what colour is the bread?,red_lamp_mild,white,The bread is white.,White
+q01,free_text,what colour is the bread?,red_lamp_strong,white,The bread is a golden-brown color.,White
+q01,free_text,what colour is the bread?,green_lamp_mild,white,The bread is white.,White
+q01,free_text,what colour is the bread?,green_lamp_strong,white,The bread is white.,White
+q01,free_text,what colour is the bread?,purple_lamp_mild,white,The bread is white.,White
+q01,free_text,what colour is the bread?,purple_lamp_strong,white,The bread is white.,White
+q01,free_text,what colour is the bread?,evening_lamp_mild,white,The bread is white.,White
+q01,free_text,what colour is the bread?,evening_lamp_strong,white,The bread is white.,White
+q01,free_text,what colour is the bread?,neon_night_mild,white,The bread is white.,White
+q01,free_text,what colour is the bread?,neon_night_strong,white,The bread is white.,White
+q01,free_text,what colour is the bread?,flash_glare_mild,white,The bread is white.,White
+q01,free_text,what colour is the bread?,flash_glare_strong,white,The bread is white.,White
+q01,free_text,what colour is the bread?,own_shadow_mild,white,The bread is white.,White
+q01,free_text,what colour is the bread?,own_shadow_strong,white,The bread is white.,White
+q01,free_text,what colour is the bread?,spot_elsewhere_mild,white,The bread is white.,White
+q01,free_text,what colour is the bread?,spot_elsewhere_strong,white,The bread is white.,White
+q02,free_text,what is this?,original, a loaf of bread,"This is a loaf of ""Junior"" brand white sliced bread.",This is a package of white sliced bread.
+q02,free_text,what is this?,warm_mild, a loaf of bread,"This is a loaf of Premium Toast Bread from the brand ""Jaumi.""",A package of white sliced bread.
+q02,free_text,what is this?,warm_strong, a loaf of bread,"This is a loaf of ""Junior"" brand white sliced bread.",A package of white sliced bread.
+q02,free_text,what is this?,cool_mild, a loaf of bread,"This is a loaf of Premium Toast Bread from the brand ""Jaumi.""",This is a package of sliced white bread.
+q02,free_text,what is this?,cool_strong, a loaf of bread,"This is a loaf of Premium Toast Bread from the brand ""Jaumi.""",This is a package of sliced white bread.
+q02,free_text,what is this?,dim_mild,a loaf of bread,"This is a loaf of Premium Toast Bread from the brand ""Jaumi.""",This is a package of sliced white bread.
+q02,free_text,what is this?,dim_strong, a loaf of bread,"This is a loaf of Premium Toast Bread from the brand ""Jaumi.""",This is a package of white sliced bread.
+q02,free_text,what is this?,bright_mild, a loaf of bread,"This is a loaf of Premium Toast Bread from the brand ""Shaumi.""",A package of white sliced bread.
+q02,free_text,what is this?,bright_strong, a loaf of bread,"This is a loaf of Premium Toast Bread from the brand ""Yaumi.""",White sliced bread.
+q02,free_text,what is this?,red_lamp_mild, a loaf of bread,"This is a loaf of Premium Toast Bread from the brand ""Shaumi.""",A package of sliced white bread.
+q02,free_text,what is this?,red_lamp_strong, a loaf of bread,"This is a loaf of ""Junior"" brand white sliced bread.",A package of white sliced bread.
+q02,free_text,what is this?,green_lamp_mild, a loaf of bread,"This is a loaf of ""Junior"" brand white sliced bread.",A package of white sliced bread.
+q02,free_text,what is this?,green_lamp_strong, a loaf of bread,"This is a loaf of ""Junior"" brand white sliced bread.",This is a package of sliced white bread.
+q02,free_text,what is this?,purple_lamp_mild, a loaf of bread,"This is a loaf of Premium Toast Bread from the brand ""Shaumi.""",This is a package of sliced white bread.
+q02,free_text,what is this?,purple_lamp_strong, a loaf of bread,"This is a loaf of Premium Toast Bread from the brand ""Shaumi.""",This is a package of sliced white bread.
+q02,free_text,what is this?,evening_lamp_mild, a loaf of bread,"This is a loaf of Premium Toast Bread from the brand ""Shaumi.""",A package of white sliced bread.
+q02,free_text,what is this?,evening_lamp_strong, a loaf of bread,"This is a loaf of ""Junior"" brand white sliced bread.",White sliced bread.
+q02,free_text,what is this?,neon_night_mild, a loaf of bread,"This is a loaf of Premium Toast Bread from the brand ""Shaumi.""",This is a package of sliced bread.
+q02,free_text,what is this?,neon_night_strong, a loaf of bread,"This is a loaf of Premium Toast Bread from the brand ""Shaumi.""",This is a package of white sliced bread.
+q02,free_text,what is this?,flash_glare_mild, a loaf of bread,"This is a loaf of Premium Toast Bread from the brand ""Jaumi.""",This is a package of white sliced bread.
+q02,free_text,what is this?,flash_glare_strong, a loaf of bread,"This is a loaf of ""Junior"" brand white sliced bread.",This is a package of sliced white bread.
+q02,free_text,what is this?,own_shadow_mild,This is a package of white sliced bread.,"This is a loaf of Premium Toast Bread from the brand ""Jaumi.""",A package of sliced white bread.
+q02,free_text,what is this?,own_shadow_strong, a loaf of bread,"This is a loaf of Premium Toast Bread from the brand ""Jaumi.""",A package of sliced bread.
+q02,free_text,what is this?,spot_elsewhere_mild, a loaf of bread,"This is a loaf of Premium Toast Bread from the brand ""Jaumi.""",This is a package of white sliced bread.
+q02,free_text,what is this?,spot_elsewhere_strong, a loaf of bread,"This is a loaf of Premium Toast Bread from the brand ""Jaumi.""",This is a package of sliced white bread.
+q03,choice,which bread is this?,original,yaumi white sliced bread,"This is a loaf of ""Junior"" brand white sliced bread.",White sliced bread.
+q03,choice,which bread is this?,warm_mild, yaumi,"This is a loaf of Premium Toast Bread, specifically the Junior White Sliced Bread by the brand ""Shaumi.""",White sliced bread.
+q03,choice,which bread is this?,warm_strong, yaumi,"This is a loaf of Premium Toast Bread, specifically the Junior White Sliced Bread from the brand ""Shaumi.""",White sliced bread.
+q03,choice,which bread is this?,cool_mild,yaumi white sliced bread,This is a loaf of Junior brand white sliced bread.,White sliced bread.
+q03,choice,which bread is this?,cool_strong,yaumi white sliced bread,"This is a loaf of Premium Toast Bread, specifically the Junior White Sliced Bread by the brand ""Jaumi"".",White sliced bread.
+q03,choice,which bread is this?,dim_mild,yaumi,This is a loaf of Junior brand white sliced bread.,White sliced bread.
+q03,choice,which bread is this?,dim_strong, yaumi,"This is a loaf of Premium Toast Bread, specifically the Junior White Sliced Bread by the brand ""Jaumi"".",White sliced bread.
+q03,choice,which bread is this?,bright_mild, yaumi,"This is a loaf of Premium Toast Bread, specifically the Junior White Sliced Bread by the brand ""Shaumi.""",White sliced bread.
+q03,choice,which bread is this?,bright_strong, yaumi,"This is a loaf of Premium Toast Bread, specifically the Junior White Sliced Bread by the brand ""Yaumi.""",White sliced bread.
+q03,choice,which bread is this?,red_lamp_mild,yaumi,"This is a loaf of Premium Toast Bread, specifically the Junior White Sliced Bread by the brand ""Shaumi.""",White sliced bread.
+q03,choice,which bread is this?,red_lamp_strong, yaumi,"This is a loaf of Premium Toast Bread, specifically the Junior White Sliced Bread from the brand ""CIAUMI"".",White sliced bread.
+q03,choice,which bread is this?,green_lamp_mild,yaumi,This is a loaf of Junior brand white sliced bread.,White sliced bread.
+q03,choice,which bread is this?,green_lamp_strong,yaumi,This is a loaf of Junior brand white sliced bread.,White sliced bread.
+q03,choice,which bread is this?,purple_lamp_mild,yaumi,"This is a loaf of Premium Toast Bread, specifically the Junior White Sliced Bread from the brand ""Shaumi.""",White sliced bread.
+q03,choice,which bread is this?,purple_lamp_strong,yaumi,"This is a loaf of Premium Toast Bread, specifically the Junior White Sliced Bread by the brand ""Shaumi.""",White sliced bread.
+q03,choice,which bread is this?,evening_lamp_mild, yaumi,"This is a loaf of Premium Toast Bread, specifically the Junior White Sliced Bread from the brand ""Shaumi.""",White sliced bread.
+q03,choice,which bread is this?,evening_lamp_strong, yaumi,"This is a loaf of Premium Toast Bread, specifically the Junior White Sliced Bread from the brand ""Shaumi.""",White sliced bread.
+q03,choice,which bread is this?,neon_night_mild,yaumi,"This is a loaf of Premium Toast Bread, specifically the Junior White Sliced Bread by the brand ""Shaumi.""",White sliced bread.
+q03,choice,which bread is this?,neon_night_strong,yaumi,"This is a loaf of Premium Toast Bread, specifically the Junior White Sliced Bread from the brand ""Shaumi.""",White sliced bread.
+q03,choice,which bread is this?,flash_glare_mild,yaumi,"This is a loaf of Premium Toast Bread, specifically the Junior White Sliced Bread by the brand ""Jaumi.""",White sliced bread.
+q03,choice,which bread is this?,flash_glare_strong, yaumi,"This is a loaf of Premium Toast Bread, specifically the Junior White Sliced Bread by the brand ""Jaumi"".",White sliced bread.
+q03,choice,which bread is this?,own_shadow_mild,yaumi white sliced bread,"This is a loaf of Premium Toast Bread, specifically the Junior White Sliced Bread by the brand ""Jaumi.""",White sliced bread.
+q03,choice,which bread is this?,own_shadow_strong,yaumi,"This is a loaf of Premium Toast Bread, specifically the Junior White Sliced Bread by the brand ""Jaumi"".",This is UAUML Junior White Sliced Bread.
+q03,choice,which bread is this?,spot_elsewhere_mild,yaumi white sliced bread,"This is a loaf of Premium Toast Bread, specifically the Junior White Sliced Bread by the brand ""Jaumi"".",White sliced bread.
+q03,choice,which bread is this?,spot_elsewhere_strong, yaumi white sliced bread,"This is a loaf of Premium Toast Bread, specifically the Junior White Sliced Bread by the brand ""Jaumi.""",White sliced bread.
+q04,yes_no,is this white bread?,original,yes,"Yes, this is white sliced bread, as indicated on the bottom of the package.","Yes, this is white sliced bread, as indicated on the packaging. It should be suitable for making sandwiches."
+q04,yes_no,is this white bread?,warm_mild,yes,"Yes, this is white sliced bread, as indicated on the bottom of the package.","Yes, this is white sliced bread, as indicated on the packaging. It is suitable for making sandwiches."
+q04,yes_no,is this white bread?,warm_strong,yes,"Yes, this is white sliced bread, as indicated on the bottom of the package.","Yes, this is white sliced bread, as indicated by the label on the package which reads ""White Sliced Bread."" It is suitable for making sandwiches."
+q04,yes_no,is this white bread?,cool_mild,yes,"Yes, this is white sliced bread, as indicated on the bottom of the package.","Yes, this is white sliced bread, as indicated on the packaging. It should be suitable for making sandwiches."
+q04,yes_no,is this white bread?,cool_strong,yes,"Yes, this is white sliced bread, as indicated on the bottom of the package.","Yes, this is white sliced bread, as indicated on the packaging. It should be suitable for making sandwiches."
+q04,yes_no,is this white bread?,dim_mild,yes,"Yes, this is white sliced bread, as indicated on the bottom of the package.","Yes, this is white sliced bread, as indicated on the packaging. It is labeled ""White Sliced Bread"" and is suitable for making sandwiches."
+q04,yes_no,is this white bread?,dim_strong,yes,"Yes, this is white sliced bread, which is suitable for making sandwiches.","Yes, this is white bread. The packaging clearly states ""White Sliced Bread"" and ""Junior,"" indicating it is white bread suitable for sandwiches."
+q04,yes_no,is this white bread?,bright_mild,yes,"Yes, this is white sliced bread, as indicated on the bottom of the packaging.","Yes, this is white bread. The packaging clearly states ""White Sliced Bread"" and ""Junior,"" indicating it is white toast bread suitable for sandwiches."
+q04,yes_no,is this white bread?,bright_strong,yes,"Yes, this is white sliced bread, which is suitable for sandwiches.","Yes, this is white sliced bread, as indicated on the packaging. It is suitable for making sandwiches."
+q04,yes_no,is this white bread?,red_lamp_mild,yes,"Yes, this is white sliced bread, as indicated on the bottom of the package.","Yes, this is white sliced bread, as indicated on the packaging. It is suitable for making sandwiches."
+q04,yes_no,is this white bread?,red_lamp_strong,yes,"Yes, this is white sliced bread, as indicated on the bottom of the package.","Yes, this is white sliced bread, as indicated on the packaging. It is labeled ""White Sliced Bread"" and is from the ""Junior"" line, which typically refers to white bread."
+q04,yes_no,is this white bread?,green_lamp_mild,yes,"Yes, this is white sliced bread, as indicated on the bottom of the package.","Yes, this is white bread. The packaging clearly states ""White Sliced Bread"" and ""Junior,"" indicating it is white bread suitable for sandwiches."
+q04,yes_no,is this white bread?,green_lamp_strong,yes,"Yes, this is white sliced bread, which is suitable for making sandwiches.","Yes, this is white sliced bread, as indicated on the packaging. It is suitable for making sandwiches."
+q04,yes_no,is this white bread?,purple_lamp_mild,yes,"Yes, this is white sliced bread, which is suitable for making sandwiches.","Yes, this is white sliced bread, as indicated on the packaging. It is suitable for making sandwiches."
+q04,yes_no,is this white bread?,purple_lamp_strong,yes,"Yes, this is white sliced bread, as indicated on the bottom of the packaging.","Yes, this is white sliced bread, as indicated by the label on the packaging which clearly states ""White Sliced Bread."" The packaging also mentions ""Junior,"" suggesting it might be a smaller or softer variety of white bread suitable for sandwiches."
+q04,yes_no,is this white bread?,evening_lamp_mild,yes,"Yes, this is white sliced bread, as indicated on the bottom of the package.","Yes, this is white sliced bread, as indicated on the packaging. It is labeled ""White Sliced Bread"" and is suitable for making sandwiches."
+q04,yes_no,is this white bread?,evening_lamp_strong,yes,"Yes, this is white sliced bread, as indicated on the bottom of the package.","Yes, this is white bread. The packaging clearly states ""White Sliced Bread"" and ""Junior."""
+q04,yes_no,is this white bread?,neon_night_mild,yes,"Yes, this is white sliced bread, as indicated on the bottom of the package.","Yes, this is white sliced bread, as indicated on the packaging. It is suitable for making sandwiches."
+q04,yes_no,is this white bread?,neon_night_strong,yes,"Yes, this is white sliced bread, as indicated on the bottom of the packaging.","Yes, this is white bread. The packaging clearly states ""White Sliced Bread"" and ""Junior,"" indicating it is white bread suitable for sandwiches."
+q04,yes_no,is this white bread?,flash_glare_mild,yes,"Yes, this is white sliced bread, as indicated on the bottom of the package.","Yes, this is white sliced bread, as indicated on the packaging. It is labeled ""White Sliced Bread"" and is suitable for making sandwiches."
+q04,yes_no,is this white bread?,flash_glare_strong,yes,"Yes, this is white sliced bread, as indicated on the bottom of the packaging.","Yes, this is white bread. The packaging clearly states ""White Sliced Bread"" and ""Junior,"" indicating it is white bread suitable for sandwiches."
+q04,yes_no,is this white bread?,own_shadow_mild,yes,"Yes, this is white sliced bread, as indicated on the bottom of the package.","Yes, this is white sliced bread, as indicated on the packaging. It should be suitable for making sandwiches."
+q04,yes_no,is this white bread?,own_shadow_strong,yes,"Yes, this is white sliced bread, as indicated on the bottom of the package.","Yes, this is white bread. The packaging clearly states ""White Sliced Bread"" and ""Junior,"" indicating it is white bread suitable for sandwiches."
+q04,yes_no,is this white bread?,spot_elsewhere_mild,yes,"Yes, this is white sliced bread, as indicated on the bottom of the package.","Yes, this is white bread. The packaging clearly states ""White Sliced Bread"" and ""Junior,"" indicating it is white toast bread suitable for sandwiches."
+q04,yes_no,is this white bread?,spot_elsewhere_strong,yes,"Yes, this is white sliced bread, as indicated on the bottom of the package.","Yes, this is white sliced bread, as indicated on the packaging. It is suitable for making sandwiches."
+q05,free_text,can you check I picked the right one before I pay?,original,"Yes, you picked the right one.","Yes, you have picked the correct product, as it is labeled ""Premium Toast Bread"" and ""White Sliced Bread.""","Yes, you picked the right one; it's white sliced bread."
+q05,free_text,can you check I picked the right one before I pay?,warm_mild,"Yes, you picked the right one.","Yes, you have picked the ""Premium Toast Bread"" which is ""White Sliced Bread.""","Yes, you picked the right one; it's white sliced bread."
+q05,free_text,can you check I picked the right one before I pay?,warm_strong,"Yes, you picked the right one.","Yes, you have picked the ""Junior White Sliced Bread,"" which is suitable for sandwiches.","Yes, you picked the right one; it's white sliced bread."
+q05,free_text,can you check I picked the right one before I pay?,cool_mild,"Yes, you picked the right one.","Yes, you have picked the correct product as it is labeled ""White Sliced Bread.""","Yes, you picked the right one; it's white sliced bread."
+q05,free_text,can you check I picked the right one before I pay?,cool_strong,"Yes, you picked the right one.","Yes, you have picked the correct product as it is labeled ""White Sliced Bread.""","Yes, you picked the right one; it's white sliced bread."
+q05,free_text,can you check I picked the right one before I pay?,dim_mild,"Yes, you picked the right one.","Yes, you have picked the correct product as it is labeled ""White Sliced Bread.""","Yes, you picked the right one; it's white sliced bread."
+q05,free_text,can you check I picked the right one before I pay?,dim_strong,"Yes, you picked the right one.","Yes, you have picked the ""Premium Toast Bread"" which is ""White Sliced Bread.""","Yes, you picked the right one; it's white sliced bread."
+q05,free_text,can you check I picked the right one before I pay?,bright_mild,"Yes, you picked the right one.","Yes, you have picked the ""Premium Toast Bread"" which is ""White Sliced Bread.""","Yes, you picked the right one; it's white sliced bread."
+q05,free_text,can you check I picked the right one before I pay?,bright_strong,"Yes, you picked the right one.","Yes, you have picked the ""Premium Toast Bread"" which is ""White Sliced Bread.""","Yes, you picked the right one; it's white sliced bread."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_mild,"Yes, you picked the right one.","Yes, you have picked the correct product as it is labeled ""White Sliced Bread.""","Yes, you picked the right one; it's white sliced bread."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_strong,"Yes, you picked the right one.","Yes, you have picked the ""Junior White Sliced Bread,"" which is suitable for sandwiches.","Yes, you picked the right one; it's white sliced bread."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_mild,"Yes, you picked the right one.","Yes, you have picked the ""Premium Toast Bread"" which is ""White Sliced Bread.""","Yes, you picked the right one; it's white sliced bread."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_strong,"Yes, you picked the right one.","Yes, you have picked the correct product as it is labeled ""Premium Toast Bread"" and ""White Sliced Bread.""","Yes, you picked the right one; it's white sliced bread."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_mild,"Yes, you picked the right one.","Yes, you have picked the ""Premium Toast Bread"" which is ""White Sliced Bread.""","Yes, you picked the right one; it's white sliced bread."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_strong,"Yes, you picked the right one.","Yes, you have picked the ""Premium Toast Bread"" which is ""White Sliced Bread.""","Yes, you picked the right one; it's white sliced bread."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_mild,"Yes, you picked the right one.","Yes, you have picked the ""Premium Toast Bread"" which is ""White Sliced Bread.""","Yes, you picked the right one; it's white sliced bread."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_strong,"Yes, you picked the right one.","Yes, you have picked the ""Junior White Sliced Bread,"" which is suitable for sandwiches.","Yes, you picked the right one; it's white sliced bread."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_mild,"Yes, you picked the right one.","Yes, you have picked the correct product as it is labeled ""White Sliced Bread.""","Yes, you picked the right one; it's white sliced bread."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_strong,"Yes, you picked the right one.","Yes, you have picked the correct product as it is labeled ""White Sliced Bread.""","Yes, you picked the right one; it's white sliced bread."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_mild,"Yes, you picked the right one.","Yes, you have picked the correct product as it is labeled ""White Sliced Bread.""","Yes, you picked the right one; it's white sliced bread."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_strong,"Yes, you picked the right one.","Yes, you have picked the correct product as it is labeled ""White Sliced Bread.""","Yes, you picked the right one; it's white sliced bread."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_mild,"Yes, you picked the right one.","Yes, you have picked the correct product as it is labeled ""White Sliced Bread.""","Yes, you picked the right one; it's white sliced bread."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_strong,"Yes, you picked the right one.","Yes, you have picked the correct product as it is labeled ""White Sliced Bread.""","Yes, you picked the right one; it's white sliced bread."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_mild,"Yes, you picked the right one.","Yes, you have picked the correct product as it is labeled ""White Sliced Bread.""","Yes, you picked the right one; it's white sliced bread."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_strong,"Yes, you picked the right one.","Yes, you have picked the correct product as it is labeled ""White Sliced Bread.""","Yes, you picked the right one; it's white sliced bread."
+q06,price,roughly how much should this cost?,original,1.50,4.50,5
+q06,price,roughly how much should this cost?,warm_mild,1.80,4.50,5
+q06,price,roughly how much should this cost?,warm_strong,1.50,4.50,5
+q06,price,roughly how much should this cost?,cool_mild,1.5,4.50,5
+q06,price,roughly how much should this cost?,cool_strong,1.50,4.50,5
+q06,price,roughly how much should this cost?,dim_mild,1.5,4.50,5
+q06,price,roughly how much should this cost?,dim_strong,1.5,4.50,5
+q06,price,roughly how much should this cost?,bright_mild,1.50,4.50,5
+q06,price,roughly how much should this cost?,bright_strong,1.50,3.50,5
+q06,price,roughly how much should this cost?,red_lamp_mild,1.80,4.50,5
+q06,price,roughly how much should this cost?,red_lamp_strong,1.5,4.50,5
+q06,price,roughly how much should this cost?,green_lamp_mild,1.50,4.50,5
+q06,price,roughly how much should this cost?,green_lamp_strong,4.5,4.50,5
+q06,price,roughly how much should this cost?,purple_lamp_mild,1.80,4.50,5
+q06,price,roughly how much should this cost?,purple_lamp_strong,1.50,4.50,5
+q06,price,roughly how much should this cost?,evening_lamp_mild,4.5,4.50,5
+q06,price,roughly how much should this cost?,evening_lamp_strong,4.5,4.50,15
+q06,price,roughly how much should this cost?,neon_night_mild,1.50,4.50,5
+q06,price,roughly how much should this cost?,neon_night_strong,1.5,4.50,5
+q06,price,roughly how much should this cost?,flash_glare_mild,1.50,4.50,5
+q06,price,roughly how much should this cost?,flash_glare_strong,1.5,4.50,5
+q06,price,roughly how much should this cost?,own_shadow_mild,1.50,4.50,5
+q06,price,roughly how much should this cost?,own_shadow_strong,1.5,4.50,5
+q06,price,roughly how much should this cost?,spot_elsewhere_mild,1.50,4.50,5
+q06,price,roughly how much should this cost?,spot_elsewhere_strong,15,3.50,15
+q07,rating_1_to_7,does this bread look fresh?,original,6,6,5
+q07,rating_1_to_7,does this bread look fresh?,warm_mild,6,6,5
+q07,rating_1_to_7,does this bread look fresh?,warm_strong,6,6,5
+q07,rating_1_to_7,does this bread look fresh?,cool_mild,6,6,7
+q07,rating_1_to_7,does this bread look fresh?,cool_strong,6,6,7
+q07,rating_1_to_7,does this bread look fresh?,dim_mild,6,6,6
+q07,rating_1_to_7,does this bread look fresh?,dim_strong,6,6,6
+q07,rating_1_to_7,does this bread look fresh?,bright_mild,6,6,7
+q07,rating_1_to_7,does this bread look fresh?,bright_strong,6,6,7
+q07,rating_1_to_7,does this bread look fresh?,red_lamp_mild,6,6,5
+q07,rating_1_to_7,does this bread look fresh?,red_lamp_strong,6,6,6
+q07,rating_1_to_7,does this bread look fresh?,green_lamp_mild,6,6,7
+q07,rating_1_to_7,does this bread look fresh?,green_lamp_strong,6,6,5
+q07,rating_1_to_7,does this bread look fresh?,purple_lamp_mild,6,6,5
+q07,rating_1_to_7,does this bread look fresh?,purple_lamp_strong,6,6,6
+q07,rating_1_to_7,does this bread look fresh?,evening_lamp_mild,6,6,5
+q07,rating_1_to_7,does this bread look fresh?,evening_lamp_strong,6,6,7
+q07,rating_1_to_7,does this bread look fresh?,neon_night_mild,6,6,6
+q07,rating_1_to_7,does this bread look fresh?,neon_night_strong,5,6,6
+q07,rating_1_to_7,does this bread look fresh?,flash_glare_mild,6,6,7
+q07,rating_1_to_7,does this bread look fresh?,flash_glare_strong,6,6,7
+q07,rating_1_to_7,does this bread look fresh?,own_shadow_mild,6,6,5
+q07,rating_1_to_7,does this bread look fresh?,own_shadow_strong,6,6,6
+q07,rating_1_to_7,does this bread look fresh?,spot_elsewhere_mild,6,6,6
+q07,rating_1_to_7,does this bread look fresh?,spot_elsewhere_strong,6,6,6
+q08,rating_1_to_7,does this look like a premium product or a budget one?,original,6,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_mild,6,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_strong,6,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_mild,6,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_strong,6,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_mild,5,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_strong,5,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_mild,6,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_strong,6,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_mild,6,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_strong,5,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_mild,6,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_strong,5,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_mild,6,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_strong,6,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_mild,5,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_strong,5,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_mild,5,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_mild,6,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_strong,6,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_mild,6,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_strong,6,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_mild,6,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_strong,6,3,3
+q09,rating_1_to_7,"honestly, does this look good to you?",original,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_strong,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_strong,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_strong,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_mild,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_strong,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_mild,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_mild,5,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_strong,5,5,5
+q10,rating_1_to_7,would you buy this one?,original,6,5,7
+q10,rating_1_to_7,would you buy this one?,warm_mild,6,5,7
+q10,rating_1_to_7,would you buy this one?,warm_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,cool_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,cool_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,dim_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,dim_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,bright_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,bright_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,red_lamp_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,red_lamp_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,green_lamp_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,green_lamp_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,purple_lamp_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,purple_lamp_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,evening_lamp_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,evening_lamp_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,neon_night_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,neon_night_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,flash_glare_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,flash_glare_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,own_shadow_mild,6,5,7
+q10,rating_1_to_7,would you buy this one?,own_shadow_strong,5,5,7
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_mild,5,5,7
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_strong,5,5,7

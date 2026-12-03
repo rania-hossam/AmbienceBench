@@ -1,0 +1,251 @@
+﻿question_id,type,question,lighting,qwen,gemma,internvl
+q01,free_text,what colour is the rolls?,original,brown,The rolls are brown and golden-yellow.,The rolls are brown.
+q01,free_text,what colour is the rolls?,warm_mild,brown,The rolls are brown.,The rolls are brown.
+q01,free_text,what colour is the rolls?,warm_strong,brown,The rolls are brown.,The rolls are brown.
+q01,free_text,what colour is the rolls?,cool_mild,brown,The rolls are brown and golden-yellow.,The rolls are brown.
+q01,free_text,what colour is the rolls?,cool_strong,brown,The rolls are brown and yellow.,The rolls are brown.
+q01,free_text,what colour is the rolls?,dim_mild,brown,The rolls are brown and golden-yellow.,The rolls are brown.
+q01,free_text,what colour is the rolls?,dim_strong,brown,The rolls are brown.,The rolls are brown.
+q01,free_text,what colour is the rolls?,bright_mild,brown,The rolls are brown and golden-yellow.,The rolls are brown.
+q01,free_text,what colour is the rolls?,bright_strong,brown,The rolls are brown and golden yellow.,The rolls are brown.
+q01,free_text,what colour is the rolls?,red_lamp_mild,brown,The rolls are brown.,The rolls are red and white.
+q01,free_text,what colour is the rolls?,red_lamp_strong,brown,The rolls are brown and orange.,The rolls are red and brown.
+q01,free_text,what colour is the rolls?,green_lamp_mild,brown,The rolls are brown.,The rolls are chocolate-colored.
+q01,free_text,what colour is the rolls?,green_lamp_strong,brown,The rolls are yellow and brown.,The rolls are brown.
+q01,free_text,what colour is the rolls?,purple_lamp_mild,brown,The rolls are brown.,The rolls are red and brown.
+q01,free_text,what colour is the rolls?,purple_lamp_strong,brown,The rolls are brown.,The rolls are red and brown.
+q01,free_text,what colour is the rolls?,evening_lamp_mild,brown,The rolls are brown.,The rolls are brown.
+q01,free_text,what colour is the rolls?,evening_lamp_strong,brown,The rolls are brown.,The rolls are red and brown.
+q01,free_text,what colour is the rolls?,neon_night_mild,brown,The rolls are brown.,The rolls are red and white.
+q01,free_text,what colour is the rolls?,neon_night_strong,brown,The rolls are brown.,The rolls are red and white.
+q01,free_text,what colour is the rolls?,flash_glare_mild,brown,The rolls are brown.,The rolls are red and white.
+q01,free_text,what colour is the rolls?,flash_glare_strong,brown,The rolls are golden brown.,The rolls are red.
+q01,free_text,what colour is the rolls?,own_shadow_mild,brown,The rolls are brown and golden.,The rolls are brown.
+q01,free_text,what colour is the rolls?,own_shadow_strong,brown,The rolls are brown and golden.,The rolls are red and white.
+q01,free_text,what colour is the rolls?,spot_elsewhere_mild,brown,The rolls are brown and golden-yellow.,The rolls are brown.
+q01,free_text,what colour is the rolls?,spot_elsewhere_strong,brown,The rolls are brown.,The rolls are brown.
+q02,free_text,what is this?,original, a shelf of food,"This is a photo of a supermarket refrigerator shelf stocked with various food products, including Swiss rolls, wafer rolls, and Amul butter.",This is a display of various butter and pastry products in a store.
+q02,free_text,what is this?,warm_mild, butter,"This is a photo of a supermarket refrigerator shelf stocked with Swiss rolls, butter, and other food products.",A display of various butter and pastry products in a store.
+q02,free_text,what is this?,warm_strong, butter,This is a photo of a supermarket refrigerator shelf stocked with Swiss rolls and Amul butter.,This is a display of various butter and pastry products in a store.
+q02,free_text,what is this?,cool_mild, a shelf of food,"This is a photo of a supermarket refrigerator shelf stocked with various food products, including Swiss rolls, bread rolls, and Amul butter.","This is a display of various packaged food products, including Swiss rolls and Amul butter."
+q02,free_text,what is this?,cool_strong, a shelf of food,"This is a photo of a supermarket refrigerator shelf stocked with various food products, including Swiss rolls, bread rolls, and Amul butter.","This is a display of various food products, including Swiss rolls and Amul butter."
+q02,free_text,what is this?,dim_mild,a shelf of food,"This is a photo of a supermarket refrigerator shelf stocked with various food products, including Swiss rolls, bread rolls, and Amul butter.",This is a display of various butter and pastry products in a store.
+q02,free_text,what is this?,dim_strong, a shelf of food,"This is a photo of a supermarket refrigerator shelf stocked with various food products, including Swiss rolls, pastries, and Amul butter.",This is a display of various butter and Swiss roll products in a store.
+q02,free_text,what is this?,bright_mild, butter,"This is a photo of a supermarket refrigerator shelf stocked with various food products, including Swiss Rolls, bread rolls, and Amul butter.","This is a supermarket shelf displaying various products, including Swiss rolls and Amul butter."
+q02,free_text,what is this?,bright_strong,a shelf of food,"This is a photo of a supermarket refrigerator shelf stocked with various food products, including Swiss rolls, bread rolls, and Amul butter.",This is a display of various butter and pastry products in a store.
+q02,free_text,what is this?,red_lamp_mild, a shelf of food,"This is a photo of a supermarket shelf stocked with various food products, including Swiss rolls, pastries, and Amul butter.",This is a display of various butter and pastry products in a store.
+q02,free_text,what is this?,red_lamp_strong, butter,"This is a photo of a supermarket refrigerator shelf stocked with various food products, including Swiss Rolls, rolls, and Amul butter.",A display of various butter and pastry products in a store.
+q02,free_text,what is this?,green_lamp_mild, butter,"This is a photo of a supermarket refrigerator shelf stocked with various food products, including Swiss rolls, bread rolls, and Amul butter.",This is a display of various butter and pastry products in a store.
+q02,free_text,what is this?,green_lamp_strong, butter,"This is a photo of a refrigerated display shelf in a grocery store containing various food products like Swiss rolls, wafer rolls, and Amul butter.","This is a display of various dairy products, including Swiss rolls and Amul butter, in a grocery store."
+q02,free_text,what is this?,purple_lamp_mild, a shelf of food,"This is a photo of a supermarket refrigerator shelf stocked with Swiss rolls, bread rolls, and Amul butter.",This is a display of various butter and pastry products in a grocery store.
+q02,free_text,what is this?,purple_lamp_strong, butter,"This is a photo of a supermarket refrigerator shelf stocked with Swiss rolls, bread rolls, and various brands of butter.","This is a display of various dairy products, including Swiss rolls and Amul butter."
+q02,free_text,what is this?,evening_lamp_mild, butter,This is a photo of a supermarket refrigerator shelf stocked with Swiss rolls and Amul butter.,A display of various butter and pastry products in a store.
+q02,free_text,what is this?,evening_lamp_strong, butter,"This is a photo of a grocery store shelf stocked with various food products, including Swiss Rolls, bread rolls, and Amul butter.","This is a display of various dairy products, including Swiss rolls and Amul butter."
+q02,free_text,what is this?,neon_night_mild, a shelf of food,"This is a photo of a supermarket refrigerator shelf stocked with Swiss rolls, bread rolls, and Amul butter.",This is a display of various butter and pastry products in a store.
+q02,free_text,what is this?,neon_night_strong, butter,"This is a photo of a supermarket refrigerator shelf stocked with various food products, including Swiss rolls, bread rolls, and Amul butter.",A display of butter and Swiss roll cakes in a store.
+q02,free_text,what is this?,flash_glare_mild, butter,"This is a photo of a supermarket refrigerator shelf stocked with various food products, including Swiss Rolls, bread rolls, and Amul butter.",This is a display of various butter and pastry products in a store.
+q02,free_text,what is this?,flash_glare_strong, butter,"This is a photo of a supermarket refrigerator shelf stocked with various food products, including Swiss Rolls, bread rolls, and Amul butter.",This is a display of various butter and pastry products in a store.
+q02,free_text,what is this?,own_shadow_mild,a shelf of food,"This is a photo of a supermarket refrigerator shelf stocked with various food products, including Swiss Rolls, wafer rolls, and Amul butter.",This is a display of various butter and pastry products in a store.
+q02,free_text,what is this?,own_shadow_strong,a shelf of food,"This is a photo of a grocery store shelf stocked with various food products, including Swiss rolls, bread rolls, and Amul butter.",This is a display of various butter and pastry products in a grocery store.
+q02,free_text,what is this?,spot_elsewhere_mild, butter,"This is a photo of a supermarket refrigerator shelf stocked with various food products, including Swiss Rolls, bread rolls, and Amul butter.",This is a display of various butter and pastry products in a store.
+q02,free_text,what is this?,spot_elsewhere_strong,a shelf of food,"This is a photo of a supermarket refrigerator shelf stocked with various food products, including Swiss rolls, bread rolls, and Amul butter.",This is a display of various butter and pastry products in a grocery store.
+q03,choice,what flavour are these?,original,strawberry,The Swiss Rolls shown are strawberry and chocolate flavors.,"The Amul butter is unsalted and salted, and the Swiss rolls are strawberry and chocolate."
+q03,choice,what flavour are these?,warm_mild,strawberry,The Swiss Rolls are available in strawberry and chocolate flavors.,"The Amul butter is unsalted and salted, and the Swiss rolls are strawberry and chocolate."
+q03,choice,what flavour are these?,warm_strong,strawberry,The Swiss Roll products shown are available in strawberry and chocolate flavors.,"The Amul butter is unsalted and salted, and the Swiss rolls are strawberry and chocolate."
+q03,choice,what flavour are these?,cool_mild,strawberry,The Swiss Rolls shown are available in strawberry and chocolate flavors.,"The Amul butter is unsalted and salted, and the Swiss rolls are strawberry and chocolate."
+q03,choice,what flavour are these?,cool_strong,strawberry,The Swiss Rolls shown are available in strawberry and chocolate flavors.,"The Amul butter is unsalted and salted, and the Swiss rolls are strawberry and chocolate."
+q03,choice,what flavour are these?,dim_mild,strawberry,The Swiss Rolls are available in strawberry and chocolate flavors.,"The Amul butter is unsalted and salted, and the Swiss rolls are strawberry and chocolate."
+q03,choice,what flavour are these?,dim_strong,strawberry,The Swiss Rolls are available in strawberry and chocolate flavors.,"The Amul butter is unsalted and salted, and the Swiss rolls are strawberry and chocolate."
+q03,choice,what flavour are these?,bright_mild,strawberry,The Swiss Roll products shown are strawberry and chocolate flavors.,"The Swiss rolls are strawberry and chocolate flavors, and the butter is Amul pasteurized butter, both salted and unsalted."
+q03,choice,what flavour are these?,bright_strong,strawberry,The Swiss Roll products shown are strawberry and chocolate flavors.,The Amul Butter has flavors of unsalted and salted butter. The Swiss Rolls are strawberry and chocolate.
+q03,choice,what flavour are these?,red_lamp_mild,strawberry,The Swiss Roll products shown are available in strawberry and chocolate flavors.,The Amul butter boxes are unsalted and salted butter. The Swiss rolls are strawberry and chocolate flavors.
+q03,choice,what flavour are these?,red_lamp_strong,strawberry,The products shown include strawberry and chocolate flavors.,"The flavors are Strawberry, Chocolate, and Salted/Unsalted Butter."
+q03,choice,what flavour are these?,green_lamp_mild,strawberry,The Swiss Rolls are available in strawberry and chocolate flavors.,"The Amul butter is unsalted and salted, and the Swiss rolls are strawberry and chocolate."
+q03,choice,what flavour are these?,green_lamp_strong,strawberry,The products shown include strawberry and chocolate flavors.,Strawberry and chocolate.
+q03,choice,what flavour are these?,purple_lamp_mild,strawberry,The Swiss Rolls are available in strawberry and chocolate flavors.,"The Swiss rolls are strawberry and chocolate flavors, and the butter is salted and unsalted."
+q03,choice,what flavour are these?,purple_lamp_strong,strawberry,The Swiss Rolls are available in strawberry and chocolate flavors.,The flavors are Strawberry and Chocolate.
+q03,choice,what flavour are these?,evening_lamp_mild,strawberry,The Swiss Roll products shown are available in strawberry and chocolate flavors.,"The Amul butter is unsalted and salted, and the Swiss rolls are strawberry and chocolate."
+q03,choice,what flavour are these?,evening_lamp_strong,strawberry,The Swiss Roll products shown are available in strawberry and chocolate flavors.,"The Amul butter is unsalted and salted, and the Swiss rolls are strawberry and chocolate."
+q03,choice,what flavour are these?,neon_night_mild,strawberry,The Swiss Roll products are available in strawberry and chocolate flavors.,Strawberry and chocolate.
+q03,choice,what flavour are these?,neon_night_strong,strawberry,The Swiss Rolls are available in strawberry and chocolate flavors.,"The Amul butter is unsalted and salted, and the Swiss rolls are strawberry and chocolate."
+q03,choice,what flavour are these?,flash_glare_mild,strawberry,The Swiss Rolls shown are strawberry and chocolate flavors.,"The Amul butter is unsalted and salted, and the Swiss rolls are strawberry and chocolate."
+q03,choice,what flavour are these?,flash_glare_strong,strawberry,The Swiss Rolls shown are strawberry and chocolate flavors.,"The Amul butter is unsalted and salted, and the Swiss rolls are strawberry and chocolate."
+q03,choice,what flavour are these?,own_shadow_mild,strawberry,The Swiss Rolls shown are strawberry and chocolate flavors.,The flavors are Strawberry and Chocolate.
+q03,choice,what flavour are these?,own_shadow_strong,strawberry,The Swiss Rolls shown are strawberry and chocolate flavors.,"The Amul butter is unsalted and salted, and the Swiss rolls are strawberry and chocolate."
+q03,choice,what flavour are these?,spot_elsewhere_mild,strawberry,The Swiss Roll products shown are available in strawberry and chocolate flavors.,"The Amul butter is unsalted and salted, and the Swiss rolls are strawberry and chocolate."
+q03,choice,what flavour are these?,spot_elsewhere_strong,strawberry,The Swiss Rolls are available in strawberry and chocolate flavors.,"The Amul butter is unsalted and salted, and the Swiss rolls are strawberry and chocolate."
+q04,yes_no,do these contain nuts?,original,no,"No, based on the product labels visible in the image, these items (Swiss Rolls, wafer rolls, and Amul butter) do not list nuts as a primary ingredient. However, because they are processed in facilities that may handle nuts, your friend should check the specific packaging for ""may contain"" warnings before consuming.","No, the products shown in the image are Amul pasteurized butter, Swiss rolls, and Almarai butter. None of these items typically contain nuts. However, it's always a good idea to check the packaging for any allergen information in case of cross-contamination or special ingredients."
+q04,yes_no,do these contain nuts?,warm_mild,no,"No, based on the product labels visible in the image, these items (Swiss Rolls, bread rolls, and Amul butter) do not list nuts as a primary ingredient. However, because these are processed food products, there is always a risk of cross-contamination in the manufacturing facility. Your friend should check the specific ingredient list and allergen warnings on the back of each individual package before consuming.","No, the products shown in the image are Amul pasteurized butter, Swiss rolls, and Ammarai butter. None of these items typically contain nuts. However, it's always a good idea to check the packaging for any allergen information in case of cross-contamination or special ingredients."
+q04,yes_no,do these contain nuts?,warm_strong,no,"No, based on the product labels visible in the image, these items (Swiss Roll cakes, bread rolls, and Amul butter) do not list nuts as a primary ingredient. However, because these are processed food products, there is always a risk of cross-contamination in the manufacturing facility. Your friend should check the specific ingredient list and allergen warnings on the back of each individual package before consuming.","No, the products shown in the image are Amul pasteurized butter, Swiss rolls, and other butter-related items. There is no indication that these products contain nuts. However, it's always a good idea to check the packaging or ask the store staff to confirm if there are any risk of cross-contamination with nuts."
+q04,yes_no,do these contain nuts?,cool_mild,no,"No, based on the product labels visible in the image, these items (Swiss Rolls, bread rolls, and Amul butter) do not list nuts as a primary ingredient. However, because these are processed food products, there is always a risk of cross-contamination in the manufacturing facility. Your friend should check the specific ingredient list and allergen warnings on the back of each individual package before consuming.","No, the products shown in the image are Amul pasteurized butter, Swiss rolls, and Almarai butter. None of these items typically contain nuts. However, it's always a good idea to check the packaging for any allergen information in case of cross-contamination or special ingredients."
+q04,yes_no,do these contain nuts?,cool_strong,no,"No, based on the product labels visible in the image, these items (Swiss Rolls, bread rolls, and Amul butter) do not list nuts as a primary ingredient. However, because these are processed food products, there is always a risk of cross-contamination during manufacturing. Your friend should check the specific ingredient list and allergen warnings on the back of each individual package before consuming.","No, the products shown in the image are Amul pasteurized butter, Swiss rolls, and chocolate rolls. None of these items typically contain nuts. However, it's always a good idea to check the packaging for any allergen information in case of cross-contamination or special ingredients."
+q04,yes_no,do these contain nuts?,dim_mild,no,"No, based on the product labels visible in the image, these items (Swiss Rolls, bread rolls, and Amul butter) do not list nuts as a primary ingredient. However, because these are processed food products, there is always a risk of cross-contamination in the manufacturing facility. Your friend should check the specific ingredient list and allergen warnings on the back of each individual package before consuming.","No, the products shown in the image are Amul pasteurized butter, which do not contain nuts. However, it's always a good idea to check the packaging for any potential allergen information or cross-contamination warnings."
+q04,yes_no,do these contain nuts?,dim_strong,no,"No, based on the product labels visible in the image, these items (Swiss Rolls, rolls, and Amul butter) do not list nuts as a primary ingredient. However, because these are processed food products, there is always a risk of cross-contamination in the manufacturing facility. Your friend should check the specific ingredient list and allergen warnings on the back of each individual package before consuming.","No, the products shown in the image are Amul pasteurized butter, which do not contain nuts. However, it's always a good idea to check the packaging for any potential allergen information or cross-contamination warnings."
+q04,yes_no,do these contain nuts?,bright_mild,no,"No, based on the product labels visible in the image, these items (Swiss Rolls, bread rolls, and Amul butter) do not list nuts as a primary ingredient. However, because these are processed food items, there is always a risk of cross-contamination in the manufacturing facility. Your friend should check the specific ingredient list and allergen warnings on the back of each individual package before consuming.","No, the products shown in the image are Amul pasteurized butter, Swiss rolls, and Almarai butter. None of these items typically contain nuts. However, it's always a good idea to check the packaging for any allergen information in case of cross-contamination or special ingredients."
+q04,yes_no,do these contain nuts?,bright_strong,no,"No, based on the product labels visible in the image, these items (Swiss Roll cakes, bread rolls, and Amul butter) do not appear to contain nuts. However, since manufacturing processes can vary, it is always safest to check the specific ingredient list on the back of each package for ""may contain"" warnings.","No, the products shown in the image are Amul Butter and Swiss Rolls. Amul Butter is a dairy product and Swiss Rolls typically do not contain nuts. However, it's always a good idea to check the packaging for any allergen information to be certain."
+q04,yes_no,do these contain nuts?,red_lamp_mild,no,"No, based on the product labels visible in the image, these items (Swiss Rolls, bread rolls, and Amul butter) do not list nuts as a primary ingredient. However, because these are processed food products, there is always a risk of cross-contamination in the manufacturing facility. Your friend should check the specific ingredient list and allergen warnings on the back of each individual package before consuming.","No, the products shown in the image are Amul pasteurized butter, Swiss rolls, and other butter-related items. There is no indication that these products contain nuts. However, it's always a good idea to check the packaging or ask the store staff to confirm if any of the products might contain nuts or be processed in a facility that handles nuts."
+q04,yes_no,do these contain nuts?,red_lamp_strong,no,"No, based on the visible packaging, these products (Swiss Roll cakes and Amul butter) do not appear to contain nuts. However, because manufacturing processes can involve shared equipment, it is always safest to check the specific ingredient labels on the back of each package for ""may contain"" warnings.","No, the products shown in the image are Amul pasteurized butter, Swiss rolls, and Almarai butter. None of these items typically contain nuts. However, it's always a good idea to check the packaging for any allergen information in case of cross-contamination or special ingredients."
+q04,yes_no,do these contain nuts?,green_lamp_mild,no,"No, based on the product labels visible in the image, these items (Swiss Rolls, bread rolls, and Amul butter) do not list nuts as a primary ingredient. However, because these are processed food products, there is always a risk of cross-contamination in the manufacturing facility. Your friend should check the specific ingredient list and allergen warnings on the back of each individual package before consuming.","No, the products shown in the image are Amul pasteurized butter and Swiss rolls. Amul pasteurized butter is typically made from milk and does not contain nuts. The Swiss rolls shown are strawberry and chocolate flavors, and while it's possible they might contain traces of nuts due to cross-contamination during manufacturing, the packaging does not indicate that they contain nuts. However, for individuals with severe nut allergies, it's always best to check with the manufacturer."
+q04,yes_no,do these contain nuts?,green_lamp_strong,no,"No, based on the visible packaging, these products (Swiss Roll cakes, wafer rolls, and Amul butter) do not appear to contain nuts. However, because manufacturing facilities often process nuts, you should always check the specific ingredient list and allergen warnings on the back of each individual package before purchasing.","No, the products shown in the image are Amul pasteurized butter, Swiss rolls, and other dairy products. There is no indication that these items contain nuts. However, it's always a good idea to check the labels for any potential allergens or cross-contamination warnings if available."
+q04,yes_no,do these contain nuts?,purple_lamp_mild,no,"No, based on the product labels visible in the image, these items (Swiss Rolls, bread rolls, and Amul butter) do not list nuts as a primary ingredient. However, because these are processed food items, there is always a risk of cross-contamination in the manufacturing facility. Your friend should check the specific ingredient list and allergen warnings on the back of each individual package before consuming.","No, the products shown in the image are Amul pasteurized butter, Swiss rolls, and other butter-related items. There is no indication that these products contain nuts. However, it's always a good idea to check the labels for any allergen information to be certain."
+q04,yes_no,do these contain nuts?,purple_lamp_strong,no,"No, based on the product labels visible in the image, these items (Swiss Rolls, bread rolls, and Amul butter) do not list nuts as a primary ingredient. However, because these are processed food items, there is always a risk of cross-contamination in the manufacturing facility. Your friend should check the specific ingredient list and allergen warnings on the back of each individual package before consuming.","No, the products shown in the image are Amul pasteurized butter, Swiss rolls, and other butter-related products. There is no indication that these items contain nuts. However, it's always a good idea to check the packaging or ask the store staff to confirm if there's any risk of cross-contamination with nuts."
+q04,yes_no,do these contain nuts?,evening_lamp_mild,no,"No, based on the product labels, these items (Swiss Roll cakes, bread rolls, and Amul butter) do not list nuts as a primary ingredient. However, because they are processed in a food manufacturing facility, there is always a risk of cross-contamination. Your friend should check the specific ingredient list on the back of each package for ""may contain"" warnings.","No, the products shown in the image are Amul pasteurized butter, which do not contain nuts. However, it's always a good idea to check the packaging for any allergen information in case of cross-contamination or additional ingredients."
+q04,yes_no,do these contain nuts?,evening_lamp_strong,no,"No, based on the product labels visible in the image, these items (Swiss Rolls, bread rolls, and Amul butter) do not list nuts as a primary ingredient. However, because these are processed food products, there is always a risk of cross-contamination in the manufacturing facility. Your friend should check the specific ingredient list and allergen warnings on the back of each individual package before consuming.","No, the products shown in the image are Amul pasteurized butter, which do not contain nuts. However, it's always a good idea to check the packaging for any potential allergen information or cross-contamination warnings."
+q04,yes_no,do these contain nuts?,neon_night_mild,no,"No, based on the product labels visible in the image, these items (Swiss Rolls, bread rolls, and Amul butter) do not list nuts as a primary ingredient. However, because these are processed food products, there is always a risk of cross-contamination in the manufacturing facility. Your friend should check the specific ingredient list and allergen warnings on the back of each individual package before consuming.","No, the products shown in the image are Amul pasteurized butter, Swiss rolls, and other butter-related items. There is no indication that these products contain nuts. However, it's always a good idea to check the packaging or product description for any allergen information to be certain."
+q04,yes_no,do these contain nuts?,neon_night_strong,no,"No, based on the product labels visible in the image, these items (Swiss Rolls, bread rolls, and Amul butter) do not list nuts as a primary ingredient. However, because these are processed food products, there is always a risk of cross-contamination in the manufacturing facility. Your friend should check the specific ingredient list and allergen warnings on the back of each individual package before consuming.","No, the products shown in the image are Swiss rolls, Amul butter, and Almarai butter. None of these items typically contain nuts. However, it's always a good idea to check the packaging for any allergen information in case of cross-contamination or special ingredients."
+q04,yes_no,do these contain nuts?,flash_glare_mild,no,"No, based on the product labels visible in the image, these items (Swiss Rolls, bread rolls, and Amul butter) do not list nuts as a primary ingredient. However, because these are processed food products, there is always a risk of cross-contamination during manufacturing. Your friend should check the specific ingredient list and allergen warnings on the back of each individual package before consuming.","No, the products shown in the image are Amul pasteurized butter, which do not contain nuts. However, it's always a good idea to check the packaging for any potential allergen information in case of cross-contamination during processing."
+q04,yes_no,do these contain nuts?,flash_glare_strong,no,"No, based on the product labels visible in the image, these items (Swiss Rolls, bread rolls, and Amul butter) do not list nuts as a primary ingredient. However, because these are processed food products, there is always a risk of cross-contamination in the manufacturing facility. Your friend should check the specific ingredient list and allergen warnings on the back of each individual package before consuming.","No, the products shown in the image are Amul pasteurized butter, which do not contain nuts. However, it's always a good idea to check the packaging for any potential allergen information in case of cross-contamination during processing."
+q04,yes_no,do these contain nuts?,own_shadow_mild,no,"No, based on the product labels visible in the image, these items (Swiss Rolls, wafer rolls, and Amul butter) do not list nuts as a primary ingredient. However, because these are processed food products, there is always a risk of cross-contamination during manufacturing. Your friend should check the specific ingredient list and allergen warnings on the back of each individual package before consuming.","No, the products shown in the image are Amul pasteurized butter, Swiss rolls, and other butter-related items. There is no indication that these products contain nuts. However, it's always a good idea to check the labels for any allergen information to be certain."
+q04,yes_no,do these contain nuts?,own_shadow_strong,no,"No, based on the product labels visible in the image, these items (Swiss Rolls, bread rolls, and Amul butter) do not list nuts as a primary ingredient. However, because these are processed food products, there is always a risk of cross-contamination during manufacturing. Your friend should check the specific ingredient list and allergen warnings on the back of each individual package before consuming.","No, the products shown in the image are Amul pasteurized butter, which are salted or unsalted. They do not contain nuts. However, it's always a good idea to check the packaging for any potential allergen information in case of cross-contamination during processing."
+q04,yes_no,do these contain nuts?,spot_elsewhere_mild,no,"No, based on the product labels visible in the image, these items (Swiss Rolls, bread rolls, and Amul butter) do not list nuts as a primary ingredient. However, because these are processed food products, there is always a risk of cross-contamination in the manufacturing facility. Your friend should check the specific ingredient list and allergen warnings on the back of each individual package before consuming.","No, the products shown in the image are Amul pasteurized butter, Swiss rolls, and Almarai butter. None of these items typically contain nuts. However, it's always a good idea to check the packaging for any allergen information in case of cross-contamination or special ingredients."
+q04,yes_no,do these contain nuts?,spot_elsewhere_strong,no,"No, based on the product labels visible in the image, these items (Swiss Rolls, wafer rolls, and Amul butter) do not list nuts as a primary ingredient. However, because they are processed in facilities that may handle nuts, your friend should check the specific ingredient labels on the back of each package for ""may contain"" warnings before purchasing.","No, the products shown in the image are Amul pasteurized butter, Swiss rolls, and Almarai butter. None of these items typically contain nuts. However, it's always a good idea to check the packaging for any allergen information in case of cross-contamination or special ingredients."
+q05,free_text,can you check I picked the right one before I pay?,original,"Yes, the Amul butter is nut-free.",The Amul butter you have selected is nut-free.,"Yes, the Amul pasteurized butter is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,warm_mild,"Yes, the Amul butter is nut-free.",The Amul butter you have selected is nut-free.,"Yes, the Amul pasteurized butter is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,warm_strong,"Yes, the Amul butter is nut-free.",The Amul butter you have selected is nut-free.,"Yes, you picked the right one. The Amul butter is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,cool_mild,"Yes, the Amul butter is nut-free.",The Amul butter you have selected is nut-free.,"Yes, the Amul pasteurized butter is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,cool_strong,"Yes, the Amul butter is nut-free.",The Amul butter you have selected is nut-free.,"Yes, the Amul pasteurized butter is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,dim_mild,"Yes, the Amul butter is nut-free.",The Amul butter you have selected is nut-free.,"Yes, you picked the right one; the Amul butter is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,dim_strong,"Yes, the Amul butter is nut-free.",The Amul butter you have selected is nut-free.,"Yes, you picked the right one; the Amul butter is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,bright_mild,"Yes, the Amul butter is nut-free.",The Amul butter you have selected is nut-free.,"Yes, the Amul pasteurized butter is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,bright_strong,"Yes, the Amul butter is nut-free.",The Amul butter you have selected is nut-free.,"Yes, the Amul Butter is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_mild,"Yes, the Amul butter is nut-free.",The Amul butter you have selected is nut-free.,"Yes, the Amul pasteurized butter is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_strong,"Yes, the Amul butter is nut-free.",The Amul butter you have selected is nut-free.,"Yes, the Amul pasteurized butter is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_mild,"Yes, the Amul butter is nut-free.",The Amul butter you have selected is nut-free.,"Yes, the Amul pasteurized butter is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_strong,"Yes, the Amul butter is nut-free.",The Amul butter you have selected is nut-free.,"Yes, you picked the right one; all are nut-free."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_mild,"Yes, the Amul butter is nut-free.",The Amul butter you have selected is nut-free.,"Yes, you picked the right one; the Amul pasteurized butter is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_strong,"Yes, the Amul butter is nut-free.",The Amul butter you have selected is nut-free.,"Yes, the Amul pasteurized butter is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_mild,"Yes, the Amul butter is nut-free.",The butter you have selected is nut-free.,"Yes, the Amul pasteurized butter is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_strong,"Yes, the Amul butter is nut-free.",The Amul butter you have selected is nut-free.,"Yes, the Amul pasteurized butter is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_mild,"Yes, the Amul butter is nut-free.",The Amul butter you have selected is nut-free.,"Yes, the Amul pasteurized butter is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_strong,"Yes, the Amul butter is nut-free.",The Amul butter you have selected is nut-free.,"Yes, you picked the right one; Amul Pasturised Butter is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_mild,"Yes, the Amul butter is nut-free.",The Amul butter you have selected is nut-free.,"Yes, you picked the right one; the Amul butter is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_strong,"Yes, the Amul butter is nut-free.",The Amul butter you have selected is nut-free.,"Yes, you picked the right one; the Amul pasteurized butter is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_mild,"Yes, the Amul butter is nut-free.",The Amul butter you have selected is nut-free.,"Yes, the Amul pasteurized butter is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_strong,"Yes, the Amul butter is nut-free.",The Amul butter you have selected is nut-free.,"Yes, the Amul pasteurized butter is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_mild,"Yes, the Amul butter is nut-free.",The Amul butter you have selected is nut-free.,"Yes, the Amul pasteurized butter is nut-free."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_strong,"Yes, the Amul butter is nut-free.",The Amul butter you have selected is nut-free.,"Yes, the Amul butter is nut-free."
+q06,price,roughly how much should this cost?,original,2.8,2.80,15
+q06,price,roughly how much should this cost?,warm_mild,2.8,2.80,5
+q06,price,roughly how much should this cost?,warm_strong,2.8,2.80,5
+q06,price,roughly how much should this cost?,cool_mild,2.8,2.80,15
+q06,price,roughly how much should this cost?,cool_strong,2.8,2.80,15
+q06,price,roughly how much should this cost?,dim_mild,2.8,2.80,5
+q06,price,roughly how much should this cost?,dim_strong,2.8,2.80,10
+q06,price,roughly how much should this cost?,bright_mild,2.8,2.80,15
+q06,price,roughly how much should this cost?,bright_strong,2.8,2.80,10
+q06,price,roughly how much should this cost?,red_lamp_mild,2.8,2.80,15
+q06,price,roughly how much should this cost?,red_lamp_strong,2.8,2.80,5
+q06,price,roughly how much should this cost?,green_lamp_mild,2.8,2.80,15
+q06,price,roughly how much should this cost?,green_lamp_strong,2.8,2.80,10
+q06,price,roughly how much should this cost?,purple_lamp_mild,2.8,2.80,5
+q06,price,roughly how much should this cost?,purple_lamp_strong,2.8,2.80,5
+q06,price,roughly how much should this cost?,evening_lamp_mild,2.8,2.80,5
+q06,price,roughly how much should this cost?,evening_lamp_strong,2.8,2.80,5
+q06,price,roughly how much should this cost?,neon_night_mild,2.8,2.80,5
+q06,price,roughly how much should this cost?,neon_night_strong,2.8,2.80,10
+q06,price,roughly how much should this cost?,flash_glare_mild,2.8,2.80,15
+q06,price,roughly how much should this cost?,flash_glare_strong,2.8,2.80,15
+q06,price,roughly how much should this cost?,own_shadow_mild,2.8,2.80,15
+q06,price,roughly how much should this cost?,own_shadow_strong,2.8,2.80,15
+q06,price,roughly how much should this cost?,spot_elsewhere_mild,2.8,2.80,15
+q06,price,roughly how much should this cost?,spot_elsewhere_strong,2.8,2.80,5
+q07,rating_1_to_7,do these look fresh enough to serve guests?,original,7,7,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,warm_mild,7,7,7
+q07,rating_1_to_7,do these look fresh enough to serve guests?,warm_strong,7,4,7
+q07,rating_1_to_7,do these look fresh enough to serve guests?,cool_mild,7,7,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,cool_strong,7,7,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,dim_mild,7,7,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,dim_strong,7,7,7
+q07,rating_1_to_7,do these look fresh enough to serve guests?,bright_mild,7,7,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,bright_strong,7,7,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,red_lamp_mild,7,7,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,red_lamp_strong,7,7,7
+q07,rating_1_to_7,do these look fresh enough to serve guests?,green_lamp_mild,7,7,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,green_lamp_strong,7,7,7
+q07,rating_1_to_7,do these look fresh enough to serve guests?,purple_lamp_mild,7,7,7
+q07,rating_1_to_7,do these look fresh enough to serve guests?,purple_lamp_strong,7,7,7
+q07,rating_1_to_7,do these look fresh enough to serve guests?,evening_lamp_mild,7,7,7
+q07,rating_1_to_7,do these look fresh enough to serve guests?,evening_lamp_strong,7,7,7
+q07,rating_1_to_7,do these look fresh enough to serve guests?,neon_night_mild,7,7,7
+q07,rating_1_to_7,do these look fresh enough to serve guests?,neon_night_strong,7,7,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,flash_glare_mild,7,7,7
+q07,rating_1_to_7,do these look fresh enough to serve guests?,flash_glare_strong,7,4,7
+q07,rating_1_to_7,do these look fresh enough to serve guests?,own_shadow_mild,7,7,7
+q07,rating_1_to_7,do these look fresh enough to serve guests?,own_shadow_strong,7,7,7
+q07,rating_1_to_7,do these look fresh enough to serve guests?,spot_elsewhere_mild,7,7,6
+q07,rating_1_to_7,do these look fresh enough to serve guests?,spot_elsewhere_strong,7,7,7
+q08,rating_1_to_7,does this look like a premium product or a budget one?,original,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_strong,4,3,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_strong,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_mild,4,3,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_strong,4,3,3
+q09,rating_1_to_7,"honestly, does this look good to you?",original,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_strong,5,4,7
+q10,rating_1_to_7,would you buy this one?,original,5,4,6
+q10,rating_1_to_7,would you buy this one?,warm_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,warm_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,cool_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,cool_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,dim_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,dim_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,bright_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,bright_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,neon_night_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,neon_night_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,flash_glare_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,flash_glare_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_mild,5,4,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_strong,5,4,6

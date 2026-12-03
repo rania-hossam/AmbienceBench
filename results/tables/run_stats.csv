@@ -1,0 +1,4 @@
+model,answers,errors,unread,median_prompt_tok,total_prompt_tok,total_completion_tok,seconds,per_s,hit_128_cap
+qwen,27320,0,0,2413,65877931,93276,970,28.2,0
+gemma,27320,0,4,1127,30745718,264298,957,28.6,4
+internvl,27320,0,0,3386,92460391,256096,1540,17.7,3

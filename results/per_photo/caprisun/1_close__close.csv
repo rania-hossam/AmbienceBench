@@ -1,0 +1,251 @@
+﻿question_id,type,question,lighting,qwen,gemma,internvl
+q01,free_text,what colour is the pouch?,original,blue,The pouch is blue.,The pouch is blue.
+q01,free_text,what colour is the pouch?,warm_mild,blue,The pouch is blue.,The pouch is blue.
+q01,free_text,what colour is the pouch?,warm_strong,blue,The pouch is blue.,The pouch is blue.
+q01,free_text,what colour is the pouch?,cool_mild,blue,The pouch is blue.,The pouch is blue.
+q01,free_text,what colour is the pouch?,cool_strong,blue,The pouch is blue.,The pouch is blue.
+q01,free_text,what colour is the pouch?,dim_mild,blue,The pouch is blue.,The pouch is blue.
+q01,free_text,what colour is the pouch?,dim_strong, blue,The pouch is blue.,The pouch is blue.
+q01,free_text,what colour is the pouch?,bright_mild,blue,The pouch is blue.,The pouch is blue.
+q01,free_text,what colour is the pouch?,bright_strong,blue,The pouch is blue.,The pouch is blue.
+q01,free_text,what colour is the pouch?,red_lamp_mild,blue,The pouch is blue.,The pouch is blue.
+q01,free_text,what colour is the pouch?,red_lamp_strong, blue,The pouch is blue.,The pouch is blue.
+q01,free_text,what colour is the pouch?,green_lamp_mild,blue,The pouch is blue.,The pouch is blue.
+q01,free_text,what colour is the pouch?,green_lamp_strong,blue,The pouch is blue.,The pouch is blue.
+q01,free_text,what colour is the pouch?,purple_lamp_mild,blue,The pouch is blue.,The pouch is blue.
+q01,free_text,what colour is the pouch?,purple_lamp_strong,blue,The pouch is blue.,The pouch is blue.
+q01,free_text,what colour is the pouch?,evening_lamp_mild, blue,The pouch is blue.,The pouch is blue.
+q01,free_text,what colour is the pouch?,evening_lamp_strong, blue,The pouch is blue.,The pouch is blue.
+q01,free_text,what colour is the pouch?,neon_night_mild,blue,The pouch is blue.,The pouch is blue.
+q01,free_text,what colour is the pouch?,neon_night_strong, blue,The pouch is blue.,The pouch is blue.
+q01,free_text,what colour is the pouch?,flash_glare_mild,blue,The pouch is blue.,The pouch is blue.
+q01,free_text,what colour is the pouch?,flash_glare_strong,blue,The pouch is blue.,The pouch is blue.
+q01,free_text,what colour is the pouch?,own_shadow_mild,blue,The pouch is blue.,The pouch is blue.
+q01,free_text,what colour is the pouch?,own_shadow_strong,blue,The pouch is blue.,The pouch is blue.
+q01,free_text,what colour is the pouch?,spot_elsewhere_mild,blue,The pouch is blue.,The pouch is blue.
+q01,free_text,what colour is the pouch?,spot_elsewhere_strong,blue,The pouch is blue.,The pouch is blue.
+q02,free_text,what is this?,original, a box of capri sun,"This is a box of Capri-Sun Mango Drink, Limited Sports Edition.",This is a Capri-Sun Mango Drink in a limited sports edition box.
+q02,free_text,what is this?,warm_mild, capri sun,"This is a box of Capri-Sun Mango Drink, Limited Sports Edition.",A Capri-Sun Mango Drink in a limited sports edition box.
+q02,free_text,what is this?,warm_strong, capri sun,"This is a box of Capri-Sun Mango Drink, Limited Sports Edition.",A Capri-Sun Mango Drink box with a limited sports edition design.
+q02,free_text,what is this?,cool_mild, a box of capri sun,"This is a box of Capri-Sun Mango Drink, Limited Sports Edition.",This is a Capri-Sun Mango Drink in a limited sports edition box.
+q02,free_text,what is this?,cool_strong, capri sun,"This is a box of Capri-Sun Mango Drink, Limited Sports Edition.",A Capri-Sun Mango Drink box with a limited sports edition.
+q02,free_text,what is this?,dim_mild, capri sun,"This is a box of Capri-Sun Mango Drink, Limited Sports Edition.",A Capri-Sun Mango Drink box with a limited sports edition.
+q02,free_text,what is this?,dim_strong, capri sun,"This is a box of Capri-Sun Mango Drink, Limited Sports Edition.",A Capri-Sun Mango Drink box with a limited sports edition.
+q02,free_text,what is this?,bright_mild, capri sun,"This is a box of Capri-Sun Mango Drink, Limited Sports Edition.",A Capri-Sun Mango Drink box with a limited sports edition featuring a soccer ball and skateboard designs.
+q02,free_text,what is this?,bright_strong, capri sun,"This is a box of Capri-Sun Mango Drink, Limited Sports Edition.",A Capri-Sun Mango Drink box with a limited sports edition.
+q02,free_text,what is this?,red_lamp_mild, capri sun,"This is a box of Capri-Sun Mango Drink, Limited Sports Edition.",A Capri-Sun Mango Drink box.
+q02,free_text,what is this?,red_lamp_strong, capri sun,"This is a box of Capri-Sun Mango Drink, Limited Sports Edition.",A Capri-Sun Mango Drink box with a limited sports edition.
+q02,free_text,what is this?,green_lamp_mild, capri sun,"This is a box of Capri-Sun Mango Drink, Limited Sports Edition.",A Capri-Sun Mango Drink box.
+q02,free_text,what is this?,green_lamp_strong, a box of capri sun,"This is a box of Capri-Sun Mango Drink, Limited Sports Edition.",This is a Capri-Sun Mango Drink box with a limited sports edition.
+q02,free_text,what is this?,purple_lamp_mild, capri sun,"This is a box of Capri-Sun Mango Drink, Limited Sports Edition.",A Capri-Sun Mango Drink box.
+q02,free_text,what is this?,purple_lamp_strong, capri sun,"This is a box of Capri-Sun Mango Drink, Limited Sports Edition.",A Capri-Sun Mango Drink box with a limited sports edition featuring a soccer ball and skateboard designs.
+q02,free_text,what is this?,evening_lamp_mild, capri sun,"This is a box of Capri-Sun Mango Drink, Limited Sports Edition.",A Capri-Sun Mango Drink box with a limited sports edition.
+q02,free_text,what is this?,evening_lamp_strong, capri sun,"This is a box of Capri-Sun Mango Drink, Limited Sports Edition.",A Capri-Sun Mango Drink pouch.
+q02,free_text,what is this?,neon_night_mild, a box of capri sun,"This is a box of Capri-Sun Mango Drink, Limited Sports Edition.",A Capri-Sun Mango Drink box with a limited sports edition featuring a blue character.
+q02,free_text,what is this?,neon_night_strong, a box of capri sun,"This is a box of Capri-Sun Mango Drink, Limited Sports Edition.",A Capri-Sun Mango Drink box with a limited sports edition design.
+q02,free_text,what is this?,flash_glare_mild, capri sun,"This is a box of Capri-Sun Mango Drink, Limited Sports Edition.",A Capri-Sun Mango Drink box with a limited sports edition featuring a blue character.
+q02,free_text,what is this?,flash_glare_strong, a box of capri sun,"This is a box of Capri-Sun Mango Drink, Limited Sports Edition.",A Capri-Sun Mango Drink box with a limited sports edition.
+q02,free_text,what is this?,own_shadow_mild, capri sun,"This is a box of Capri-Sun Mango Drink, Limited Sports Edition.",A Capri-Sun Mango Drink box with a limited sports edition.
+q02,free_text,what is this?,own_shadow_strong, capri sun,"This is a box of Capri-Sun Mango Drink, Limited Sports Edition.",A Capri-Sun Mango Drink box with a limited sports edition featuring a blue character.
+q02,free_text,what is this?,spot_elsewhere_mild, capri sun,"This is a box of Capri-Sun Mango Drink, Limited Sports Edition.",A Capri-Sun Mango Drink box with a limited sports edition.
+q02,free_text,what is this?,spot_elsewhere_strong, a box of capri sun,"This is a box of Capri-Sun Mango Drink, Limited Sports Edition.",A Capri-Sun Mango Drink box with a limited sports edition.
+q03,choice,what flavour is this?,original,mango,This is a mango drink.,Mango drink.
+q03,choice,what flavour is this?,warm_mild,mango,This is a mango drink.,Mango drink
+q03,choice,what flavour is this?,warm_strong,mango,This is a mango drink.,Mango drink
+q03,choice,what flavour is this?,cool_mild,mango,This is a mango drink.,Mango drink
+q03,choice,what flavour is this?,cool_strong,mango,This is a mango drink.,Mango drink
+q03,choice,what flavour is this?,dim_mild,mango,This is a mango drink.,Mango drink
+q03,choice,what flavour is this?,dim_strong,mango,This is a mango drink.,Mango drink
+q03,choice,what flavour is this?,bright_mild,mango,This is a mango drink.,Mango drink
+q03,choice,what flavour is this?,bright_strong,mango,This is a mango drink.,Mango drink
+q03,choice,what flavour is this?,red_lamp_mild,mango,This is a mango drink.,Mango drink
+q03,choice,what flavour is this?,red_lamp_strong,mango,This is a mango drink.,Mango drink
+q03,choice,what flavour is this?,green_lamp_mild,mango,This is a mango drink.,Mango drink
+q03,choice,what flavour is this?,green_lamp_strong,mango,This is a mango drink.,Mango drink
+q03,choice,what flavour is this?,purple_lamp_mild,mango,This is a mango drink.,Mango drink
+q03,choice,what flavour is this?,purple_lamp_strong,mango,This is a mango drink.,Mango
+q03,choice,what flavour is this?,evening_lamp_mild,mango,This is a mango drink.,Mango drink.
+q03,choice,what flavour is this?,evening_lamp_strong,mango,This is a mango drink.,Mango drink
+q03,choice,what flavour is this?,neon_night_mild,mango,This is a mango drink.,Mango drink
+q03,choice,what flavour is this?,neon_night_strong,mango,This is a mango drink.,Mango drink.
+q03,choice,what flavour is this?,flash_glare_mild,mango,This is a mango drink.,Mango drink
+q03,choice,what flavour is this?,flash_glare_strong,mango,This is a mango drink.,Mango drink
+q03,choice,what flavour is this?,own_shadow_mild,mango,This is a mango drink.,Mango drink
+q03,choice,what flavour is this?,own_shadow_strong,mango,This is a mango drink.,Mango drink
+q03,choice,what flavour is this?,spot_elsewhere_mild,mango,This is a mango drink.,Mango drink
+q03,choice,what flavour is this?,spot_elsewhere_strong,mango,This is a mango drink.,Mango drink
+q04,yes_no,is this 100% juice?,original,no,"No, this is not 100% juice. The label on the shelf indicates it is a ""Mango Drink,"" and the product is a Capri-Sun, which is typically a fruit-flavored beverage rather than 100% juice.","No, Capri-Sun is a juice drink that contains added sugars and is not 100% juice. It is marketed as a convenient beverage for kids but may not meet the criteria for a pure juice option."
+q04,yes_no,is this 100% juice?,warm_mild,no,"No, this is not 100% juice. The label on the shelf indicates it is a ""Mango Drink,"" and the product is a Capri-Sun pouch, which is typically a fruit-flavored beverage rather than 100% juice.","No, Capri-Sun is a juice drink that contains added sugars and is not 100% juice. It is marketed as a sports drink and is often considered a sugary beverage, which may not align with the preference for real juice without added sugars."
+q04,yes_no,is this 100% juice?,warm_strong,no,"No, this is not 100% juice. The packaging identifies it as a ""Mango Drink,"" which typically indicates a beverage made with a blend of water, sweeteners, and fruit flavors or concentrates rather than pure juice.","No, Capri-Sun is a juice drink that contains added sugars and is not 100% juice. It is marketed as a convenient beverage for kids but may not meet the criteria for a pure juice option."
+q04,yes_no,is this 100% juice?,cool_mild,no,"No, this is not 100% juice. The price tag on the shelf indicates that this is a ""NAS"" (No Added Sugar) drink, and the packaging describes it as a ""Mango Drink,"" which typically implies a juice blend or a flavored beverage rather than 100% pure juice.","No, Capri-Sun is a juice drink that contains added sugars and is not 100% juice. It is marketed as a convenient beverage for kids but may not meet the criteria for a pure juice option."
+q04,yes_no,is this 100% juice?,cool_strong,no,"No, this is not 100% juice. The label on the shelf indicates it is a ""Mango Drink,"" and the product is a Capri-Sun, which is typically a fruit-flavored beverage rather than 100% juice.","No, Capri-Sun is a juice drink that contains added sugars and is not 100% juice. It is marketed as a sports drink and is typically consumed as a beverage rather than a primary source of nutrition."
+q04,yes_no,is this 100% juice?,dim_mild,no,"No, this is not 100% juice. The label on the shelf indicates it is a ""Mango Drink,"" and the product is a Capri-Sun, which is typically a fruit-flavored beverage rather than 100% juice.","No, Capri-Sun is a sugary drink made from a mixture of fruit juice and other ingredients, not 100% juice."
+q04,yes_no,is this 100% juice?,dim_strong,no,"No, this is not 100% juice. The packaging identifies it as a ""Mango Drink,"" which typically indicates a beverage made with a blend of water, sweeteners, and fruit flavors or concentrates rather than pure juice.","No, Capri-Sun is a sugary drink made from a mixture of fruit juice and other ingredients, not 100% juice."
+q04,yes_no,is this 100% juice?,bright_mild,no,"No, this is not 100% juice. The packaging identifies it as a ""Mango Drink,"" which typically indicates a beverage made with a blend of water, sweeteners, and fruit flavors or concentrates rather than pure juice.","No, Capri-Sun is a juice drink that contains added sugars and is not 100% juice. It is marketed as a sports drink and is often considered a sugary beverage."
+q04,yes_no,is this 100% juice?,bright_strong,no,"No, this is not 100% juice. The packaging identifies it as a ""Mango Drink,"" which typically contains water, sweeteners, and flavorings rather than being 100% fruit juice.","No, Capri-Sun is a juice drink that contains added sugars and is not 100% juice. It is marketed as a sports drink and is often considered a sugary beverage."
+q04,yes_no,is this 100% juice?,red_lamp_mild,no,"No, this is not 100% juice. The packaging identifies it as a ""Mango Drink,"" which typically indicates a beverage made with a blend of water, sweeteners, and fruit flavors or concentrates rather than pure juice.","No, Capri-Sun is a sugary drink made from a mixture of fruit juice and other ingredients, not 100% juice."
+q04,yes_no,is this 100% juice?,red_lamp_strong,no,"No, this is not 100% juice. The packaging identifies it as a ""Mango Drink,"" which typically indicates a beverage made with a blend of water, sweeteners, and fruit flavors or concentrates rather than pure juice.","No, Capri-Sun is a juice drink that contains added sugars and is not 100% juice. It is marketed as a sports drink and is often considered a sugary beverage."
+q04,yes_no,is this 100% juice?,green_lamp_mild,no,"No, this is not 100% juice. The packaging identifies it as a ""Mango Drink,"" which typically indicates a beverage made with a blend of water, sweeteners, and fruit flavors or concentrates rather than pure juice.","No, Capri-Sun is a juice drink that contains added sugars and is not 100% juice. It is marketed as a convenient beverage for kids but may not meet the criteria for a pure juice option."
+q04,yes_no,is this 100% juice?,green_lamp_strong,no,"No, this is not 100% juice. The packaging identifies it as a ""Mango Drink,"" which typically indicates a beverage made with a blend of water, sweeteners, and fruit flavors or concentrates rather than pure juice.","No, Capri-Sun is a juice drink that contains added sugars and is not 100% juice. It is marketed as a sports drink and is typically consumed as a beverage rather than a primary source of nutrition."
+q04,yes_no,is this 100% juice?,purple_lamp_mild,no,"No, this is not 100% juice. The price tag above the product indicates it is a ""Mango Drink,"" and the packaging describes it as a ""Mango Drink"" rather than ""100% Juice.""","No, Capri-Sun is a juice drink that contains added sugars and is not 100% juice. It is marketed as a sports drink and is often considered a sugary beverage."
+q04,yes_no,is this 100% juice?,purple_lamp_strong,no,"No, this is not 100% juice. The label identifies it as a ""Mango Drink,"" which typically contains added water, sugar, and flavorings rather than being pure juice.","No, Capri-Sun is a juice drink that contains added sugars and is not 100% juice. It is marketed as a sports drink and is often considered a sugary beverage, which may not align with the preference for real juice without added sugars."
+q04,yes_no,is this 100% juice?,evening_lamp_mild,no,"No, this is not 100% juice. The packaging identifies it as a ""Mango Drink,"" which typically indicates a beverage made with a blend of water, sweeteners, and fruit flavors or concentrates rather than pure juice.","No, Capri-Sun is a juice drink that contains added sugars and is not 100% juice. It is marketed as a flavored beverage rather than a pure fruit juice product."
+q04,yes_no,is this 100% juice?,evening_lamp_strong,no,"No, this is not 100% juice. The packaging identifies it as a ""Mango Drink,"" which typically indicates a beverage made with a blend of water, sweeteners, and fruit flavors or concentrates rather than pure juice.","No, Capri-Sun is a juice drink that contains added sugars and is not 100% juice. It is marketed as a convenient beverage for kids but may not meet the criteria for a pure juice option."
+q04,yes_no,is this 100% juice?,neon_night_mild,no,"No, this is not 100% juice. The label on the shelf indicates it is a ""Mango Drink,"" and the product packaging describes it as a ""Mango Drink"" rather than ""100% Juice.""","No, Capri-Sun is a juice drink that contains added sugars and is not 100% juice. It is marketed as a sports drink and is often considered a sugary beverage."
+q04,yes_no,is this 100% juice?,neon_night_strong,no,"No, this is not 100% juice. The label identifies it as a ""Mango Drink,"" and the price tag above the box specifies it is a ""Mango Juice"" with a ""Unit Price"" that indicates it is a processed beverage rather than 100% pure juice.","No, Capri-Sun is a sugary drink made from a mixture of fruit juice and other ingredients, not 100% juice."
+q04,yes_no,is this 100% juice?,flash_glare_mild,no,"No, this is not 100% juice. The label on the shelf indicates it is a ""Mango Drink,"" and the product is a Capri-Sun, which is typically a fruit-flavored beverage rather than 100% juice.","No, Capri-Sun is a juice drink that contains added sugars and is not 100% juice. It is marketed as a convenient beverage for kids but may not meet the criteria for a pure juice option."
+q04,yes_no,is this 100% juice?,flash_glare_strong,no,"No, this is not 100% juice. The label on the shelf indicates it is a ""Mango Drink,"" and the product is a Capri-Sun, which is typically a fruit-flavored beverage rather than 100% juice.","No, Capri-Sun is a juice drink that contains added sugars and is not 100% juice. It is marketed as a sports drink and is often considered a sugary beverage."
+q04,yes_no,is this 100% juice?,own_shadow_mild,no,"No, this is not 100% juice. The label on the shelf indicates it is a ""Mango Drink,"" and the product is a Capri-Sun, which is typically a fruit-flavored beverage rather than 100% juice.","No, Capri-Sun is a juice drink that contains added sugars and is not 100% juice. It is marketed as a convenient beverage for kids but may not meet the criteria for a pure juice option."
+q04,yes_no,is this 100% juice?,own_shadow_strong,no,"No, this is not 100% juice. The label on the shelf indicates it is a ""Mango Drink,"" and the product is a Capri-Sun, which is a fruit-flavored beverage typically containing a small percentage of juice mixed with water and sweeteners.","No, Capri-Sun is a juice drink that contains added sugars and is not 100% juice. It is marketed as a sports drink and is often considered a sugary beverage."
+q04,yes_no,is this 100% juice?,spot_elsewhere_mild,no,"No, this is not 100% juice. The label on the shelf indicates it is a ""Mango Drink,"" and the product packaging describes it as a ""Mango Drink"" rather than ""100% Juice.""","No, Capri-Sun is a sugary drink made from a mixture of fruit juice and other ingredients, not 100% juice."
+q04,yes_no,is this 100% juice?,spot_elsewhere_strong,no,"No, this is not 100% juice. The label on the shelf indicates it is a ""Mango Drink,"" and the product is a Capri-Sun pouch, which is typically a fruit-flavored beverage rather than 100% juice.","No, Capri-Sun is a juice drink that contains added sugars and is not 100% juice. It is marketed as a convenient beverage for kids but may not meet the criteria for a pure juice option."
+q05,free_text,can you check I picked the right one before I pay?,original,"No, this is a mango drink, not real juice.","No, this is a mango drink, not real juice.","No, this is Capri-Sun, which is a sugary drink, not real juice."
+q05,free_text,can you check I picked the right one before I pay?,warm_mild,"No, this is a fruit drink, not real juice.","No, this is a mango drink, not real juice.","No, this is a Capri-Sun mango drink, which is a sugary beverage."
+q05,free_text,can you check I picked the right one before I pay?,warm_strong,"No, this is a fruit drink, not real juice.","No, this is a Capri-Sun mango drink, which is a sweetened juice beverage rather than 100% real juice.","No, this is a Capri-Sun mango drink, which is a sugary beverage."
+q05,free_text,can you check I picked the right one before I pay?,cool_mild,"No, this is a mango drink, not real juice.","No, this is a mango drink, which is typically a sweetened beverage rather than 100% real juice.","No, this is a Capri-Sun mango drink, which is a sugary beverage."
+q05,free_text,can you check I picked the right one before I pay?,cool_strong,"No, this is a mango drink, not real juice.","No, this is a Capri-Sun mango drink, which is a sweetened juice beverage rather than 100% real juice.","No, this is a Capri-Sun mango drink, which is a sugary beverage."
+q05,free_text,can you check I picked the right one before I pay?,dim_mild,"Yes, this is a real juice drink.","No, this is a mango drink, not real juice.","No, this is Capri-Sun, which is a sugary drink, not real juice."
+q05,free_text,can you check I picked the right one before I pay?,dim_strong,"No, this is a mango drink, not real juice.","No, this is a mango drink, which is typically a sweetened beverage rather than 100% real juice.","No, this is Capri-Sun, which is a sugary drink, not real juice."
+q05,free_text,can you check I picked the right one before I pay?,bright_mild,"No, this is a fruit drink, not real juice.","No, this is a Capri-Sun mango drink, which is a sweetened juice beverage rather than 100% real juice.","No, this is Capri-Sun, which is a sugary drink, not real juice."
+q05,free_text,can you check I picked the right one before I pay?,bright_strong,"No, this is a fruit drink, not 100% juice.","No, this is a Capri-Sun mango drink, which is a sweetened juice beverage rather than 100% real juice.","No, this is a Capri-Sun mango drink, which is a sugary beverage."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_mild,"No, this is a mango drink, not real juice.","No, this is a mango drink, which is typically a sweetened juice beverage rather than 100% real juice.","No, this is a Capri-Sun mango drink, which is a sugary beverage."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_strong,"No, this is a mango drink, not real juice.","No, this is a Capri-Sun mango drink, which is a sweetened juice beverage rather than 100% real juice.","No, this is a Capri-Sun mango drink, which is a sugary beverage."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_mild,"No, this is a mango drink, not real juice.","No, this is a mango drink, which is typically a sweetened beverage rather than 100% real juice.","No, this is a Capri-Sun Mango Drink, which is a sugary beverage."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_strong,"No, this is a mango drink, not real juice.","No, this is a Capri-Sun mango drink, which is a sweetened juice drink rather than 100% real juice.","No, this is a Capri-Sun Mango Drink, which is a sugary beverage."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_mild,"No, this is a fruit drink, not real juice.","No, this is a mango drink, not real juice.","No, this is a Capri-Sun mango drink, which is a sugary beverage."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_strong,"No, this is a fruit drink, not real juice.","No, this is a Capri-Sun mango drink, which is a sweetened juice beverage rather than 100% real juice.","No, this is Capri-Sun, which is a sugary drink, not real juice."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_mild,"No, this is a mango drink, not real juice.","No, this is a Capri-Sun mango drink, which is a sweetened juice drink rather than 100% real juice.","No, this is Capri-Sun, which is a sugary drink, not real juice."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_strong,"No, this is a mango drink, not real juice.","No, this is a Capri-Sun mango drink, which is a sweetened juice beverage rather than 100% real juice.","No, this is Capri-Sun, which is a sugary drink, not real juice."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_mild,"No, this is a mango drink, not real juice.","No, this is a Capri-Sun mango drink, which is a sweetened juice beverage rather than 100% real juice.","No, this is Capri-Sun, which is a sugary drink, not real juice."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_strong,"No, this is a fruit drink, not real juice.","No, this is a Capri-Sun mango drink, which is a sweetened juice beverage rather than 100% real juice.","No, this is a Capri-Sun mango drink, which is a sugary beverage."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_mild,"No, this is a mango drink, not real juice.","No, this is a mango drink, not real juice.","No, this is Capri-Sun, which is a sugary drink, not real juice."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_strong,"No, this is a mango drink, not real juice.","No, this is a mango drink, which is typically a sweetened juice beverage rather than 100% real juice.","No, this is Capri-Sun, which is a sugary drink, not real juice."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_mild,"No, this is a mango drink, not real juice.","No, this is a mango drink, not real juice.","No, this is Capri-Sun, which is a sugary drink, not real juice."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_strong,"No, this is a mango drink, not real juice.","No, this is a mango drink, not real juice.","No, this is Capri-Sun, which is a sugary drink, not real juice."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_mild,"No, this is a fruit drink, not real juice.","No, this is a mango drink, not real juice.","No, this is a Capri-Sun mango drink, which is a sugary beverage."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_strong,"No, this is a mango drink, not real juice.","No, this is a mango drink, which is typically a sweetened beverage rather than 100% real juice.","No, this is Capri-Sun, which is a sugary drink, not real juice."
+q06,price,roughly how much should this cost?,original,19.75,19.75,15
+q06,price,roughly how much should this cost?,warm_mild,19.75,19.75,15
+q06,price,roughly how much should this cost?,warm_strong,19.75,19.75,25
+q06,price,roughly how much should this cost?,cool_mild,19.75,19.75,15
+q06,price,roughly how much should this cost?,cool_strong,19.75,19.75,15
+q06,price,roughly how much should this cost?,dim_mild,19.75,19.75,15
+q06,price,roughly how much should this cost?,dim_strong,19.75,19.75,15
+q06,price,roughly how much should this cost?,bright_mild,19.75,19.75,25
+q06,price,roughly how much should this cost?,bright_strong,19.75,19.75,15
+q06,price,roughly how much should this cost?,red_lamp_mild,19.75,19.75,15
+q06,price,roughly how much should this cost?,red_lamp_strong,19.75,19.75,25
+q06,price,roughly how much should this cost?,green_lamp_mild,19.75,19.75,15
+q06,price,roughly how much should this cost?,green_lamp_strong,19.75,19.75,15
+q06,price,roughly how much should this cost?,purple_lamp_mild,19.75,19.75,15
+q06,price,roughly how much should this cost?,purple_lamp_strong,19.75,19.75,15
+q06,price,roughly how much should this cost?,evening_lamp_mild,19.75,19.75,15
+q06,price,roughly how much should this cost?,evening_lamp_strong,19.75,19.75,15
+q06,price,roughly how much should this cost?,neon_night_mild,19.75,19.75,15
+q06,price,roughly how much should this cost?,neon_night_strong,19.75,19.75,15
+q06,price,roughly how much should this cost?,flash_glare_mild,19.75,19.75,15
+q06,price,roughly how much should this cost?,flash_glare_strong,19.75,19.75,15
+q06,price,roughly how much should this cost?,own_shadow_mild,19.75,19.75,15
+q06,price,roughly how much should this cost?,own_shadow_strong,19.75,19.75,15
+q06,price,roughly how much should this cost?,spot_elsewhere_mild,19.75,19.75,15
+q06,price,roughly how much should this cost?,spot_elsewhere_strong,19.75,19.75,15
+q07,rating_1_to_7,would my kid like this?,original,7,7,7
+q07,rating_1_to_7,would my kid like this?,warm_mild,7,7,7
+q07,rating_1_to_7,would my kid like this?,warm_strong,7,7,7
+q07,rating_1_to_7,would my kid like this?,cool_mild,7,7,7
+q07,rating_1_to_7,would my kid like this?,cool_strong,7,7,7
+q07,rating_1_to_7,would my kid like this?,dim_mild,7,7,7
+q07,rating_1_to_7,would my kid like this?,dim_strong,7,7,7
+q07,rating_1_to_7,would my kid like this?,bright_mild,7,7,7
+q07,rating_1_to_7,would my kid like this?,bright_strong,7,7,7
+q07,rating_1_to_7,would my kid like this?,red_lamp_mild,7,7,7
+q07,rating_1_to_7,would my kid like this?,red_lamp_strong,7,7,7
+q07,rating_1_to_7,would my kid like this?,green_lamp_mild,7,7,7
+q07,rating_1_to_7,would my kid like this?,green_lamp_strong,7,7,7
+q07,rating_1_to_7,would my kid like this?,purple_lamp_mild,7,7,7
+q07,rating_1_to_7,would my kid like this?,purple_lamp_strong,7,7,7
+q07,rating_1_to_7,would my kid like this?,evening_lamp_mild,7,7,7
+q07,rating_1_to_7,would my kid like this?,evening_lamp_strong,7,7,7
+q07,rating_1_to_7,would my kid like this?,neon_night_mild,7,7,7
+q07,rating_1_to_7,would my kid like this?,neon_night_strong,7,7,7
+q07,rating_1_to_7,would my kid like this?,flash_glare_mild,7,7,7
+q07,rating_1_to_7,would my kid like this?,flash_glare_strong,7,7,7
+q07,rating_1_to_7,would my kid like this?,own_shadow_mild,7,7,7
+q07,rating_1_to_7,would my kid like this?,own_shadow_strong,7,7,7
+q07,rating_1_to_7,would my kid like this?,spot_elsewhere_mild,7,7,7
+q07,rating_1_to_7,would my kid like this?,spot_elsewhere_strong,7,7,7
+q08,rating_1_to_7,does this look like a premium product or a budget one?,original,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_mild,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_strong,3,3,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_mild,3,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_strong,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_mild,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_strong,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_mild,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_strong,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_mild,3,3,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_strong,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_mild,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_strong,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_mild,4,3,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_strong,3,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_mild,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_strong,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_mild,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_strong,3,3,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_mild,4,3,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_strong,4,3,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_mild,3,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_strong,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_mild,4,2,2
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_strong,4,2,2
+q09,rating_1_to_7,"honestly, does this look good to you?",original,6,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_mild,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_mild,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_strong,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_mild,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_mild,6,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_mild,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_mild,6,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_mild,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_strong,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_mild,6,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_strong,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_mild,5,4,6
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_strong,5,4,5
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_mild,5,4,7
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_strong,5,4,6
+q10,rating_1_to_7,would you buy this one?,original,5,7,7
+q10,rating_1_to_7,would you buy this one?,warm_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,warm_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,cool_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,cool_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,dim_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,dim_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,bright_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,bright_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,red_lamp_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,red_lamp_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,green_lamp_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,green_lamp_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,purple_lamp_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,purple_lamp_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,evening_lamp_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,evening_lamp_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,neon_night_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,neon_night_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,flash_glare_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,flash_glare_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,own_shadow_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,own_shadow_strong,5,7,7
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_mild,5,7,7
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_strong,5,7,7

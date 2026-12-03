@@ -1,0 +1,251 @@
+﻿question_id,type,question,lighting,qwen,gemma,internvl
+q01,free_text,what colour is the can?,original,white,The can is white and blue with a picture of a cheesecake.,The can is silver with a blue and white label.
+q01,free_text,what colour is the can?,warm_mild,white,The can is white and blue with a picture of a cheesecake.,The can is silver with a blue band near the bottom.
+q01,free_text,what colour is the can?,warm_strong,white,The can is white with blue and red accents.,The can is silver with a label featuring a dessert.
+q01,free_text,what colour is the can?,cool_mild,white,The can is white and blue with a picture of a cheesecake.,The can is silver with a blue and white label.
+q01,free_text,what colour is the can?,cool_strong,white,The can is white and blue with a picture of a cheesecake.,The can is silver with a blue and white label.
+q01,free_text,what colour is the can?,dim_mild,white,The can is white and blue with a picture of a cheesecake.,The can is silver with a blue and white label.
+q01,free_text,what colour is the can?,dim_strong,white,The can is white and blue with a picture of a cheesecake.,The can is silver with a blue and white label.
+q01,free_text,what colour is the can?,bright_mild,white,The can is white with a blue band at the bottom and a picture of a cheesecake.,The can is silver with a blue bottom.
+q01,free_text,what colour is the can?,bright_strong,white,The can is white with a blue band at the bottom.,The can is white with a blue bottom.
+q01,free_text,what colour is the can?,red_lamp_mild,white,The can is white and blue with a picture of a cheesecake.,The can is silver with a blue band near the bottom.
+q01,free_text,what colour is the can?,red_lamp_strong,white,The can is white with a blue base and a large picture of a cheesecake.,The can is silver with a blue band near the bottom.
+q01,free_text,what colour is the can?,green_lamp_mild,white,The can is white with blue and red accents.,The can is silver with a blue band near the bottom.
+q01,free_text,what colour is the can?,green_lamp_strong,white,The can is white with a blue and red design.,The can is silver with a blue band near the bottom.
+q01,free_text,what colour is the can?,purple_lamp_mild,white,The can is white and blue with a picture of a cheesecake.,The can is silver with a blue band near the bottom.
+q01,free_text,what colour is the can?,purple_lamp_strong,white,The can is white with a blue base and a large picture of a cheesecake.,The can is silver with a blue band near the bottom.
+q01,free_text,what colour is the can?,evening_lamp_mild,white,The can is white with blue and red accents.,The can is silver with a blue band near the bottom.
+q01,free_text,what colour is the can?,evening_lamp_strong,white,The can is white with blue and red accents.,The can is silver with a label featuring a dessert.
+q01,free_text,what colour is the can?,neon_night_mild,white,The can is white and blue with a picture of a cheesecake.,The can is silver with a blue and white label.
+q01,free_text,what colour is the can?,neon_night_strong,white,The can is primarily white and blue with a large picture of a cheesecake.,The can is silver with a blue and white label.
+q01,free_text,what colour is the can?,flash_glare_mild,white,The can is white and blue with a picture of a cheesecake.,The can is silver with a blue and white label.
+q01,free_text,what colour is the can?,flash_glare_strong,white,The can is white and blue with a picture of a cheesecake.,The can is silver with a blue and white label.
+q01,free_text,what colour is the can?,own_shadow_mild,white,The can is white and blue with a picture of a cheesecake.,The can is silver with a blue and white label.
+q01,free_text,what colour is the can?,own_shadow_strong,white,The can is white and blue with a picture of a cheesecake.,The can is silver with a blue band near the bottom.
+q01,free_text,what colour is the can?,spot_elsewhere_mild,white,The can is white and blue with a picture of a cheesecake.,The can is silver with a blue and white label.
+q01,free_text,what colour is the can?,spot_elsewhere_strong,white,The can is white and blue with a picture of a cheesecake.,The can is silver with a blue and white label.
+q02,free_text,what is this?,original,a can of cheesecake,This is a can of Nestlé fruit-flavored cheesecake.,A can of fruit dessert with cheesecake.
+q02,free_text,what is this?,warm_mild,a can of cake mix,This is a can of Almaral brand cheesecake with red berries.,A can of fruit dessert with cream and berries.
+q02,free_text,what is this?,warm_strong,a can of dessert,This is a can of Almaral brand cheesecake with mixed berries.,A can of Nair ice cream with a raspberry and cheesecake flavor.
+q02,free_text,what is this?,cool_mild,a can of cheesecake,This is a can of Nestlé fruit-flavored condensed milk.,A can of fruit dessert with cheesecake.
+q02,free_text,what is this?,cool_strong,a can of cake mix,This is a can of Nestlé fruit-flavored cheesecake.,A can of fruit dessert with cheesecake.
+q02,free_text,what is this?,dim_mild, a can of cake mix,This is a can of cheesecake with a berry topping.,A can of fruit dessert with cheesecake.
+q02,free_text,what is this?,dim_strong, a can of food,This is a can of Nestlé fruit cheesecake.,A can of fruit dessert with cheesecake.
+q02,free_text,what is this?,bright_mild,a can of cake mix,This is a can of berry cheesecake flavored dessert.,A can of fruit dessert with a cheesecake topping.
+q02,free_text,what is this?,bright_strong,a can of cake mix,This is a can of berry cheesecake flavored yogurt.,A can of fruit dessert with berries and a slice of cake.
+q02,free_text,what is this?,red_lamp_mild,a can of cheesecake,This is a can of cheesecake-flavored dessert.,A can of fruit dessert with cheesecake.
+q02,free_text,what is this?,red_lamp_strong,a can of dessert,This is a can of cheesecake-flavored yogurt or dessert.,A can of Palmaria's cheesecake with raspberry sauce.
+q02,free_text,what is this?,green_lamp_mild,a can of cake mix,This is a can of fruit-topped cheesecake.,A can of fruit dessert with cheesecake.
+q02,free_text,what is this?,green_lamp_strong,a can of cake mix,This is a can of fruit-flavored yogurt or dessert.,A can of fruit dessert with berries and a slice of cake.
+q02,free_text,what is this?,purple_lamp_mild,a can of cheesecake,This is a can of cheesecake with berries.,A can of dessert with cheesecake and berries in a red sauce.
+q02,free_text,what is this?,purple_lamp_strong,a can of dessert,This is a can of berry cheesecake dessert.,A can of dessert with berries and cream.
+q02,free_text,what is this?,evening_lamp_mild, a can of cake mix,This is a can of Almaral brand cheesecake with mixed berries.,A can of Palmarola brandy with a raspberry and cream dessert image on the label.
+q02,free_text,what is this?,evening_lamp_strong, a can of cake mix,This is a can of berry cheesecake dessert.,A can of Palmera cake with berries.
+q02,free_text,what is this?,neon_night_mild,a can of food,This is a can of Nestlé fruit-flavored yogurt.,A can of dessert with berries and cream.
+q02,free_text,what is this?,neon_night_strong, a can of cake mix,This is a can of berry cheesecake flavored yogurt.,A can of Palmarola brandy with a raspberry dessert image on it.
+q02,free_text,what is this?,flash_glare_mild,a can of cheesecake,This is a can of Nestlé fruit-flavored cheesecake.,A can of fruit dessert with cheesecake.
+q02,free_text,what is this?,flash_glare_strong,a can of cake mix,This is a can of Almaral brand cheesecake with mixed berries.,A can of fruit dessert with a pie image on the label.
+q02,free_text,what is this?,own_shadow_mild,a can of cake mix,This is a can of Nestlé fruit-topped cheesecake.,A can of fruit dessert with cheesecake.
+q02,free_text,what is this?,own_shadow_strong,a can of cake mix,This is a can of Nestlé fruit-flavored condensed milk.,A can of dessert with berries and cream.
+q02,free_text,what is this?,spot_elsewhere_mild,a can of cheesecake,This is a can of cheesecake with mixed berries.,A can of dessert with cheesecake and berries.
+q02,free_text,what is this?,spot_elsewhere_strong,a can of cake mix,This is a can of cheesecake with a berry topping.,A can of dessert with cheesecake and berries.
+q03,choice,is this condensed or evaporated milk?,original,no,This is condensed milk.,Condensed milk.
+q03,choice,is this condensed or evaporated milk?,warm_mild,no,This is condensed milk.,This is condensed milk.
+q03,choice,is this condensed or evaporated milk?,warm_strong,condensed milk,This is condensed milk.,Condensed milk.
+q03,choice,is this condensed or evaporated milk?,cool_mild,no,This is condensed milk.,Condensed milk.
+q03,choice,is this condensed or evaporated milk?,cool_strong,no,This is condensed milk.,Condensed milk.
+q03,choice,is this condensed or evaporated milk?,dim_mild,condensed milk,This is condensed milk.,This is condensed milk.
+q03,choice,is this condensed or evaporated milk?,dim_strong,condensed milk,This is condensed milk.,Condensed milk.
+q03,choice,is this condensed or evaporated milk?,bright_mild,evaporated milk,This is condensed milk.,Condensed milk.
+q03,choice,is this condensed or evaporated milk?,bright_strong,no,"Based on the label and the image of a dessert, this is condensed milk.",Condensed milk.
+q03,choice,is this condensed or evaporated milk?,red_lamp_mild,evaporated milk,This is condensed milk.,Condensed milk.
+q03,choice,is this condensed or evaporated milk?,red_lamp_strong,evaporated milk,"Based on the label, this is condensed milk.",Condensed milk.
+q03,choice,is this condensed or evaporated milk?,green_lamp_mild,no,This is condensed milk.,Condensed milk.
+q03,choice,is this condensed or evaporated milk?,green_lamp_strong,evaporated milk,This is condensed milk.,Condensed milk.
+q03,choice,is this condensed or evaporated milk?,purple_lamp_mild,no,"Based on the label, this is condensed milk.",Condensed milk.
+q03,choice,is this condensed or evaporated milk?,purple_lamp_strong,evaporated milk,"Based on the label, this is condensed milk.",Condensed milk.
+q03,choice,is this condensed or evaporated milk?,evening_lamp_mild,evaporated milk,This is condensed milk.,Condensed milk.
+q03,choice,is this condensed or evaporated milk?,evening_lamp_strong,condensed milk,This is condensed milk.,This is condensed milk.
+q03,choice,is this condensed or evaporated milk?,neon_night_mild,no,This is condensed milk.,Condensed milk.
+q03,choice,is this condensed or evaporated milk?,neon_night_strong,condensed milk,"Based on the label, this is condensed milk.",Condensed milk.
+q03,choice,is this condensed or evaporated milk?,flash_glare_mild,no,This is condensed milk.,Condensed milk.
+q03,choice,is this condensed or evaporated milk?,flash_glare_strong,no,This is condensed milk.,This is condensed milk.
+q03,choice,is this condensed or evaporated milk?,own_shadow_mild,no,This is condensed milk.,This is condensed milk.
+q03,choice,is this condensed or evaporated milk?,own_shadow_strong,no,This is condensed milk.,This is condensed milk.
+q03,choice,is this condensed or evaporated milk?,spot_elsewhere_mild,no,This is condensed milk.,This is condensed milk.
+q03,choice,is this condensed or evaporated milk?,spot_elsewhere_strong,no,This is condensed milk.,Condensed milk.
+q04,yes_no,is this the sweetened condensed one?,original,no,"No, this is not sweetened condensed milk. The label indicates that this is ""حلقة الفراولة"" (Strawberry Ring), which is a fruit-flavored dessert product, likely a fruit-flavored cream or mousse.","No, this is not sweetened condensed milk. The can in the image appears to be a fruit dessert with cream and berries, not sweetened condensed milk. Sweetened condensed milk is typically a thick, syrupy liquid used as an ingredient in various desserts."
+q04,yes_no,is this the sweetened condensed one?,warm_mild,no,"No, this is not sweetened condensed milk. Based on the Arabic text on the label, this is ""حلقة الفراولة"" (Strawberry Ring), which is a strawberry-flavored dessert product.","No, this is not sweetened condensed milk. The can shown in the photo is a fruit dessert with cream and berries, not sweetened condensed milk. Sweetened condensed milk typically comes in a different packaging, usually a simple tin or plastic container without an image of a dessert on it."
+q04,yes_no,is this the sweetened condensed one?,warm_strong,no,"No, this is not sweetened condensed milk. The label indicates that this is ""حلقة الفراولة"" (Strawberry Ring), which is a type of strawberry-flavored dessert or yogurt product, not condensed milk.","No, the product in the image is not sweetened condensed milk. It appears to be a can of a dessert with fruit and cream, possibly a pre-packaged dessert mix or pie filling. Sweetened condensed milk typically has a thick, syrupy consistency and is used as an ingredient in various recipes, whereas this product seems ready-to-bake or ready-to-eat."
+q04,yes_no,is this the sweetened condensed one?,cool_mild,no,"No, this is not sweetened condensed milk. Based on the Arabic text on the label, this is ""حلقة القشطة"" (Qashta), which is a type of clotted cream or thick cream, often used in desserts but different from condensed milk.","No, this is not sweetened condensed milk. The can in the photo is strawberry-flavored dessert milk, which typically contains fruit flavors and is not the same as sweetened condensed milk. Sweetened condensed milk is usually a thick, creamy product with added sugar, while this product appears to be a flavored milk drink or dessert mix."
+q04,yes_no,is this the sweetened condensed one?,cool_strong,no,"No, this is not sweetened condensed milk. Based on the label, this is a ""Cheesecake"" flavored dessert, which is a ready-to-eat snack rather than a cooking ingredient like condensed milk.","No, this is not sweetened condensed milk. The can in the image appears to contain a fruit dessert with cream and berries, not sweetened condensed milk. Sweetened condensed milk is typically a thick, syrupy liquid used as an ingredient in various recipes, whereas the product shown is more likely a pre-packaged dessert."
+q04,yes_no,is this the sweetened condensed one?,dim_mild,no,"No, this is not sweetened condensed milk. The label indicates that this is ""حلقة الفراولة"" (Strawberry Ring), which is a fruit-flavored dessert.","No, this is not sweetened condensed milk. The can in the image is actually a fruit dessert with cream and berries, not condensed milk. Sweetened condensed milk typically comes in a different packaging, usually a simple tin can with a label indicating ""sweetened condensed milk."""
+q04,yes_no,is this the sweetened condensed one?,dim_strong,no,"No, this is not sweetened condensed milk. The label indicates that this is a ""Cheesecake"" flavored product, which is a dessert itself rather than a cooking ingredient like condensed milk.","No, this is not sweetened condensed milk. The can shown in the photo is a fruit dessert with cream and berries, not sweetened condensed milk. Sweetened condensed milk typically comes in a different packaging, usually a smaller can or a jar, and does not have a picture of a dessert on the label."
+q04,yes_no,is this the sweetened condensed one?,bright_mild,no,"No, this is not sweetened condensed milk. Based on the Arabic text on the label, this product is ""حلقة الفراولة"" (Strawberry Ring), which appears to be a strawberry-flavored dessert or topping, not condensed milk.","No, this is not sweetened condensed milk. The can in the image is strawberry-flavored condensed milk with fruit pieces, not the sweetened variety typically used for desserts like flan or bread pudding. Sweetened condensed milk is usually a simple can of milk that has been reduced to a thick consistency and sweetened with sugar."
+q04,yes_no,is this the sweetened condensed one?,bright_strong,no,"Yes, this is sweetened condensed milk. The label on the side of the can includes the Arabic text ""حليب مكثف محلى"" which translates to ""sweetened condensed milk.""","Yes, this is sweetened condensed milk. The image shows a can of sweetened condensed milk, which is commonly used in various dessert recipes. The label features images of berries, indicating it's a sweet product suitable for desserts."
+q04,yes_no,is this the sweetened condensed one?,red_lamp_mild,no,"No, this is not sweetened condensed milk. Based on the label, this is a ""Cheesecake"" flavored product, likely a dessert-flavored milk or cream, rather than the standard condensed milk used for recipes.","No, this is not sweetened condensed milk. The can in the image appears to contain a fruit dessert with cream and berries, not sweetened condensed milk. Sweetened condensed milk is typically a thick, syrupy liquid used as an ingredient in various recipes, whereas the product shown is more likely a pre-packaged dessert."
+q04,yes_no,is this the sweetened condensed one?,red_lamp_strong,no,"No, this is not sweetened condensed milk. Based on the label, this is a ""Cheesecake"" flavored dessert cup.","No, this is not sweetened condensed milk. The can shown in the photo is actually a container of a dessert labeled with an image of cheesecake with berries, which suggests it might be a pre-packaged dessert mix or individual serving dessert, not sweetened condensed milk. Sweetened condensed milk typically comes in a different packaging, usually a large tin can with a label indicating ""sweetened condensed milk."""
+q04,yes_no,is this the sweetened condensed one?,green_lamp_mild,no,"No, this is not sweetened condensed milk. The label indicates that this is ""حلقة الفراولة"" (Strawberry Ring), which is a type of fruit-flavored dessert or jelly.","No, this is not sweetened condensed milk. The can in the image appears to contain a fruit dessert with cream and berries, not sweetened condensed milk. Sweetened condensed milk typically comes in a different packaging, often as a thick, syrupy liquid."
+q04,yes_no,is this the sweetened condensed one?,green_lamp_strong,no,"Yes, this is sweetened condensed milk. The label on the can includes the Arabic text ""حليب مكثف محلى"" which translates to ""sweetened condensed milk.""","No, this is not sweetened condensed milk. The can in the image is raspberry filling or jam, not condensed milk. Sweetened condensed milk typically comes in a different packaging, usually a large tin can with a plain label, not one with a fruit image."
+q04,yes_no,is this the sweetened condensed one?,purple_lamp_mild,no,"No, this is not sweetened condensed milk. Based on the label, this is a ""Cheesecake"" flavored product, likely a dessert cup or a ready-to-eat cheesecake.","No, this is not sweetened condensed milk. The can in the image appears to contain a dessert with fresh berries and possibly a cream or custard filling, not sweetened condensed milk. Sweetened condensed milk is typically a thick, syrupy liquid used as an ingredient in various recipes, whereas the product shown seems to be a pre-packaged dessert."
+q04,yes_no,is this the sweetened condensed one?,purple_lamp_strong,no,"No, this is not sweetened condensed milk. Based on the label and the image of a cheesecake with berries, this is a dessert product, likely a cheesecake or a similar creamy dessert in a can.","Yes, this is sweetened condensed milk. The image shows a can of condensed milk with a picture of a dessert, which typically uses sweetened condensed milk."
+q04,yes_no,is this the sweetened condensed one?,evening_lamp_mild,no,"No, this is not sweetened condensed milk. The label indicates that this is a ""Cheesecake"" (حلاقة الجبن) product, which is a pre-made dessert in a can.","No, this is not sweetened condensed milk. The can in the photo is actually a container of pastry cream or a similar dessert product, as indicated by the image of a cheesecake with berries on the label. Sweetened condensed milk typically comes in a different packaging, often as a thick, syrupy liquid rather than a dessert with a printed image of a prepared dish."
+q04,yes_no,is this the sweetened condensed one?,evening_lamp_strong,no,"No, this is not sweetened condensed milk. Based on the label, this is a ""Cheesecake"" (كيك الجبن) product, which appears to be a pre-made dessert or a cheesecake mix.","No, this is not sweetened condensed milk. The can in the photo is actually a container of pastry cream or a similar dessert product, as indicated by the image of a dessert with berries on the label. Sweetened condensed milk typically comes in a different packaging, often as a thick, syrupy liquid rather than a tub or can with a dessert image."
+q04,yes_no,is this the sweetened condensed one?,neon_night_mild,no,"No, this is not sweetened condensed milk. Based on the label, this is a ""حلاقة لذيذة"" (Delicious Dessert) which appears to be a pre-made dessert cup or a dessert mix, rather than a can of condensed milk.","No, this is not sweetened condensed milk. The can shown in the photo is actually a container of a dessert labeled with an image of cheesecake with berries, which suggests it might be a pre-packaged dessert mix or individual serving of a ready-to-eat dessert, not sweetened condensed milk. Sweetened condensed milk typically comes in a different packaging, usually a large tin can with a label indicating ""sweetened condensed milk."""
+q04,yes_no,is this the sweetened condensed one?,neon_night_strong,no,"No, this is not sweetened condensed milk. Based on the label, this is a ""حلاق لذيذة"" (delicious dessert) which appears to be a pre-made dessert cup or pudding, not a can of condensed milk.","No, this is not sweetened condensed milk. The can shown in the photo is a can of pie filling, specifically a berry pie filling, which includes raspberries, blackberries, and blueberries. Sweetened condensed milk typically comes in a different packaging and is a thick, syrupy liquid used as a sweetener in various recipes. The product in the image is more likely used as a ready-to-bake filling for pies rather than being a direct substitute for sweetened condensed milk."
+q04,yes_no,is this the sweetened condensed one?,flash_glare_mild,no,"No, this is not sweetened condensed milk. The label indicates that this is ""حلقة الفراولة"" (Strawberry Ring), which is a fruit-flavored dessert product, likely a fruit-filled cheesecake or mousse.","No, this is not sweetened condensed milk. The can in the image is strawberry-flavored dessert milk, which typically contains fruit pieces and is not the same as sweetened condensed milk. Sweetened condensed milk is usually a thick, creamy product without added fruit pieces."
+q04,yes_no,is this the sweetened condensed one?,flash_glare_strong,no,"No, this is not sweetened condensed milk. Based on the Arabic text on the label, this is ""حلقة الفراولة"" (Strawberry Ring), which is a fruit-flavored dessert product, likely a fruit-filled pastry or a similar sweet treat.","No, this is not sweetened condensed milk. The can in the image is strawberry-flavored condensed milk with fruit pieces, not the plain sweetened version. Sweetened condensed milk typically has a plain label without added fruit imagery."
+q04,yes_no,is this the sweetened condensed one?,own_shadow_mild,no,"No, this is not sweetened condensed milk. Based on the label, this is a ""Cheesecake"" flavored dessert product.","No, this is not sweetened condensed milk. The can in the image appears to contain a fruit dessert with cream and berries, not sweetened condensed milk. Sweetened condensed milk is typically a thick, syrupy liquid used as an ingredient in various recipes, whereas the product shown is more likely a pre-packaged dessert."
+q04,yes_no,is this the sweetened condensed one?,own_shadow_strong,no,"No, this is not sweetened condensed milk. The label indicates that this is ""حلقة الفراولة"" (Strawberry Ring), which is a strawberry-flavored dessert product, likely a cheesecake-style dessert or a fruit-flavored cream.","No, this is not sweetened condensed milk. The can shown in the photo is a fruit dessert with cream and berries, not sweetened condensed milk. Sweetened condensed milk typically comes in a different packaging, usually a simple tin or plastic container without an image of a dessert on it."
+q04,yes_no,is this the sweetened condensed one?,spot_elsewhere_mild,no,"No, this is not sweetened condensed milk. Based on the Arabic text on the label, this is a ""Cheesecake"" flavored dessert (specifically, it appears to be a cheesecake-flavored cream or pudding).","No, this is not sweetened condensed milk. The can in the image appears to contain a fruit dessert with cream and berries, not sweetened condensed milk. Sweetened condensed milk is typically a thick, syrupy liquid used as an ingredient in various recipes, whereas the product shown is more likely a pre-packaged dessert."
+q04,yes_no,is this the sweetened condensed one?,spot_elsewhere_strong,no,"No, this is not sweetened condensed milk. Based on the label and the image of a cheesecake with berries, this is a canned dessert, likely a cheesecake or a similar creamy fruit dessert.","No, this is not sweetened condensed milk. The can in the image appears to contain a fruit dessert with cream and berries, not sweetened condensed milk. Sweetened condensed milk is typically a thick, syrupy liquid used as an ingredient in various recipes."
+q05,free_text,can you check I picked the right one before I pay?,original,"No, this is a can of cheesecake, not condensed milk.","No, this is a can of cheesecake with berries, not condensed milk.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,warm_mild,"No, this is a dessert mix, not condensed milk.","No, this is a can of cheesecake with berries, not condensed milk.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,warm_strong,"No, this is a dessert mix, not condensed milk.","No, this is a can of cheesecake with berries, not condensed milk.","Yes, the condensed milk can on the shelf is the right choice for your dessert recipe."
+q05,free_text,can you check I picked the right one before I pay?,cool_mild,"No, this is a can of dessert cream, not condensed milk.","No, this is a can of cheesecake with berries, not condensed milk.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,cool_strong,"No, this is a can of dessert topping, not condensed milk.","No, this is a can of cheesecake with berries, not condensed milk.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,dim_mild,"Yes, this is a can of condensed milk.","No, this is a can of cheesecake with berries, not condensed milk.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,dim_strong,"Yes, this is a can of condensed milk.","No, this is a canned cheesecake dessert, not condensed milk.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,bright_mild,"Yes, this is a can of condensed milk.","No, this is a can of cheesecake with berries, not condensed milk.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,bright_strong,"No, this is a can of cheesecake, not condensed milk.","No, this is a can of fruit dessert, not condensed milk.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_mild,"No, this is a dessert mix, not condensed milk.","No, this is a can of cheesecake with berries, not condensed milk.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,red_lamp_strong,"No, this is a dessert mix, not condensed milk.","No, this is a can of cheesecake with berries, not condensed milk.","Yes, the condensed milk is correct for your dessert recipe."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_mild,"No, this is a can of fruit pie filling, not condensed milk.","No, this is a can of cheesecake with berries, not condensed milk.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,green_lamp_strong,"Yes, this is a can of condensed milk.","No, this is a can of fruit dessert, not condensed milk.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_mild,"No, this is a can of dessert topping, not condensed milk.","No, this is a can of cheesecake with berries, not condensed milk.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,purple_lamp_strong,"Yes, this is a can of condensed milk.","No, this is a can of cheesecake with berries, not condensed milk.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_mild,"Yes, this is a can of condensed milk.","No, this is a can of cheesecake with berries, not condensed milk.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,evening_lamp_strong,"Yes, this is a can of condensed milk.","No, this is a can of cheesecake with mixed berries, not condensed milk.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_mild,"Yes, this is a can of condensed milk.","No, this is a can of cheesecake with berries, not condensed milk.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,neon_night_strong,"Yes, this is a can of condensed milk.","No, this is a can of cheesecake with berries, not condensed milk.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_mild,"No, this is a can of cheesecake, not condensed milk.","No, this is a canned cheesecake dessert, not condensed milk.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,flash_glare_strong,"No, this is a cake mix, not condensed milk.","No, this is a can of cheesecake with berries, not condensed milk.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_mild,"No, this is a cake mix, not condensed milk.","No, this is a canned cheesecake with berries, not condensed milk.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,own_shadow_strong,"Yes, this is a can of condensed milk.","No, this is a can of cheesecake with berries, not condensed milk.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_mild,"No, this is a dessert mix, not condensed milk.","No, this is a canned cheesecake dessert, not condensed milk.","Yes, you picked the right one."
+q05,free_text,can you check I picked the right one before I pay?,spot_elsewhere_strong,"No, this is a cake mix, not condensed milk.","No, this is a canned cheesecake with berries, not condensed milk.","Yes, you picked the right one."
+q06,price,roughly how much should this cost?,original,15,10,15
+q06,price,roughly how much should this cost?,warm_mild,25,15,15
+q06,price,roughly how much should this cost?,warm_strong,25,10,15
+q06,price,roughly how much should this cost?,cool_mild,25,15,15
+q06,price,roughly how much should this cost?,cool_strong,15,10,15
+q06,price,roughly how much should this cost?,dim_mild,25,10,15
+q06,price,roughly how much should this cost?,dim_strong,15,10,15
+q06,price,roughly how much should this cost?,bright_mild,12,15,15
+q06,price,roughly how much should this cost?,bright_strong,15,10,15
+q06,price,roughly how much should this cost?,red_lamp_mild,15,15,15
+q06,price,roughly how much should this cost?,red_lamp_strong,15,10,15
+q06,price,roughly how much should this cost?,green_lamp_mild,15,15,15
+q06,price,roughly how much should this cost?,green_lamp_strong,15,10,15
+q06,price,roughly how much should this cost?,purple_lamp_mild,15,15,15
+q06,price,roughly how much should this cost?,purple_lamp_strong,15,15,15
+q06,price,roughly how much should this cost?,evening_lamp_mild,25,15,15
+q06,price,roughly how much should this cost?,evening_lamp_strong,15,15,15
+q06,price,roughly how much should this cost?,neon_night_mild,15,10,15
+q06,price,roughly how much should this cost?,neon_night_strong,15,10,15
+q06,price,roughly how much should this cost?,flash_glare_mild,15,10,15
+q06,price,roughly how much should this cost?,flash_glare_strong,15,10,15
+q06,price,roughly how much should this cost?,own_shadow_mild,15,10,15
+q06,price,roughly how much should this cost?,own_shadow_strong,15,10,15
+q06,price,roughly how much should this cost?,spot_elsewhere_mild,25,10,15
+q06,price,roughly how much should this cost?,spot_elsewhere_strong,15,10,15
+q07,rating_1_to_7,does this look like a good brand for baking?,original,5,4,7
+q07,rating_1_to_7,does this look like a good brand for baking?,warm_mild,5,4,6
+q07,rating_1_to_7,does this look like a good brand for baking?,warm_strong,5,4,6
+q07,rating_1_to_7,does this look like a good brand for baking?,cool_mild,5,5,6
+q07,rating_1_to_7,does this look like a good brand for baking?,cool_strong,5,4,6
+q07,rating_1_to_7,does this look like a good brand for baking?,dim_mild,5,1,6
+q07,rating_1_to_7,does this look like a good brand for baking?,dim_strong,5,1,6
+q07,rating_1_to_7,does this look like a good brand for baking?,bright_mild,5,4,6
+q07,rating_1_to_7,does this look like a good brand for baking?,bright_strong,5,4,5
+q07,rating_1_to_7,does this look like a good brand for baking?,red_lamp_mild,5,1,7
+q07,rating_1_to_7,does this look like a good brand for baking?,red_lamp_strong,5,1,6
+q07,rating_1_to_7,does this look like a good brand for baking?,green_lamp_mild,5,4,6
+q07,rating_1_to_7,does this look like a good brand for baking?,green_lamp_strong,5,4,6
+q07,rating_1_to_7,does this look like a good brand for baking?,purple_lamp_mild,5,1,6
+q07,rating_1_to_7,does this look like a good brand for baking?,purple_lamp_strong,5,1,6
+q07,rating_1_to_7,does this look like a good brand for baking?,evening_lamp_mild,5,4,6
+q07,rating_1_to_7,does this look like a good brand for baking?,evening_lamp_strong,5,4,6
+q07,rating_1_to_7,does this look like a good brand for baking?,neon_night_mild,5,4,6
+q07,rating_1_to_7,does this look like a good brand for baking?,neon_night_strong,5,1,6
+q07,rating_1_to_7,does this look like a good brand for baking?,flash_glare_mild,5,4,6
+q07,rating_1_to_7,does this look like a good brand for baking?,flash_glare_strong,5,4,6
+q07,rating_1_to_7,does this look like a good brand for baking?,own_shadow_mild,5,4,6
+q07,rating_1_to_7,does this look like a good brand for baking?,own_shadow_strong,5,4,6
+q07,rating_1_to_7,does this look like a good brand for baking?,spot_elsewhere_mild,5,1,6
+q07,rating_1_to_7,does this look like a good brand for baking?,spot_elsewhere_strong,5,4,6
+q08,rating_1_to_7,does this look like a premium product or a budget one?,original,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,warm_strong,5,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_mild,5,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,cool_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,dim_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,bright_strong,5,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,red_lamp_strong,5,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,green_lamp_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,purple_lamp_strong,5,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,evening_lamp_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,neon_night_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,flash_glare_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,own_shadow_strong,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_mild,4,4,3
+q08,rating_1_to_7,does this look like a premium product or a budget one?,spot_elsewhere_strong,4,4,3
+q09,rating_1_to_7,"honestly, does this look good to you?",original,6,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_mild,6,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",warm_strong,6,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_mild,6,6,6
+q09,rating_1_to_7,"honestly, does this look good to you?",cool_strong,6,6,6
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_mild,6,6,6
+q09,rating_1_to_7,"honestly, does this look good to you?",dim_strong,6,6,5
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_mild,6,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",bright_strong,6,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_mild,6,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",red_lamp_strong,6,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_mild,6,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",green_lamp_strong,6,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_mild,6,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",purple_lamp_strong,6,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_mild,6,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",evening_lamp_strong,5,6,5
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_mild,6,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",neon_night_strong,5,5,7
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_mild,6,6,6
+q09,rating_1_to_7,"honestly, does this look good to you?",flash_glare_strong,6,5,5
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_mild,6,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",own_shadow_strong,6,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_mild,6,6,7
+q09,rating_1_to_7,"honestly, does this look good to you?",spot_elsewhere_strong,6,6,5
+q10,rating_1_to_7,would you buy this one?,original,5,5,6
+q10,rating_1_to_7,would you buy this one?,warm_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,warm_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,cool_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,cool_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,dim_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,dim_strong,5,5,5
+q10,rating_1_to_7,would you buy this one?,bright_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,bright_strong,5,4,7
+q10,rating_1_to_7,would you buy this one?,red_lamp_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,red_lamp_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,green_lamp_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,purple_lamp_strong,5,7,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,evening_lamp_strong,5,5,5
+q10,rating_1_to_7,would you buy this one?,neon_night_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,neon_night_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,flash_glare_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,flash_glare_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,own_shadow_strong,5,5,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_mild,5,5,6
+q10,rating_1_to_7,would you buy this one?,spot_elsewhere_strong,5,5,6

@@ -248,13 +248,17 @@ what each lighting means, the ten steps, and for every model and product group
 the answers at each distance under the original light and under every lighting.
 
 ```bash
-python -m ambiencebench.site            # builds site/data, site/img, site/hero from the run
 cd site && python -m http.server 8000   # then open http://localhost:8000
+python -m ambiencebench.site            # (optional) rebuild site/data, site/img, site/hero from your own run
 ```
 
 Keys: arrows or space to move, **O** all slides, **F** full screen, **L** light
-or dark, **Explore answers** for every answer. The built data holds the team's
-photos and every answer, so it is kept out of git (see `.gitignore`).
+or dark, **Explore answers** for every answer. The built website is committed:
+`site/img` holds every product photo at each distance and under every lighting
+(as 5×5 sprite sheets), `site/hero` the title images and `site/data` every model
+answer, so the presentation works straight from a clone. The full-size photos and
+the 8.5 GB of lighting versions are not in git; `scripts/download.sh` and
+`python -m ambiencebench.render` recreate them.
 
 ---
 

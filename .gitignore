@@ -1,13 +1,9 @@
-# Everything large or private stays out of git: the working directory holds the team's photos,
-# the lighting versions, model weights and every model answer.
+# The working directory holds the full-size photos (~630 MB), the lighting versions (~8.5 GB),
+# model weights and the raw answer logs: too large for git. The built website (site/data,
+# site/img, site/hero) is committed so the presentation runs straight from a clone.
 work/
 *.jsonl
 *.jsonl.gz
-
-# Built website assets (rebuild with: python -m ambiencebench.site)
-site/data/
-site/img/
-site/hero/
 
 __pycache__/
 *.pyc

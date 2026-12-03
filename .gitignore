@@ -1,0 +1,15 @@
+# Everything large or private stays out of git: the working directory holds the team's photos,
+# the lighting versions, model weights and every model answer.
+work/
+*.jsonl
+*.jsonl.gz
+
+# Built website assets (rebuild with: python -m ambiencebench.site)
+site/data/
+site/img/
+site/hero/
+
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
